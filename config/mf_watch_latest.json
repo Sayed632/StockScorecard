@@ -1,83 +1,83 @@
 {
-  "saved_at": "22 Nov 2026 | 5:15 PM IST",
+  "saved_at": "29 Nov 2026 | 5:47 PM IST",
   "schemes": [
     {
       "code": 120716,
       "label": "UTI Nifty 50 Index Direct Growth",
       "bucket": "index_large",
       "name": "UTI Nifty 50 Index Fund - Direct Plan - Growth",
-      "nav": 181.7794,
-      "ret_1m": 13.150682373445788,
-      "ret_1y": -0.6694052359686231,
-      "ret_3y": 10.27732765564824
+      "nav": 180.41,
+      "ret_1m": 12.849138947496153,
+      "ret_1y": -1.5119642189741045,
+      "ret_3y": 9.804809962640748
     },
     {
       "code": 118989,
       "label": "Parag Parikh Flexi Cap Direct Growth",
       "bucket": "flexi",
       "name": "HDFC Mid Cap Fund - Direct Plan - Growth Option",
-      "nav": 232.517,
-      "ret_1m": 6.7659402521787815,
-      "ret_1y": 3.04578129388573,
-      "ret_3y": 15.878264632123628
+      "nav": 232.014,
+      "ret_1m": 7.32296249011255,
+      "ret_1y": 2.6256472842830503,
+      "ret_3y": 15.79381273008753
     },
     {
       "code": 125497,
       "label": "Quant Small Cap Direct Growth",
       "bucket": "small_cap",
       "name": "SBI SMALL CAP FUND - Direct Plan - Growth",
-      "nav": 210.0213,
-      "ret_1m": 5.46923021296597,
-      "ret_1y": 7.118762659841926,
-      "ret_3y": 10.67136934512849
+      "nav": 210.3689,
+      "ret_1m": 5.516404608899594,
+      "ret_1y": 7.804662696689313,
+      "ret_3y": 10.572017703996561
     },
     {
       "code": 120505,
       "label": "Mirae Asset Large Cap Direct Growth",
       "bucket": "large_cap",
       "name": "Axis Midcap Fund - Direct Plan - Growth Option",
-      "nav": 145.41,
-      "ret_1m": 8.361278783813987,
-      "ret_1y": 7.796495353422861,
-      "ret_3y": 16.747130789793594
+      "nav": 145.17,
+      "ret_1m": 6.609385327164574,
+      "ret_1y": 8.131810306972387,
+      "ret_3y": 16.445351166038158
     },
     {
       "code": 119062,
       "label": "SBI Magnum Midcap Direct Growth",
       "bucket": "mid_cap",
       "name": "HDFC Aggressive Hybrid Fund - Direct Plan - Growth Option",
-      "nav": 130.61,
-      "ret_1m": 9.342821264127267,
-      "ret_1y": -1.0049668084203711,
-      "ret_3y": 8.740904523383698
+      "nav": 130.058,
+      "ret_1m": 9.593589106199385,
+      "ret_1y": -1.2941208683202587,
+      "ret_3y": 8.538236657214648
     },
     {
       "code": 120578,
       "label": "ICICI Pru Bluechip Direct Growth",
       "bucket": "large_cap",
       "name": "SBI TECHNOLOGY OPPORTUNITIES FUND - Direct Plan - Growth",
-      "nav": 235.5141,
-      "ret_1m": -0.3308985340420345,
-      "ret_1y": -9.269372872590687,
-      "ret_3y": 9.139294036545786
+      "nav": 239.5498,
+      "ret_1m": 1.832779002067686,
+      "ret_1y": -8.838798070434716,
+      "ret_3y": 9.80613768784342
     },
     {
       "code": 120503,
       "label": "Axis ELSS Direct Growth",
       "bucket": "elss",
       "name": "Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option",
-      "nav": 118.0275,
-      "ret_1m": 12.52985398362978,
-      "ret_1y": 5.310677050931778,
-      "ret_3y": 12.753833975274787
+      "nav": 117.1417,
+      "ret_1m": 11.077006520961996,
+      "ret_1y": 4.770472223783262,
+      "ret_3y": 12.362559098339299
     }
   ],
   "nfo_headlines": [
-    "New NFO alert! Franklin US Equity IFSC Fund\u2014See full offer period, minimum investment amount, benchmark, other details - Livemint",
+    "New NFO alert! Invesco India Financial Services Debt Fund\u2014See full offer period, minimum investment amount, more details - Livemint",
+    "Axis MF launches Nifty LargeMidcap 250 Index Fund: NFO dates, key details - Business Standard",
+    "Mirae Asset Contra Fund NFO: Subscription opens November 27, closes December 11 - Upstox",
     "NFO Warning: When to Skip a New Fund Offer in India - Value Research",
-    "SBI Mutual Fund launches BSE India Defence ETF fund of funds - BusinessLine",
-    "SBI Defence FOF NFO opens today: HAL to BEL, 5 stocks make up over 50% of underlying ETF portfolio - Upstox",
     "NFO Alert: Groww Mutual Fund Launches Groww Small Cap Fund: NFO Details, Strategy & Insights - Groww",
-    "SBI Defence ETF Fund of Fund opens today: 5 stocks account for over 53% of its portfolio. Should investors subscribe? - Livemint"
+    "Mirae Asset Mutual Fund launches contra fund - Cafemutual"
   ]
 }
