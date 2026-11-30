@@ -1,127 +1,127 @@
 {
-  "saved_at": "27 Nov 2026 | 7:56 PM IST",
+  "saved_at": "30 Nov 2026 | 9:45 PM IST",
   "universe": 800,
-  "candidates": 30,
+  "candidates": 71,
   "items": [
     {
-      "symbol": "JUSTDIAL",
-      "name": "Just Dial Limited",
-      "price": 688.0499877929688,
-      "ret_1d": 5.723724753948511,
-      "vol_ratio": 10.37,
-      "score": 112.3
+      "symbol": "JSWHL",
+      "name": "JSW Holdings Limited",
+      "price": 11269.0,
+      "ret_1d": 6.411709159584511,
+      "vol_ratio": 22.59,
+      "score": 235.5
     },
     {
-      "symbol": "GOKEX",
-      "name": "Gokaldas Exports Limited",
-      "price": 793.6500244140625,
-      "ret_1d": 7.650054176203791,
-      "vol_ratio": 5.71,
-      "score": 68.5
+      "symbol": "GODFRYPHLP",
+      "name": "Godfrey Phillips India Limited",
+      "price": 1930.0,
+      "ret_1d": 7.401224262659989,
+      "vol_ratio": 21.71,
+      "score": 228.2
     },
     {
-      "symbol": "GALAXYSURF",
-      "name": "Galaxy Surfactants Limited",
-      "price": 2079.199951171875,
-      "ret_1d": 2.011578892268484,
-      "vol_ratio": 6.38,
-      "score": 66.9
+      "symbol": "BVCL",
+      "name": "Barak Valley Cements Limited",
+      "price": 35.7599983215332,
+      "ret_1d": 3.4722132539311223,
+      "vol_ratio": 14.21,
+      "score": 147.3
     },
     {
-      "symbol": "ARENTERP",
-      "name": "Rajdarshan Industries Limited",
-      "price": 32.459999084472656,
-      "ret_1d": 0.030811467790847757,
-      "vol_ratio": 6.63,
-      "score": 66.4
+      "symbol": "BALAMINES",
+      "name": "Balaji Amines Limited",
+      "price": 1911.800048828125,
+      "ret_1d": 6.661460767001182,
+      "vol_ratio": 11.81,
+      "score": 128.1
     },
     {
-      "symbol": "HAPPSTMNDS",
-      "name": "Happiest Minds Technologies Limited",
-      "price": 290.5,
-      "ret_1d": 1.9477057572246714,
-      "vol_ratio": 6.28,
-      "score": 65.7
+      "symbol": "KEC",
+      "name": "KEC International Limited",
+      "price": 295.6000061035156,
+      "ret_1d": 1.0771050658238357,
+      "vol_ratio": 11.63,
+      "score": 117.9
     },
     {
-      "symbol": "EASTSILK",
-      "name": "Eastern Silk Industries Limited",
-      "price": 84.98999786376953,
-      "ret_1d": 4.92592328860435,
-      "vol_ratio": 5.46,
-      "score": 62.0
+      "symbol": "BOSCHLTD",
+      "name": "Bosch Limited",
+      "price": 53100.0,
+      "ret_1d": 7.99267846247711,
+      "vol_ratio": 9.61,
+      "score": 108.1
     },
     {
-      "symbol": "DWARKESH",
-      "name": "Dwarikesh Sugar Industries Limited",
-      "price": 49.41999816894531,
-      "ret_1d": 7.903927930539201,
-      "vol_ratio": 4.95,
-      "score": 61.4
+      "symbol": "DTIL",
+      "name": "Dhunseri Tea & Industries Limited",
+      "price": 159.94000244140625,
+      "ret_1d": -1.0578357684152828,
+      "vol_ratio": 10.0,
+      "score": 100.0
     },
     {
-      "symbol": "BSL",
-      "name": "BSL Limited",
-      "price": 120.25,
-      "ret_1d": 0.48466770279036453,
-      "vol_ratio": 5.6,
-      "score": 56.7
+      "symbol": "CINEVISTA",
+      "name": "Cinevista Limited",
+      "price": 14.210000038146973,
+      "ret_1d": 2.5992754278830077,
+      "vol_ratio": 9.33,
+      "score": 97.2
     },
     {
-      "symbol": "BHARATWIRE",
-      "name": "Bharat Wire Ropes Limited",
-      "price": 148.2899932861328,
-      "ret_1d": 3.9173065574192867,
-      "vol_ratio": 4.51,
-      "score": 51.0
+      "symbol": "COFORGE",
+      "name": "Coforge Limited",
+      "price": 2099.89990234375,
+      "ret_1d": 1.3954564144736947,
+      "vol_ratio": 8.42,
+      "score": 86.3
     },
     {
-      "symbol": "ASIANHOTNR",
-      "name": "Asian Hotels (North) Limited",
-      "price": 330.5,
-      "ret_1d": 3.7188157321494275,
-      "vol_ratio": 3.89,
-      "score": 44.5
+      "symbol": "ALKYLAMINE",
+      "name": "Alkyl Amines Chemicals Limited",
+      "price": 1581.0,
+      "ret_1d": 5.084745762711873,
+      "vol_ratio": 7.66,
+      "score": 84.2
     },
     {
-      "symbol": "ESCORTS",
-      "name": "Escorts Limited",
-      "price": 2576.300048828125,
-      "ret_1d": 4.774498806253669,
-      "vol_ratio": 3.72,
-      "score": 44.4
+      "symbol": "BAJAJHLDNG",
+      "name": "Bajaj Holdings & Investment Limited",
+      "price": 12558.0,
+      "ret_1d": 7.305819020763904,
+      "vol_ratio": 6.36,
+      "score": 74.5
     },
     {
-      "symbol": "ASHIANA",
-      "name": "Ashiana Housing Limited",
-      "price": 361.29998779296875,
-      "ret_1d": 0.3332356759550237,
-      "vol_ratio": 4.1,
-      "score": 41.5
+      "symbol": "GANGESSECU",
+      "name": "Ganges Securities Limited",
+      "price": 118.58000183105469,
+      "ret_1d": 5.479455401566624,
+      "vol_ratio": 6.33,
+      "score": 71.5
     },
     {
-      "symbol": "DALMIASUG",
-      "name": "Dalmia Bharat Sugar and Industries Limited",
-      "price": 486.04998779296875,
-      "ret_1d": 7.735785075615476,
-      "vol_ratio": 2.98,
-      "score": 41.4
+      "symbol": "ARVINDFASN",
+      "name": "Arvind Fashions Limited",
+      "price": 355.29998779296875,
+      "ret_1d": 1.7614188755528781,
+      "vol_ratio": 5.27,
+      "score": 55.3
     },
     {
-      "symbol": "GMDCLTD",
-      "name": "Gujarat Mineral Development Corporation Limited",
-      "price": 466.0,
-      "ret_1d": 2.282702756180699,
-      "vol_ratio": 3.6,
-      "score": 39.4
+      "symbol": "GTNTEX",
+      "name": "GTN Textiles Limited",
+      "price": 8.800000190734863,
+      "ret_1d": -1.5659887720311794,
+      "vol_ratio": 5.48,
+      "score": 54.8
     },
     {
-      "symbol": "GRSE",
-      "name": "Garden Reach Shipbuilders & Engineers Limited",
-      "price": 2144.0,
-      "ret_1d": 4.463072598651308,
-      "vol_ratio": 3.15,
-      "score": 38.2
+      "symbol": "IPCALAB",
+      "name": "IPCA Laboratories Limited",
+      "price": 1756.5999755859375,
+      "ret_1d": -1.4751275151711485,
+      "vol_ratio": 5.44,
+      "score": 54.4
     }
   ]
 }
