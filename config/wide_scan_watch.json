@@ -1,16 +1,156 @@
 {
-  "saved_at": "30 Nov 2026 | 8:17 PM IST",
+  "saved_at": "30 Nov 2026 | 10:43 PM IST",
   "captured_day": "2026-11-30",
-  "count": 1,
+  "count": 15,
   "items": [
     {
-      "symbol": "JINDRILL",
-      "name": "Jindal Drilling And Industries Limited",
-      "capture_price": 544.1500244140625,
-      "capture_ret_1d": 9.962618511160336,
-      "capture_ret_5d": 7.816526897734377,
-      "capture_vol_ratio": 84.21356411396903,
-      "capture_score": 31.955142213392403,
+      "symbol": "KITEX",
+      "name": "Kitex Garments Limited",
+      "capture_price": 153.5800018310547,
+      "capture_ret_1d": 19.993752945072107,
+      "capture_ret_5d": 16.392577023928958,
+      "capture_vol_ratio": 40.701522688675496,
+      "capture_score": 49.72990549246166,
+      "captured_at": "2026-11-30"
+    },
+    {
+      "symbol": "DELTACORP",
+      "name": "Delta Corp Limited",
+      "capture_price": 85.5999984741211,
+      "capture_ret_1d": 19.988790115281496,
+      "capture_ret_5d": 11.60365303780222,
+      "capture_vol_ratio": 16.677206645015154,
+      "capture_score": 48.04782670156857,
+      "captured_at": "2026-11-30"
+    },
+    {
+      "symbol": "NAHARSPING",
+      "name": "Nahar Spinning Mills Limited",
+      "capture_price": 281.1499938964844,
+      "capture_ret_1d": 14.942758332352879,
+      "capture_ret_5d": 11.900495083177853,
+      "capture_vol_ratio": 21.832206880107517,
+      "capture_score": 42.096483277935704,
+      "captured_at": "2026-11-30"
+    },
+    {
+      "symbol": "KELLTONTEC",
+      "name": "Kellton Tech Solutions Limited",
+      "capture_price": 12.890000343322754,
+      "capture_ret_1d": 14.57778082953558,
+      "capture_ret_5d": 11.505189233809343,
+      "capture_vol_ratio": 37.425652938646984,
+      "capture_score": 41.52015322727597,
+      "captured_at": "2026-11-30"
+    },
+    {
+      "symbol": "HIMATSEIDE",
+      "name": "Himatsingka Seide Limited",
+      "capture_price": 63.72999954223633,
+      "capture_ret_1d": 13.09671919779114,
+      "capture_ret_5d": 14.150093949642994,
+      "capture_vol_ratio": 18.217164024883584,
+      "capture_score": 40.66859591972442,
+      "captured_at": "2026-11-30"
+    },
+    {
+      "symbol": "OMAXAUTO",
+      "name": "Omax Autos Limited",
+      "capture_price": 221.16000366210938,
+      "capture_ret_1d": 13.555149876709827,
+      "capture_ret_5d": 10.77385946566951,
+      "capture_vol_ratio": 18.885959987228098,
+      "capture_score": 40.03703066503612,
+      "captured_at": "2026-11-30"
+    },
+    {
+      "symbol": "PILANIINVS",
+      "name": "Pilani Investment and Industries Corporation Limited",
+      "capture_price": 4393.10009765625,
+      "capture_ret_1d": 12.62626231014885,
+      "capture_ret_5d": 10.727160621455578,
+      "capture_vol_ratio": 54.56754668383773,
+      "capture_score": 38.90602098968807,
+      "captured_at": "2026-11-30"
+    },
+    {
+      "symbol": "CENTENKA",
+      "name": "Century Enka Limited",
+      "capture_price": 505.45001220703125,
+      "capture_ret_1d": 12.322224934895832,
+      "capture_ret_5d": 9.416603279686608,
+      "capture_vol_ratio": 150.25214132291705,
+      "capture_score": 38.08248106976531,
+      "captured_at": "2026-11-30"
+    },
+    {
+      "symbol": "KUANTUM",
+      "name": "Kuantum Papers Limited",
+      "capture_price": 70.33999633789062,
+      "capture_ret_1d": 11.33269388751219,
+      "capture_ret_5d": 8.01596033652283,
+      "capture_vol_ratio": 5.623690717541866,
+      "capture_score": 36.40481878279762,
+      "captured_at": "2026-11-30"
+    },
+    {
+      "symbol": "RPGLIFE",
+      "name": "RPG Life Sciences Limited",
+      "capture_price": 2783.89990234375,
+      "capture_ret_1d": 10.144407610039563,
+      "capture_ret_5d": 9.563540845345964,
+      "capture_vol_ratio": 14.674641741738357,
+      "capture_score": 35.52052842791856,
+      "captured_at": "2026-11-30"
+    },
+    {
+      "symbol": "FCL",
+      "name": "Fineotex Chemical Limited",
+      "capture_price": 47.88999938964844,
+      "capture_ret_1d": 12.154563311421596,
+      "capture_ret_5d": 6.849620070788931,
+      "capture_vol_ratio": 10.920816539894377,
+      "capture_score": 34.58547597370591,
+      "captured_at": "2026-11-30"
+    },
+    {
+      "symbol": "NRBBEARING",
+      "name": "NRB Bearing Limited",
+      "capture_price": 473.3999938964844,
+      "capture_ret_1d": 8.403934202789621,
+      "capture_ret_5d": 10.74979070703539,
+      "capture_vol_ratio": 8.410926272216273,
+      "capture_score": 33.84714779080993,
+      "captured_at": "2026-11-30"
+    },
+    {
+      "symbol": "ICIL",
+      "name": "Indo Count Industries Limited",
+      "capture_price": 641.5999755859375,
+      "capture_ret_1d": 8.451656873460589,
+      "capture_ret_5d": 10.573024659360186,
+      "capture_vol_ratio": 15.201999539842467,
+      "capture_score": 33.84254687892877,
+      "captured_at": "2026-11-30"
+    },
+    {
+      "symbol": "RVHL",
+      "name": "Ravinder Heights Limited",
+      "capture_price": 42.33000183105469,
+      "capture_ret_1d": 11.044079268450723,
+      "capture_ret_5d": 4.647715779124795,
+      "capture_vol_ratio": 7.095080445544554,
+      "capture_score": 33.25289512214087,
+      "captured_at": "2026-11-30"
+    },
+    {
+      "symbol": "EIMCOELECO",
+      "name": "Eimco Elecon (India) Limited",
+      "capture_price": 2893.60009765625,
+      "capture_ret_1d": 9.29556553942399,
+      "capture_ret_5d": 16.950939890114025,
+      "capture_vol_ratio": 3.968257078475556,
+      "capture_score": 32.96053592275092,
       "captured_at": "2026-11-30"
     }
   ]
