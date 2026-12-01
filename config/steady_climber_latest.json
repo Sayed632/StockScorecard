@@ -1,55 +1,55 @@
 {
-  "saved_at": "28 Nov 2026 | 1:36 AM IST",
+  "saved_at": "01 Dec 2026 | 5:41 AM IST",
   "universe": 700,
   "candidates": 6,
   "items": [
     {
       "symbol": "BAFNAPH",
       "name": "Bafna Pharmaceuticals Limited",
-      "price": 532.5999755859375,
-      "ret_60": 91.9,
+      "price": 559.2000122070312,
+      "ret_60": 92.1,
       "r2": 0.912,
       "score": 77.6
     },
     {
       "symbol": "CUBEXTUB",
       "name": "Cubex Tubings Limited",
-      "price": 202.92999267578125,
-      "ret_60": 165.5,
-      "r2": 0.771,
-      "score": 70.6
+      "price": 206.97999572753906,
+      "ret_60": 167.4,
+      "r2": 0.756,
+      "score": 69.8
     },
     {
       "symbol": "ALICON",
       "name": "Alicon Castalloy Limited",
-      "price": 983.9000244140625,
-      "ret_60": 44.5,
-      "r2": 0.818,
-      "score": 58.7
+      "price": 1018.1500244140625,
+      "ret_60": 49.2,
+      "r2": 0.821,
+      "score": 60.7
     },
     {
       "symbol": "DRREDDY",
       "name": "Dr. Reddy's Laboratories Limited",
-      "price": 1392.0,
-      "ret_60": 18.3,
-      "r2": 0.886,
-      "score": 51.6
+      "price": 1381.699951171875,
+      "ret_60": 17.3,
+      "r2": 0.895,
+      "score": 51.7
     },
     {
       "symbol": "HITECHCORP",
       "name": "Hitech Corporation Limited",
-      "price": 414.04998779296875,
-      "ret_60": 23.5,
-      "r2": 0.824,
-      "score": 50.6
+      "price": 413.95001220703125,
+      "ret_60": 24.7,
+      "r2": 0.825,
+      "score": 51.1
     },
     {
       "symbol": "INDHOTEL",
       "name": "The Indian Hotels Company Limited",
-      "price": 886.7000122070312,
-      "ret_60": 23.4,
-      "r2": 0.795,
-      "score": 49.1
+      "price": 884.7999877929688,
+      "ret_60": 25.3,
+      "r2": 0.807,
+      "score": 50.4
     }
   ]
 }
