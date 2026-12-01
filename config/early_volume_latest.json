@@ -1,5 +1,5 @@
 {
-  "saved_at": "30 Nov 2026 | 9:45 PM IST",
+  "saved_at": "02 Dec 2026 | 4:45 AM IST",
   "universe": 800,
   "candidates": 71,
   "items": [
@@ -16,8 +16,8 @@
       "name": "Godfrey Phillips India Limited",
       "price": 1930.0,
       "ret_1d": 7.401224262659989,
-      "vol_ratio": 21.71,
-      "score": 228.2
+      "vol_ratio": 21.72,
+      "score": 228.3
     },
     {
       "symbol": "BVCL",
@@ -32,8 +32,8 @@
       "name": "Balaji Amines Limited",
       "price": 1911.800048828125,
       "ret_1d": 6.661460767001182,
-      "vol_ratio": 11.81,
-      "score": 128.1
+      "vol_ratio": 11.83,
+      "score": 128.3
     },
     {
       "symbol": "KEC",
@@ -48,8 +48,8 @@
       "name": "Bosch Limited",
       "price": 53100.0,
       "ret_1d": 7.99267846247711,
-      "vol_ratio": 9.61,
-      "score": 108.1
+      "vol_ratio": 9.62,
+      "score": 108.2
     },
     {
       "symbol": "DTIL",
@@ -88,8 +88,8 @@
       "name": "Bajaj Holdings & Investment Limited",
       "price": 12558.0,
       "ret_1d": 7.305819020763904,
-      "vol_ratio": 6.36,
-      "score": 74.5
+      "vol_ratio": 6.37,
+      "score": 74.7
     },
     {
       "symbol": "GANGESSECU",
@@ -116,12 +116,12 @@
       "score": 54.8
     },
     {
-      "symbol": "IPCALAB",
-      "name": "IPCA Laboratories Limited",
-      "price": 1756.5999755859375,
-      "ret_1d": -1.4751275151711485,
-      "vol_ratio": 5.44,
-      "score": 54.4
+      "symbol": "HCC",
+      "name": "Hindustan Construction Company Limited",
+      "price": 15.699999809265137,
+      "ret_1d": -1.9362924121478886,
+      "vol_ratio": 5.45,
+      "score": 54.5
     }
   ]
 }
