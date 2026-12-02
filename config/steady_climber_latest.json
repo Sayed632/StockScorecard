@@ -1,55 +1,55 @@
 {
-  "saved_at": "01 Dec 2026 | 5:41 AM IST",
+  "saved_at": "02 Dec 2026 | 2:42 PM IST",
   "universe": 700,
   "candidates": 6,
   "items": [
     {
       "symbol": "BAFNAPH",
       "name": "Bafna Pharmaceuticals Limited",
-      "price": 559.2000122070312,
-      "ret_60": 92.1,
-      "r2": 0.912,
-      "score": 77.6
-    },
-    {
-      "symbol": "CUBEXTUB",
-      "name": "Cubex Tubings Limited",
-      "price": 206.97999572753906,
-      "ret_60": 167.4,
-      "r2": 0.756,
-      "score": 69.8
+      "price": 647.2999877929688,
+      "ret_60": 110.2,
+      "r2": 0.909,
+      "score": 77.4
     },
     {
       "symbol": "ALICON",
       "name": "Alicon Castalloy Limited",
-      "price": 1018.1500244140625,
-      "ret_60": 49.2,
-      "r2": 0.821,
-      "score": 60.7
+      "price": 987.4000244140625,
+      "ret_60": 49.0,
+      "r2": 0.815,
+      "score": 60.3
     },
     {
-      "symbol": "DRREDDY",
-      "name": "Dr. Reddy's Laboratories Limited",
-      "price": 1381.699951171875,
-      "ret_60": 17.3,
-      "r2": 0.895,
-      "score": 51.7
-    },
-    {
-      "symbol": "HITECHCORP",
-      "name": "Hitech Corporation Limited",
-      "price": 413.95001220703125,
-      "ret_60": 24.7,
-      "r2": 0.825,
-      "score": 51.1
+      "symbol": "AJMERA",
+      "name": "Ajmera Realty & Infra India Limited",
+      "price": 157.05999755859375,
+      "ret_60": 37.0,
+      "r2": 0.783,
+      "score": 53.9
     },
     {
       "symbol": "INDHOTEL",
       "name": "The Indian Hotels Company Limited",
-      "price": 884.7999877929688,
-      "ret_60": 25.3,
-      "r2": 0.807,
-      "score": 50.4
+      "price": 912.8499755859375,
+      "ret_60": 25.4,
+      "r2": 0.845,
+      "score": 52.5
+    },
+    {
+      "symbol": "DRREDDY",
+      "name": "Dr. Reddy's Laboratories Limited",
+      "price": 1362.5,
+      "ret_60": 17.8,
+      "r2": 0.899,
+      "score": 52.1
+    },
+    {
+      "symbol": "HITECHCORP",
+      "name": "Hitech Corporation Limited",
+      "price": 410.5,
+      "ret_60": 22.3,
+      "r2": 0.812,
+      "score": 49.6
     }
   ]
 }
