@@ -1,5 +1,5 @@
 {
-  "saved_at": "02 Dec 2026 | 9:28 AM IST",
+  "saved_at": "02 Dec 2026 | 1:13 PM IST",
   "captured_day": "2026-12-02",
   "count": 15,
   "items": [
@@ -14,13 +14,43 @@
       "captured_at": "2026-12-02"
     },
     {
-      "symbol": "HATSUN",
-      "name": "Hatsun Agro Product Limited",
-      "capture_price": 1198.9000244140625,
-      "capture_ret_1d": 8.941392495598599,
-      "capture_ret_5d": 13.013154734897924,
-      "capture_vol_ratio": 18.63586535313884,
-      "capture_score": 35.28427515193259,
+      "symbol": "INDNIPPON",
+      "name": "India Nippon Electricals Limited",
+      "capture_price": 1301.800048828125,
+      "capture_ret_1d": 14.263143424521596,
+      "capture_ret_5d": 13.90323046808286,
+      "capture_vol_ratio": 106.54489838675885,
+      "capture_score": 41.981902773254916,
+      "captured_at": "2026-12-02"
+    },
+    {
+      "symbol": "DHANBANK",
+      "name": "Dhanlaxmi Bank Limited",
+      "capture_price": 43.65999984741211,
+      "capture_ret_1d": 14.203506069040728,
+      "capture_ret_5d": 14.173634756918307,
+      "capture_vol_ratio": 4.940138699154583,
+      "capture_score": 41.76553424438862,
+      "captured_at": "2026-12-02"
+    },
+    {
+      "symbol": "SAKHTISUG",
+      "name": "Sakthi Sugars Limited",
+      "capture_price": 20.84000015258789,
+      "capture_ret_1d": 9.28159667587234,
+      "capture_ret_5d": 14.568441675241338,
+      "capture_vol_ratio": 4.885963532465215,
+      "capture_score": 35.78072472724214,
+      "captured_at": "2026-12-02"
+    },
+    {
+      "symbol": "GMMPFAUDLR",
+      "name": "GMM Pfaudler Limited",
+      "capture_price": 1509.4000244140625,
+      "capture_ret_1d": 5.997192725706646,
+      "capture_ret_5d": 26.10911468173651,
+      "capture_vol_ratio": 4.380109145621286,
+      "capture_score": 33.855257991940896,
       "captured_at": "2026-12-02"
     },
     {
@@ -29,48 +59,88 @@
       "capture_price": 239.5800018310547,
       "capture_ret_1d": 10.242956817881165,
       "capture_ret_5d": 13.389185216457932,
-      "capture_vol_ratio": 3.5378349041161976,
-      "capture_score": 31.129102623682464,
+      "capture_vol_ratio": 3.889432967487379,
+      "capture_score": 32.53549487716719,
       "captured_at": "2026-12-02"
     },
     {
-      "symbol": "ORTEL",
-      "name": "Ortel Communications Limited",
-      "capture_price": 1.4500000476837158,
-      "capture_ret_1d": 4.316551266641588,
-      "capture_ret_5d": 16.000003814697262,
-      "capture_vol_ratio": 5.311097615022241,
-      "capture_score": 29.91655260178563,
+      "symbol": "MACPOWER",
+      "name": "Macpower CNC Machines Limited",
+      "capture_price": 2517.300048828125,
+      "capture_ret_1d": 9.347984103339746,
+      "capture_ret_5d": 23.20983206444376,
+      "capture_vol_ratio": 3.294865740486519,
+      "capture_score": 32.52048510850909,
       "captured_at": "2026-12-02"
     },
     {
-      "symbol": "GANGESSECU",
-      "name": "Ganges Securities Limited",
-      "capture_price": 118.58000183105469,
-      "capture_ret_1d": 5.479455401566624,
-      "capture_ret_5d": 5.9790888174990675,
-      "capture_vol_ratio": 6.289292680422954,
-      "capture_score": 26.575346481879947,
+      "symbol": "AMRUTANJAN",
+      "name": "Amrutanjan Health Care Limited",
+      "capture_price": 556.0,
+      "capture_ret_1d": 6.564446574029703,
+      "capture_ret_5d": 8.181727170779784,
+      "capture_vol_ratio": 9.146998232908194,
+      "capture_score": 30.74094039860857,
       "captured_at": "2026-12-02"
     },
     {
-      "symbol": "DHANBANK",
-      "name": "Dhanlaxmi Bank Limited",
-      "capture_price": 44.27000045776367,
-      "capture_ret_1d": 15.799113230054784,
-      "capture_ret_5d": 15.768824567527172,
-      "capture_vol_ratio": 1.132518261915638,
-      "capture_score": 24.478024474700252,
+      "symbol": "MAXIND",
+      "name": "Max India Limited",
+      "capture_price": 162.77000427246094,
+      "capture_ret_1d": 10.002029417897361,
+      "capture_ret_5d": 11.892488421382996,
+      "capture_vol_ratio": 2.997189321579914,
+      "capture_score": 28.15356353528054,
       "captured_at": "2026-12-02"
     },
     {
-      "symbol": "NBIFIN",
-      "name": "N. B. I. Industrial Finance Company Limited",
-      "capture_price": 1914.4000244140625,
-      "capture_ret_1d": 4.423715345329193,
-      "capture_ret_5d": 6.818439714959479,
-      "capture_vol_ratio": 8.413249211356467,
-      "capture_score": 24.423715345329192,
+      "symbol": "NELCAST",
+      "name": "Nelcast Limited",
+      "capture_price": 155.89999389648438,
+      "capture_ret_1d": 6.56185279868402,
+      "capture_ret_5d": 1.882100080781246,
+      "capture_vol_ratio": 16.026018817557055,
+      "capture_score": 27.874223358420824,
+      "captured_at": "2026-12-02"
+    },
+    {
+      "symbol": "HATSUN",
+      "name": "Hatsun Agro Product Limited",
+      "capture_price": 1147.5,
+      "capture_ret_1d": 4.2707860063607495,
+      "capture_ret_5d": 8.167980997143665,
+      "capture_vol_ratio": 83.65447428576225,
+      "capture_score": 27.12957935536103,
+      "captured_at": "2026-12-02"
+    },
+    {
+      "symbol": "HILTON",
+      "name": "Hilton Metal Forging Limited",
+      "capture_price": 15.75,
+      "capture_ret_1d": 5.070048302109775,
+      "capture_ret_5d": 5.98923528859463,
+      "capture_vol_ratio": 4.968541044074385,
+      "capture_score": 25.95822213882927,
+      "captured_at": "2026-12-02"
+    },
+    {
+      "symbol": "HUBTOWN",
+      "name": "Hubtown Limited",
+      "capture_price": 237.13999938964844,
+      "capture_ret_1d": 8.705022243628902,
+      "capture_ret_5d": 22.1112271453076,
+      "capture_vol_ratio": 1.8232000370501469,
+      "capture_score": 25.477756341412928,
+      "captured_at": "2026-12-02"
+    },
+    {
+      "symbol": "PATSPINLTD",
+      "name": "Patspin India Limited",
+      "capture_price": 5.940000057220459,
+      "capture_ret_1d": 4.761904361436842,
+      "capture_ret_5d": 4.761904361436842,
+      "capture_vol_ratio": 7.3938597539123165,
+      "capture_score": 24.76190436143684,
       "captured_at": "2026-12-02"
     },
     {
@@ -81,76 +151,6 @@
       "capture_ret_5d": -0.9975111717826612,
       "capture_vol_ratio": 10.045301898068084,
       "capture_score": 24.199477381460603,
-      "captured_at": "2026-12-02"
-    },
-    {
-      "symbol": "BVCL",
-      "name": "Barak Valley Cements Limited",
-      "capture_price": 35.7599983215332,
-      "capture_ret_1d": 3.4722132539311223,
-      "capture_ret_5d": 0.8175841298274644,
-      "capture_vol_ratio": 15.838716476549392,
-      "capture_score": 23.472213253931123,
-      "captured_at": "2026-12-02"
-    },
-    {
-      "symbol": "HILTON",
-      "name": "Hilton Metal Forging Limited",
-      "capture_price": 16.209999084472656,
-      "capture_ret_1d": 8.13875471636174,
-      "capture_ret_5d": 9.084787745528633,
-      "capture_vol_ratio": 1.7700422664944342,
-      "capture_score": 20.02635043654685,
-      "captured_at": "2026-12-02"
-    },
-    {
-      "symbol": "NELCAST",
-      "name": "Nelcast Limited",
-      "capture_price": 157.6300048828125,
-      "capture_ret_1d": 7.744361992286741,
-      "capture_ret_5d": 3.012678396050217,
-      "capture_vol_ratio": 2.5227056524104743,
-      "capture_score": 19.384057000385987,
-      "captured_at": "2026-12-02"
-    },
-    {
-      "symbol": "NOVARTIND",
-      "name": "Novartis India Limited",
-      "capture_price": 1591.5999755859375,
-      "capture_ret_1d": 5.683929321775394,
-      "capture_ret_5d": 14.470652160457487,
-      "capture_vol_ratio": 1.561541563454116,
-      "capture_score": 18.13160969610706,
-      "captured_at": "2026-12-02"
-    },
-    {
-      "symbol": "ANKITMETAL",
-      "name": "Ankit Metal & Power Limited",
-      "capture_price": 2.0,
-      "capture_ret_1d": 9.890106723095894,
-      "capture_ret_5d": 17.647055523618384,
-      "capture_vol_ratio": 0.012302021687818562,
-      "capture_score": 18.044597500981506,
-      "captured_at": "2026-12-02"
-    },
-    {
-      "symbol": "FLFL",
-      "name": "Future Lifestyle Fashions Limited",
-      "capture_price": 0.8500000238418579,
-      "capture_ret_1d": 8.974366028163349,
-      "capture_ret_5d": 19.718316835298854,
-      "capture_vol_ratio": 0.26533335839551886,
-      "capture_score": 17.670650126150615,
-      "captured_at": "2026-12-02"
-    },
-    {
-      "symbol": "MACPOWER",
-      "name": "Macpower CNC Machines Limited",
-      "capture_price": 2490.0,
-      "capture_ret_1d": 8.162108265190104,
-      "capture_ret_5d": 21.87362487172937,
-      "capture_vol_ratio": 1.0979957168744165,
-      "capture_score": 17.450298623333403,
       "captured_at": "2026-12-02"
     }
   ]
