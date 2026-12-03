@@ -1,127 +1,63 @@
 {
-  "saved_at": "02 Dec 2026 | 4:45 AM IST",
+  "saved_at": "03 Dec 2026 | 9:53 AM IST",
   "universe": 800,
-  "candidates": 71,
+  "candidates": 7,
   "items": [
     {
-      "symbol": "JSWHL",
-      "name": "JSW Holdings Limited",
-      "price": 11269.0,
-      "ret_1d": 6.411709159584511,
-      "vol_ratio": 22.59,
-      "score": 235.5
+      "symbol": "HATSUN",
+      "name": "Hatsun Agro Product Limited",
+      "price": 1121.699951171875,
+      "ret_1d": 1.926392655327125,
+      "vol_ratio": 14.02,
+      "score": 143.1
     },
     {
-      "symbol": "GODFRYPHLP",
-      "name": "Godfrey Phillips India Limited",
-      "price": 1930.0,
-      "ret_1d": 7.401224262659989,
-      "vol_ratio": 21.72,
-      "score": 228.3
+      "symbol": "BFUTILITIE",
+      "name": "BF Utilities Limited",
+      "price": 474.29998779296875,
+      "ret_1d": 4.39088399283698,
+      "vol_ratio": 6.72,
+      "score": 73.8
     },
     {
-      "symbol": "BVCL",
-      "name": "Barak Valley Cements Limited",
-      "price": 35.7599983215332,
-      "ret_1d": 3.4722132539311223,
-      "vol_ratio": 14.21,
-      "score": 147.3
+      "symbol": "BAFNAPH",
+      "name": "Bafna Pharmaceuticals Limited",
+      "price": 616.5,
+      "ret_1d": 4.998718277364778,
+      "vol_ratio": 5.02,
+      "score": 57.7
     },
     {
-      "symbol": "BALAMINES",
-      "name": "Balaji Amines Limited",
-      "price": 1911.800048828125,
-      "ret_1d": 6.661460767001182,
-      "vol_ratio": 11.83,
-      "score": 128.3
+      "symbol": "CUBEXTUB",
+      "name": "Cubex Tubings Limited",
+      "price": 240.0,
+      "ret_1d": 5.180124333255498,
+      "vol_ratio": 4.15,
+      "score": 49.3
     },
     {
-      "symbol": "KEC",
-      "name": "KEC International Limited",
-      "price": 295.6000061035156,
-      "ret_1d": 1.0771050658238357,
-      "vol_ratio": 11.63,
-      "score": 117.9
+      "symbol": "CYIENT",
+      "name": "Cyient Limited",
+      "price": 1283.5,
+      "ret_1d": 4.707125866656359,
+      "vol_ratio": 4.16,
+      "score": 48.6
     },
     {
-      "symbol": "BOSCHLTD",
-      "name": "Bosch Limited",
-      "price": 53100.0,
-      "ret_1d": 7.99267846247711,
-      "vol_ratio": 9.62,
-      "score": 108.2
-    },
-    {
-      "symbol": "DTIL",
-      "name": "Dhunseri Tea & Industries Limited",
-      "price": 159.94000244140625,
-      "ret_1d": -1.0578357684152828,
-      "vol_ratio": 10.0,
-      "score": 100.0
-    },
-    {
-      "symbol": "CINEVISTA",
-      "name": "Cinevista Limited",
-      "price": 14.210000038146973,
-      "ret_1d": 2.5992754278830077,
-      "vol_ratio": 9.33,
-      "score": 97.2
-    },
-    {
-      "symbol": "COFORGE",
-      "name": "Coforge Limited",
-      "price": 2099.89990234375,
-      "ret_1d": 1.3954564144736947,
-      "vol_ratio": 8.42,
-      "score": 86.3
-    },
-    {
-      "symbol": "ALKYLAMINE",
-      "name": "Alkyl Amines Chemicals Limited",
-      "price": 1581.0,
-      "ret_1d": 5.084745762711873,
-      "vol_ratio": 7.66,
-      "score": 84.2
-    },
-    {
-      "symbol": "BAJAJHLDNG",
-      "name": "Bajaj Holdings & Investment Limited",
-      "price": 12558.0,
-      "ret_1d": 7.305819020763904,
-      "vol_ratio": 6.37,
-      "score": 74.7
+      "symbol": "ABAN",
+      "name": "Aban Offshore Limited",
+      "price": 15.699999809265137,
+      "ret_1d": 7.387140438850648,
+      "vol_ratio": 3.19,
+      "score": 43.0
     },
     {
       "symbol": "GANGESSECU",
       "name": "Ganges Securities Limited",
-      "price": 118.58000183105469,
-      "ret_1d": 5.479455401566624,
-      "vol_ratio": 6.33,
-      "score": 71.5
-    },
-    {
-      "symbol": "ARVINDFASN",
-      "name": "Arvind Fashions Limited",
-      "price": 355.29998779296875,
-      "ret_1d": 1.7614188755528781,
-      "vol_ratio": 5.27,
-      "score": 55.3
-    },
-    {
-      "symbol": "GTNTEX",
-      "name": "GTN Textiles Limited",
-      "price": 8.800000190734863,
-      "ret_1d": -1.5659887720311794,
-      "vol_ratio": 5.48,
-      "score": 54.8
-    },
-    {
-      "symbol": "HCC",
-      "name": "Hindustan Construction Company Limited",
-      "price": 15.699999809265137,
-      "ret_1d": -1.9362924121478886,
-      "vol_ratio": 5.45,
-      "score": 54.5
+      "price": 118.1500015258789,
+      "ret_1d": -0.36262464035750064,
+      "vol_ratio": 3.47,
+      "score": 34.7
     }
   ]
 }
