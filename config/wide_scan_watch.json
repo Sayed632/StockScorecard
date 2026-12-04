@@ -1,157 +1,157 @@
 {
-  "saved_at": "03 Dec 2026 | 5:53 PM IST",
-  "captured_day": "2026-12-03",
+  "saved_at": "04 Dec 2026 | 9:23 AM IST",
+  "captured_day": "2026-12-04",
   "count": 15,
   "items": [
     {
-      "symbol": "KITEX",
-      "name": "Kitex Garments Limited",
-      "capture_price": 183.89999389648438,
-      "capture_ret_1d": 14.794005867490267,
-      "capture_ret_5d": 49.74350423608147,
-      "capture_vol_ratio": 9.117390671953988,
-      "capture_score": 51.752807040988316,
-      "captured_at": "2026-12-03"
-    },
-    {
-      "symbol": "HEG",
-      "name": "HEG Limited",
-      "capture_price": 376.8999938964844,
-      "capture_ret_1d": 13.592527957432111,
-      "capture_ret_5d": 45.712513941209586,
-      "capture_vol_ratio": 10.773384498384175,
-      "capture_score": 50.31103354891853,
-      "captured_at": "2026-12-03"
-    },
-    {
-      "symbol": "KECL",
-      "name": "Kirloskar Electric Company Limited",
-      "capture_price": 125.4800033569336,
-      "capture_ret_1d": 13.157186443854485,
-      "capture_ret_5d": 22.22871506018349,
-      "capture_vol_ratio": 174.68675451310477,
-      "capture_score": 43.5686740036896,
-      "captured_at": "2026-12-03"
-    },
-    {
-      "symbol": "SKMEGGPROD",
-      "name": "SKM Egg Products Export (India) Limited",
-      "capture_price": 244.6699981689453,
-      "capture_ret_1d": 13.73652088252435,
-      "capture_ret_5d": 15.03596565915184,
-      "capture_vol_ratio": 132.54285903215643,
-      "capture_score": 41.74641303973236,
-      "captured_at": "2026-12-03"
-    },
-    {
-      "symbol": "TOKYOPLAST",
-      "name": "Tokyo Plast International Limited",
-      "capture_price": 96.8499984741211,
-      "capture_ret_1d": 9.994315862988046,
-      "capture_ret_5d": 34.513886769612625,
-      "capture_vol_ratio": 3.8607727733423425,
-      "capture_score": 39.51613049831944,
-      "captured_at": "2026-12-03"
-    },
-    {
-      "symbol": "HAPPSTMNDS",
-      "name": "Happiest Minds Technologies Limited",
-      "capture_price": 308.6000061035156,
-      "capture_ret_1d": 9.998224748185102,
-      "capture_ret_5d": 8.299699204540278,
-      "capture_vol_ratio": 55.484295621121596,
-      "capture_score": 34.90276441941122,
-      "captured_at": "2026-12-03"
+      "symbol": "QUICKHEAL",
+      "name": "Quick Heal Technologies Limited",
+      "capture_price": 164.8699951171875,
+      "capture_ret_1d": 11.41370447174923,
+      "capture_ret_5d": 14.628375873099664,
+      "capture_vol_ratio": 6.237906972023528,
+      "capture_score": 38.81637692168396,
+      "captured_at": "2026-12-04"
     },
     {
       "symbol": "SOMATEX",
       "name": "Soma Textiles & Industries Limited",
-      "capture_price": 70.7300033569336,
-      "capture_ret_1d": 10.000000000000009,
-      "capture_ret_5d": 8.116792015608665,
-      "capture_vol_ratio": 5.004144953419253,
-      "capture_score": 34.840877205463045,
-      "captured_at": "2026-12-03"
+      "capture_price": 76.9800033569336,
+      "capture_ret_1d": 19.72006174707195,
+      "capture_ret_5d": 17.670445600036388,
+      "capture_vol_ratio": 1.7231544295024723,
+      "capture_score": 36.74134777450896,
+      "captured_at": "2026-12-04"
     },
     {
-      "symbol": "CYIENT",
-      "name": "Cyient Limited",
-      "capture_price": 1320.4000244140625,
-      "capture_ret_1d": 7.717406739898225,
-      "capture_ret_5d": 14.907323337186341,
-      "capture_vol_ratio": 13.539572757316616,
-      "capture_score": 34.47845125589309,
-      "captured_at": "2026-12-03"
+      "symbol": "KAPSTON",
+      "name": "Kapston Facilities Management Limited",
+      "capture_price": 628.7000122070312,
+      "capture_ret_1d": 7.617254205778745,
+      "capture_ret_5d": 17.546983435547393,
+      "capture_vol_ratio": 2.145979311440831,
+      "capture_score": 23.866066495139407,
+      "captured_at": "2026-12-04"
     },
     {
-      "symbol": "DPWIRES",
-      "name": "D P Wires Limited",
-      "capture_price": 191.25,
-      "capture_ret_1d": 6.9930069930070005,
-      "capture_ret_5d": 17.18750219134728,
-      "capture_vol_ratio": 6.676327834873478,
-      "capture_score": 34.40723415857995,
-      "captured_at": "2026-12-03"
-    },
-    {
-      "symbol": "SHAKTIPUMP",
-      "name": "Shakti Pumps (India) Limited",
-      "capture_price": 382.75,
-      "capture_ret_1d": 8.735795454545459,
-      "capture_ret_5d": 10.589423071412106,
-      "capture_vol_ratio": 56.81947215546556,
-      "capture_score": 34.189252620448784,
-      "captured_at": "2026-12-03"
+      "symbol": "A2ZINFRA",
+      "name": "A2Z Infra Engineering Limited",
+      "capture_price": 15.270000457763672,
+      "capture_ret_1d": 10.173166205001593,
+      "capture_ret_5d": 30.624473959673026,
+      "capture_vol_ratio": 0.10065692240844135,
+      "capture_score": 22.926365331887467,
+      "captured_at": "2026-12-04"
     },
     {
       "symbol": "EASTSILK",
       "name": "Eastern Silk Industries Limited",
-      "capture_price": 100.2699966430664,
-      "capture_ret_1d": 4.994760882792049,
-      "capture_ret_5d": 23.79011931242767,
-      "capture_vol_ratio": 4.916753022452505,
-      "capture_score": 32.98831473195175,
-      "captured_at": "2026-12-03"
+      "capture_price": 105.27999877929688,
+      "capture_ret_1d": 10.24083641811191,
+      "capture_ret_5d": 29.975307134934415,
+      "capture_vol_ratio": 0.07184801381692574,
+      "capture_score": 22.780361198961337,
+      "captured_at": "2026-12-04"
     },
     {
-      "symbol": "ARVSMART",
-      "name": "Arvind SmartSpaces Limited",
-      "capture_price": 700.0499877929688,
-      "capture_ret_1d": 7.353168839478386,
-      "capture_ret_5d": 10.846330666457927,
-      "capture_vol_ratio": 11.237749902521948,
-      "capture_score": 32.62001834063434,
-      "captured_at": "2026-12-03"
+      "symbol": "ARSHIYA",
+      "name": "Arshiya Limited",
+      "capture_price": 1.0499999523162842,
+      "capture_ret_1d": 9.374997477667968,
+      "capture_ret_5d": 31.249992083758226,
+      "capture_vol_ratio": 4.5683283235812214e-05,
+      "capture_score": 22.187494202516937,
+      "captured_at": "2026-12-04"
     },
     {
-      "symbol": "SHALBY",
-      "name": "Shalby Limited",
-      "capture_price": 141.33999633789062,
-      "capture_ret_1d": 6.9946932683215834,
-      "capture_ret_5d": 9.975094646162198,
-      "capture_vol_ratio": 9.910955104681431,
-      "capture_score": 31.88491504814267,
-      "captured_at": "2026-12-03"
+      "symbol": "ANKITMETAL",
+      "name": "Ankit Metal & Power Limited",
+      "capture_price": 2.109999895095825,
+      "capture_ret_1d": 5.49999475479126,
+      "capture_ret_5d": 19.886358325515864,
+      "capture_vol_ratio": 1.9148816374520796,
+      "capture_score": 21.219745669488383,
+      "captured_at": "2026-12-04"
     },
     {
-      "symbol": "OAL",
-      "name": "Oriental Aromatics Limited",
-      "capture_price": 502.20001220703125,
-      "capture_ret_1d": 9.245159641383616,
-      "capture_ret_5d": -0.4460303192690973,
-      "capture_vol_ratio": 5.429101812932363,
-      "capture_score": 31.09419156966034,
-      "captured_at": "2026-12-03"
+      "symbol": "FLFL",
+      "name": "Future Lifestyle Fashions Limited",
+      "capture_price": 0.8899999856948853,
+      "capture_ret_1d": 4.705877733065722,
+      "capture_ret_5d": 17.105262745120186,
+      "capture_vol_ratio": 2.508969673782616,
+      "capture_score": 20.72859838898825,
+      "captured_at": "2026-12-04"
     },
     {
-      "symbol": "FORTIS",
-      "name": "Fortis Healthcare Limited",
-      "capture_price": 872.75,
-      "capture_ret_1d": 8.281637717121582,
-      "capture_ret_5d": 5.672596464587265,
-      "capture_vol_ratio": 4.873567468520797,
-      "capture_score": 29.432235134629085,
-      "captured_at": "2026-12-03"
+      "symbol": "IL&FSTRANS",
+      "name": "IL&FS Transportation Networks Limited",
+      "capture_price": 1.7699999809265137,
+      "capture_ret_1d": 9.259257760285578,
+      "capture_ret_5d": 27.33812943470355,
+      "capture_vol_ratio": 0.4684629153811194,
+      "capture_score": 20.679454614488932,
+      "captured_at": "2026-12-04"
+    },
+    {
+      "symbol": "AMDIND",
+      "name": "AMD Industries Limited",
+      "capture_price": 48.97999954223633,
+      "capture_ret_1d": 7.648350642277646,
+      "capture_ret_5d": 12.108036351123651,
+      "capture_vol_ratio": 1.6807879477688854,
+      "capture_score": 20.138985284701995,
+      "captured_at": "2026-12-04"
+    },
+    {
+      "symbol": "SAKSOFT",
+      "name": "Saksoft Limited",
+      "capture_price": 131.0,
+      "capture_ret_1d": 11.898864219260474,
+      "capture_ret_5d": 10.772871328966826,
+      "capture_vol_ratio": 1.0607347162428131,
+      "capture_score": 18.04914202825096,
+      "captured_at": "2026-12-04"
+    },
+    {
+      "symbol": "MORARJEE",
+      "name": "Morarjee Textiles Limited",
+      "capture_price": 6.940000057220459,
+      "capture_ret_1d": 9.463720665490172,
+      "capture_ret_5d": 18.835614313214077,
+      "capture_vol_ratio": 0.003515263644773358,
+      "capture_score": 17.948929808213133,
+      "captured_at": "2026-12-04"
+    },
+    {
+      "symbol": "SALSTEEL",
+      "name": "S.A.L. Steel Limited",
+      "capture_price": 98.25,
+      "capture_ret_1d": 8.503585520412326,
+      "capture_ret_5d": 17.70695886324125,
+      "capture_vol_ratio": 0.28913799635989496,
+      "capture_score": 16.401738226629227,
+      "captured_at": "2026-12-04"
+    },
+    {
+      "symbol": "CYIENT",
+      "name": "Cyient Limited",
+      "capture_price": 1329.199951171875,
+      "capture_ret_1d": 8.435299251505256,
+      "capture_ret_5d": 15.673133705716324,
+      "capture_vol_ratio": 0.32599002873269506,
+      "capture_score": 15.60795589880702,
+      "captured_at": "2026-12-04"
+    },
+    {
+      "symbol": "HDIL",
+      "name": "Housing Development and Infrastructure Limited",
+      "capture_price": 1.6799999475479126,
+      "capture_ret_1d": 8.387096724574693,
+      "capture_ret_5d": 14.285708493231919,
+      "capture_vol_ratio": 0.3580943357414899,
+      "capture_score": 15.064514042120802,
+      "captured_at": "2026-12-04"
     }
   ]
 }
