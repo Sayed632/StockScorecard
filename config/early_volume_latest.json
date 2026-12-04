@@ -1,63 +1,111 @@
 {
-  "saved_at": "03 Dec 2026 | 9:53 AM IST",
+  "saved_at": "04 Dec 2026 | 11:07 AM IST",
   "universe": 800,
-  "candidates": 7,
+  "candidates": 13,
   "items": [
     {
-      "symbol": "HATSUN",
-      "name": "Hatsun Agro Product Limited",
-      "price": 1121.699951171875,
-      "ret_1d": 1.926392655327125,
-      "vol_ratio": 14.02,
-      "score": 143.1
+      "symbol": "BLS",
+      "name": "BLS International Services Limited",
+      "price": 234.0,
+      "ret_1d": 2.165563595555464,
+      "vol_ratio": 11.17,
+      "score": 115.0
     },
     {
-      "symbol": "BFUTILITIE",
-      "name": "BF Utilities Limited",
-      "price": 474.29998779296875,
-      "ret_1d": 4.39088399283698,
-      "vol_ratio": 6.72,
-      "score": 73.8
+      "symbol": "GREENPLY",
+      "name": "Greenply Industries Limited",
+      "price": 262.0,
+      "ret_1d": -0.4370108011238494,
+      "vol_ratio": 9.46,
+      "score": 94.6
     },
     {
-      "symbol": "BAFNAPH",
-      "name": "Bafna Pharmaceuticals Limited",
-      "price": 616.5,
-      "ret_1d": 4.998718277364778,
-      "vol_ratio": 5.02,
-      "score": 57.7
+      "symbol": "ADL",
+      "name": "Archidply Decor Limited",
+      "price": 74.45999908447266,
+      "ret_1d": 1.7352050836220823,
+      "vol_ratio": 7.77,
+      "score": 80.3
     },
     {
-      "symbol": "CUBEXTUB",
-      "name": "Cubex Tubings Limited",
-      "price": 240.0,
-      "ret_1d": 5.180124333255498,
-      "vol_ratio": 4.15,
-      "score": 49.3
+      "symbol": "BALRAMCHIN",
+      "name": "Balrampur Chini Mills Limited",
+      "price": 721.75,
+      "ret_1d": 7.036929121463942,
+      "vol_ratio": 5.83,
+      "score": 68.9
     },
     {
-      "symbol": "CYIENT",
-      "name": "Cyient Limited",
-      "price": 1283.5,
-      "ret_1d": 4.707125866656359,
-      "vol_ratio": 4.16,
-      "score": 48.6
+      "symbol": "KAPSTON",
+      "name": "Kapston Facilities Management Limited",
+      "price": 629.5999755859375,
+      "ret_1d": 7.7713047638241495,
+      "vol_ratio": 5.34,
+      "score": 65.1
     },
     {
-      "symbol": "ABAN",
-      "name": "Aban Offshore Limited",
-      "price": 15.699999809265137,
-      "ret_1d": 7.387140438850648,
-      "vol_ratio": 3.19,
-      "score": 43.0
+      "symbol": "BHAGYANGR",
+      "name": "Bhagyanagar India Limited",
+      "price": 72.12000274658203,
+      "ret_1d": -1.997545406252066,
+      "vol_ratio": 3.83,
+      "score": 38.3
     },
     {
-      "symbol": "GANGESSECU",
-      "name": "Ganges Securities Limited",
-      "price": 118.1500015258789,
-      "ret_1d": -0.36262464035750064,
-      "vol_ratio": 3.47,
-      "score": 34.7
+      "symbol": "ANKITMETAL",
+      "name": "Ankit Metal & Power Limited",
+      "price": 2.059999942779541,
+      "ret_1d": 2.999997138977051,
+      "vol_ratio": 3.2,
+      "score": 36.5
+    },
+    {
+      "symbol": "AMRUTANJAN",
+      "name": "Amrutanjan Health Care Limited",
+      "price": 575.6500244140625,
+      "ret_1d": 3.4411544319968623,
+      "vol_ratio": 3.05,
+      "score": 35.6
+    },
+    {
+      "symbol": "IEX",
+      "name": "Indian Energy Exchange Limited",
+      "price": 110.66000366210938,
+      "ret_1d": 1.7844025198896274,
+      "vol_ratio": 3.2,
+      "score": 34.6
+    },
+    {
+      "symbol": "ADSL",
+      "name": "Allied Digital Services Limited",
+      "price": 103.66000366210938,
+      "ret_1d": 4.14950761927626,
+      "vol_ratio": 2.52,
+      "score": 31.5
+    },
+    {
+      "symbol": "DAMODARIND",
+      "name": "Damodar Industries Limited",
+      "price": 26.940000534057617,
+      "ret_1d": 0.44743042728876414,
+      "vol_ratio": 2.88,
+      "score": 29.5
+    },
+    {
+      "symbol": "ARSHIYA",
+      "name": "Arshiya Limited",
+      "price": 0.9599999785423279,
+      "ret_1d": 0.0,
+      "vol_ratio": 2.94,
+      "score": 29.4
+    },
+    {
+      "symbol": "EUROTEXIND",
+      "name": "Eurotex Industries and Exports Limited",
+      "price": 12.100000381469727,
+      "ret_1d": -2.967120109350574,
+      "vol_ratio": 2.73,
+      "score": 27.3
     }
   ]
 }
