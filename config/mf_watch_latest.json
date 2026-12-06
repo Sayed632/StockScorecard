@@ -1,83 +1,83 @@
 {
-  "saved_at": "29 Nov 2026 | 5:47 PM IST",
+  "saved_at": "06 Dec 2026 | 5:48 PM IST",
   "schemes": [
     {
       "code": 120716,
       "label": "UTI Nifty 50 Index Direct Growth",
       "bucket": "index_large",
       "name": "UTI Nifty 50 Index Fund - Direct Plan - Growth",
-      "nav": 180.41,
-      "ret_1m": 12.849138947496153,
-      "ret_1y": -1.5119642189741045,
-      "ret_3y": 9.804809962640748
+      "nav": 181.0474,
+      "ret_1m": 7.277430945642949,
+      "ret_1y": -0.4755000197615322,
+      "ret_3y": 8.212119477654367
     },
     {
       "code": 118989,
       "label": "Parag Parikh Flexi Cap Direct Growth",
       "bucket": "flexi",
       "name": "HDFC Mid Cap Fund - Direct Plan - Growth Option",
-      "nav": 232.014,
-      "ret_1m": 7.32296249011255,
-      "ret_1y": 2.6256472842830503,
-      "ret_3y": 15.79381273008753
+      "nav": 231.595,
+      "ret_1m": 3.7900312810906334,
+      "ret_1y": 3.2707296152953758,
+      "ret_3y": 14.207243356907796
     },
     {
       "code": 125497,
       "label": "Quant Small Cap Direct Growth",
       "bucket": "small_cap",
       "name": "SBI SMALL CAP FUND - Direct Plan - Growth",
-      "nav": 210.3689,
-      "ret_1m": 5.516404608899594,
-      "ret_1y": 7.804662696689313,
-      "ret_3y": 10.572017703996561
+      "nav": 212.0912,
+      "ret_1m": 3.4901185037859994,
+      "ret_1y": 9.63747900406684,
+      "ret_3y": 9.97108748482094
     },
     {
       "code": 120505,
       "label": "Mirae Asset Large Cap Direct Growth",
       "bucket": "large_cap",
       "name": "Axis Midcap Fund - Direct Plan - Growth Option",
-      "nav": 145.17,
-      "ret_1m": 6.609385327164574,
-      "ret_1y": 8.131810306972387,
-      "ret_3y": 16.445351166038158
+      "nav": 147.36,
+      "ret_1m": 4.421768707483009,
+      "ret_1y": 11.265207320483107,
+      "ret_3y": 15.6279437811788
     },
     {
       "code": 119062,
       "label": "SBI Magnum Midcap Direct Growth",
       "bucket": "mid_cap",
       "name": "HDFC Aggressive Hybrid Fund - Direct Plan - Growth Option",
-      "nav": 130.058,
-      "ret_1m": 9.593589106199385,
-      "ret_1y": -1.2941208683202587,
-      "ret_3y": 8.538236657214648
+      "nav": 130.914,
+      "ret_1m": 6.315729634472156,
+      "ret_1y": -0.21357041928934395,
+      "ret_3y": 7.466427149242549
     },
     {
       "code": 120578,
       "label": "ICICI Pru Bluechip Direct Growth",
       "bucket": "large_cap",
       "name": "SBI TECHNOLOGY OPPORTUNITIES FUND - Direct Plan - Growth",
-      "nav": 239.5498,
-      "ret_1m": 1.832779002067686,
-      "ret_1y": -8.838798070434716,
-      "ret_3y": 9.80613768784342
+      "nav": 239.3612,
+      "ret_1m": 0.522642888969993,
+      "ret_1y": -10.076129986038197,
+      "ret_3y": 9.270661075757314
     },
     {
       "code": 120503,
       "label": "Axis ELSS Direct Growth",
       "bucket": "elss",
       "name": "Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option",
-      "nav": 117.1417,
-      "ret_1m": 11.077006520961996,
-      "ret_1y": 4.770472223783262,
-      "ret_3y": 12.362559098339299
+      "nav": 118.5172,
+      "ret_1m": 7.242476697374878,
+      "ret_1y": 6.922983442848696,
+      "ret_3y": 11.467954884538155
     }
   ],
   "nfo_headlines": [
-    "New NFO alert! Invesco India Financial Services Debt Fund\u2014See full offer period, minimum investment amount, more details - Livemint",
-    "Axis MF launches Nifty LargeMidcap 250 Index Fund: NFO dates, key details - Business Standard",
-    "Mirae Asset Contra Fund NFO: Subscription opens November 27, closes December 11 - Upstox",
+    "NFO Alert: Edelweiss Mutual Fund\u2019s Altiva SIF launches active asset allocator long-short fund - The Economic Times",
     "NFO Warning: When to Skip a New Fund Offer in India - Value Research",
-    "NFO Alert: Groww Mutual Fund Launches Groww Small Cap Fund: NFO Details, Strategy & Insights - Groww",
-    "Mirae Asset Mutual Fund launches contra fund - Cafemutual"
+    "NFOs open on December 4 - Cafemutual",
+    "India's 3rd-largest mutual fund house enters SIF space: Check long-short hybrid NFO details; how existing schemes fared - Livemint",
+    "SBI Defence ETF FoF NFO Opens Today: HAL, BEL Holdings, Dates and Minimum Investment - Kotak Neo",
+    "India's 3rd-largest mutual fund house enters SIF space: Check long-short hybrid NFO details; how existing schemes fared - TradingView"
   ]
 }
