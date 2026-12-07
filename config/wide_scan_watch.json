@@ -1,5 +1,5 @@
 {
-  "saved_at": "07 Dec 2026 | 7:48 PM IST",
+  "saved_at": "07 Dec 2026 | 10:51 PM IST",
   "captured_day": "2026-12-07",
   "count": 15,
   "items": [
@@ -44,16 +44,6 @@
       "captured_at": "2026-12-07"
     },
     {
-      "symbol": "VASCONEQ",
-      "name": "Vascon Engineers Limited",
-      "capture_price": 34.56999969482422,
-      "capture_ret_1d": 12.75277190760371,
-      "capture_ret_5d": 11.408311085543211,
-      "capture_vol_ratio": 210.54966955158244,
-      "capture_score": 39.29623516906457,
-      "captured_at": "2026-12-07"
-    },
-    {
       "symbol": "NACLIND",
       "name": "NACL Industries Limited",
       "capture_price": 126.91000366210938,
@@ -71,16 +61,6 @@
       "capture_ret_5d": 5.597009448225587,
       "capture_vol_ratio": 4.991484009756758,
       "capture_score": 37.178058839145955,
-      "captured_at": "2026-12-07"
-    },
-    {
-      "symbol": "TRIGYN",
-      "name": "Trigyn Technologies Limited",
-      "capture_price": 63.15999984741211,
-      "capture_ret_1d": 10.111574573473492,
-      "capture_ret_5d": 10.82645725079281,
-      "capture_vol_ratio": 6.570380452119175,
-      "capture_score": 35.923149525945675,
       "captured_at": "2026-12-07"
     },
     {
@@ -151,6 +131,26 @@
       "capture_ret_5d": 17.635112280614074,
       "capture_vol_ratio": 6.657603150321061,
       "capture_score": 32.570280553087876,
+      "captured_at": "2026-12-07"
+    },
+    {
+      "symbol": "STEELXIND",
+      "name": "STEEL EXCHANGE INDIA LIMITED",
+      "capture_price": 10.800000190734863,
+      "capture_ret_1d": 6.930690919075744,
+      "capture_ret_5d": 10.429452818132056,
+      "capture_vol_ratio": 5.591696337842851,
+      "capture_score": 31.96713758923711,
+      "captured_at": "2026-12-07"
+    },
+    {
+      "symbol": "APCOTEXIND",
+      "name": "Apcotex Industries Limited",
+      "capture_price": 522.25,
+      "capture_ret_1d": 7.359438152862552,
+      "capture_ret_5d": 7.813791614457388,
+      "capture_vol_ratio": 150.8988485643492,
+      "capture_score": 28.831325783435062,
       "captured_at": "2026-12-07"
     }
   ]
