@@ -1,157 +1,157 @@
 {
-  "saved_at": "07 Dec 2026 | 10:51 PM IST",
-  "captured_day": "2026-12-07",
+  "saved_at": "08 Dec 2026 | 5:12 AM IST",
+  "captured_day": "2026-12-08",
   "count": 15,
   "items": [
     {
-      "symbol": "GULFPETRO",
-      "name": "GP Petroleums Limited",
-      "capture_price": 68.38999938964844,
-      "capture_ret_1d": 15.212261938087268,
-      "capture_ret_5d": 16.726402477450208,
-      "capture_vol_ratio": 14.546953270527064,
-      "capture_score": 44.108955192812296,
-      "captured_at": "2026-12-07"
-    },
-    {
-      "symbol": "HILTON",
-      "name": "Hilton Metal Forging Limited",
-      "capture_price": 19.040000915527344,
-      "capture_ret_1d": 12.065928028404338,
-      "capture_ret_5d": 27.018020055026824,
-      "capture_vol_ratio": 11.290151870936702,
-      "capture_score": 43.93542065334459,
-      "captured_at": "2026-12-07"
-    },
-    {
       "symbol": "SAKSOFT",
       "name": "Saksoft Limited",
-      "capture_price": 154.32000732421875,
-      "capture_ret_1d": 9.23763195093339,
-      "capture_ret_5d": 31.470447210054896,
-      "capture_vol_ratio": 65.16700519736384,
-      "capture_score": 42.09981486463928,
-      "captured_at": "2026-12-07"
+      "capture_price": 141.27000427246094,
+      "capture_ret_1d": 19.99490380048561,
+      "capture_ret_5d": 19.771096165820023,
+      "capture_vol_ratio": 67.79827074035136,
+      "capture_score": 50.91376821861974,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "QUICKHEAL",
+      "name": "Quick Heal Technologies Limited",
+      "capture_price": 169.30999755859375,
+      "capture_ret_1d": 14.414111668395723,
+      "capture_ret_5d": 17.71535521321088,
+      "capture_vol_ratio": 72.16585080984525,
+      "capture_score": 43.49730832669867,
+      "captured_at": "2026-12-08"
     },
     {
       "symbol": "KAPSTON",
       "name": "Kapston Facilities Management Limited",
-      "capture_price": 696.5499877929688,
-      "capture_ret_1d": 10.065578678114552,
-      "capture_ret_5d": 25.36897379420957,
-      "capture_vol_ratio": 15.809477773441658,
-      "capture_score": 40.95783524171081,
-      "captured_at": "2026-12-07"
-    },
-    {
-      "symbol": "NACLIND",
-      "name": "NACL Industries Limited",
-      "capture_price": 126.91000366210938,
-      "capture_ret_1d": 11.09069155747775,
-      "capture_ret_5d": 11.677230151120277,
-      "capture_vol_ratio": 74.10041930112791,
-      "capture_score": 37.39586042186539,
-      "captured_at": "2026-12-07"
-    },
-    {
-      "symbol": "SAMBHAAV",
-      "name": "Sambhaav Media Limited",
-      "capture_price": 5.659999847412109,
-      "capture_ret_1d": 14.34343566676577,
-      "capture_ret_5d": 5.597009448225587,
-      "capture_vol_ratio": 4.991484009756758,
-      "capture_score": 37.178058839145955,
-      "captured_at": "2026-12-07"
-    },
-    {
-      "symbol": "APEX",
-      "name": "Apex Frozen Foods Limited",
-      "capture_price": 323.8500061035156,
-      "capture_ret_1d": 8.004001838077212,
-      "capture_ret_5d": 15.9921174585679,
-      "capture_vol_ratio": 18.436724968059636,
-      "capture_score": 35.20204331619142,
-      "captured_at": "2026-12-07"
-    },
-    {
-      "symbol": "SASKEN",
-      "name": "Sasken Technologies Limited",
-      "capture_price": 2096.0,
-      "capture_ret_1d": 9.577579804230574,
-      "capture_ret_5d": 9.86476288683804,
-      "capture_vol_ratio": 6.4928263729460625,
-      "capture_score": 34.94576277547,
-      "captured_at": "2026-12-07"
-    },
-    {
-      "symbol": "SOMATEX",
-      "name": "Soma Textiles & Industries Limited",
-      "capture_price": 85.58000183105469,
-      "capture_ret_1d": 9.99999803871614,
-      "capture_ret_5d": 32.826325354184235,
-      "capture_vol_ratio": 2.7900933166445663,
-      "capture_score": 34.64958478700211,
-      "captured_at": "2026-12-07"
+      "capture_price": 632.8499755859375,
+      "capture_ret_1d": 5.028626405578751,
+      "capture_ret_5d": 19.12470128676471,
+      "capture_vol_ratio": 6.833792842048423,
+      "capture_score": 32.72799713706215,
+      "captured_at": "2026-12-08"
     },
     {
       "symbol": "RELINFRA",
       "name": "Reliance Infrastructure Limited",
-      "capture_price": 65.04000091552734,
-      "capture_ret_1d": 4.49871330583409,
-      "capture_ret_5d": 26.981646554975434,
-      "capture_vol_ratio": 5.323593056153094,
-      "capture_score": 33.94228960007549,
-      "captured_at": "2026-12-07"
+      "capture_price": 62.2400016784668,
+      "capture_ret_1d": 4.993257355132874,
+      "capture_ret_5d": 19.09683061130416,
+      "capture_vol_ratio": 5.352124972901662,
+      "capture_score": 31.67714806908933,
+      "captured_at": "2026-12-08"
     },
     {
-      "symbol": "INTELLECT",
-      "name": "Intellect Design Arena Limited",
-      "capture_price": 589.7000122070312,
-      "capture_ret_1d": 11.16976126618978,
-      "capture_ret_5d": 4.159672662266822,
-      "capture_vol_ratio": 22.977715606763237,
-      "capture_score": 33.40371351942774,
-      "captured_at": "2026-12-07"
+      "symbol": "PRECWIRE",
+      "name": "Precision Wires India Limited",
+      "capture_price": 416.75,
+      "capture_ret_1d": 7.938356232055321,
+      "capture_ret_5d": 5.001261377870603,
+      "capture_vol_ratio": 9.806701131759118,
+      "capture_score": 29.526027478466386,
+      "captured_at": "2026-12-08"
     },
     {
-      "symbol": "DELTACORP",
-      "name": "Delta Corp Limited",
-      "capture_price": 85.66000366210938,
-      "capture_ret_1d": 10.901095327825438,
-      "capture_ret_5d": 0.07009951992746899,
-      "capture_vol_ratio": 5.7677607539728,
-      "capture_score": 33.08131439339053,
-      "captured_at": "2026-12-07"
+      "symbol": "SHK",
+      "name": "S H Kelkar and Company Limited",
+      "capture_price": 140.0399932861328,
+      "capture_ret_1d": 5.650690352266774,
+      "capture_ret_5d": 10.025137200827384,
+      "capture_vol_ratio": 4.5549620053178606,
+      "capture_score": 28.509474464281155,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "RANASUG",
+      "name": "Rana Sugars Limited",
+      "capture_price": 13.270000457763672,
+      "capture_ret_1d": 6.58635069125304,
+      "capture_ret_5d": 10.491258991417563,
+      "capture_vol_ratio": 4.2275205035999415,
+      "capture_score": 28.485643490899562,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "MAGADSUGAR",
+      "name": "Magadh Sugar & Energy Limited",
+      "capture_price": 627.1500244140625,
+      "capture_ret_1d": 4.62090443622587,
+      "capture_ret_5d": 10.306927777550555,
+      "capture_vol_ratio": 5.076051983999948,
+      "capture_score": 28.228329158368563,
+      "captured_at": "2026-12-08"
     },
     {
       "symbol": "PARAGMILK",
       "name": "Parag Milk Foods Limited",
-      "capture_price": 376.3500061035156,
-      "capture_ret_1d": 5.331659379060794,
-      "capture_ret_5d": 17.635112280614074,
-      "capture_vol_ratio": 6.657603150321061,
-      "capture_score": 32.570280553087876,
-      "captured_at": "2026-12-07"
+      "capture_price": 357.29998779296875,
+      "capture_ret_1d": 5.569500637041469,
+      "capture_ret_5d": 11.090377877882629,
+      "capture_vol_ratio": 3.9684575250082417,
+      "capture_score": 26.438863121741647,
+      "captured_at": "2026-12-08"
     },
     {
-      "symbol": "STEELXIND",
-      "name": "STEEL EXCHANGE INDIA LIMITED",
-      "capture_price": 10.800000190734863,
-      "capture_ret_1d": 6.930690919075744,
-      "capture_ret_5d": 10.429452818132056,
-      "capture_vol_ratio": 5.591696337842851,
-      "capture_score": 31.96713758923711,
-      "captured_at": "2026-12-07"
+      "symbol": "CANTABIL",
+      "name": "Cantabil Retail India Limited",
+      "capture_price": 276.9100036621094,
+      "capture_ret_1d": 3.699960651603962,
+      "capture_ret_5d": 11.141886592683846,
+      "capture_vol_ratio": 4.308874148719068,
+      "capture_score": 24.835117553919577,
+      "captured_at": "2026-12-08"
     },
     {
-      "symbol": "APCOTEXIND",
-      "name": "Apcotex Industries Limited",
-      "capture_price": 522.25,
-      "capture_ret_1d": 7.359438152862552,
-      "capture_ret_5d": 7.813791614457388,
-      "capture_vol_ratio": 150.8988485643492,
-      "capture_score": 28.831325783435062,
-      "captured_at": "2026-12-07"
+      "symbol": "INDOCO",
+      "name": "Indoco Remedies Limited",
+      "capture_price": 244.97000122070312,
+      "capture_ret_1d": 6.638516419538321,
+      "capture_ret_5d": 5.069700893694495,
+      "capture_vol_ratio": 3.9812463505551157,
+      "capture_score": 23.891205105666447,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "MTNL",
+      "name": "Mahanagar Telephone Nigam Limited",
+      "capture_price": 25.489999771118164,
+      "capture_ret_1d": 3.5337079700597407,
+      "capture_ret_5d": 4.46721380995474,
+      "capture_vol_ratio": 8.849831157170643,
+      "capture_score": 23.53370797005974,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "BALRAMCHIN",
+      "name": "Balrampur Chini Mills Limited",
+      "capture_price": 697.2000122070312,
+      "capture_ret_1d": 3.396118171233531,
+      "capture_ret_5d": 3.2200754470241177,
+      "capture_vol_ratio": 11.851414903224889,
+      "capture_score": 23.39611817123353,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "KMSUGAR",
+      "name": "K.M.Sugar Mills Limited",
+      "capture_price": 35.880001068115234,
+      "capture_ret_1d": 4.4541562211329655,
+      "capture_ret_5d": 8.958398832677172,
+      "capture_vol_ratio": 3.947370014413862,
+      "capture_score": 23.379075870225424,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "REFEX",
+      "name": "Refex Industries Limited",
+      "capture_price": 209.3300018310547,
+      "capture_ret_1d": 3.0674522601263687,
+      "capture_ret_5d": 1.4834912954923896,
+      "capture_vol_ratio": 36.49618746076477,
+      "capture_score": 23.06745226012637,
+      "captured_at": "2026-12-08"
     }
   ]
 }
