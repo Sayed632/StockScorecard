@@ -1,71 +1,87 @@
 {
-  "saved_at": "08 Dec 2026 | 6:09 AM IST",
+  "saved_at": "09 Dec 2026 | 4:01 AM IST",
   "universe": 700,
-  "candidates": 8,
+  "candidates": 10,
   "items": [
     {
       "symbol": "BAFNAPH",
       "name": "Bafna Pharmaceuticals Limited",
-      "price": 673.4000244140625,
+      "price": 686.8499755859375,
       "ret_60": 127.6,
-      "r2": 0.904,
-      "score": 77.2
+      "r2": 0.901,
+      "score": 77.1
     },
     {
       "symbol": "CUPID",
       "name": "Cupid Limited",
-      "price": 439.8999938964844,
-      "ret_60": 55.4,
-      "r2": 0.767,
-      "score": 60.5
+      "price": 453.75,
+      "ret_60": 61.5,
+      "r2": 0.776,
+      "score": 63.4
     },
     {
       "symbol": "ALICON",
       "name": "Alicon Castalloy Limited",
-      "price": 1004.1500244140625,
-      "ret_60": 47.4,
-      "r2": 0.81,
-      "score": 59.4
-    },
-    {
-      "symbol": "INDHOTEL",
-      "name": "The Indian Hotels Company Limited",
-      "price": 905.8499755859375,
-      "ret_60": 25.8,
-      "r2": 0.871,
-      "score": 53.9
+      "price": 1021.1500244140625,
+      "ret_60": 50.4,
+      "r2": 0.808,
+      "score": 60.5
     },
     {
       "symbol": "DRREDDY",
       "name": "Dr. Reddy's Laboratories Limited",
-      "price": 1383.5999755859375,
-      "ret_60": 20.2,
-      "r2": 0.898,
-      "score": 53.0
+      "price": 1437.0,
+      "ret_60": 25.6,
+      "r2": 0.9,
+      "score": 55.2
+    },
+    {
+      "symbol": "INDHOTEL",
+      "name": "The Indian Hotels Company Limited",
+      "price": 906.9000244140625,
+      "ret_60": 26.6,
+      "r2": 0.877,
+      "score": 54.5
     },
     {
       "symbol": "AJMERA",
       "name": "Ajmera Realty & Infra India Limited",
-      "price": 151.4499969482422,
-      "ret_60": 29.7,
-      "r2": 0.801,
-      "score": 51.9
+      "price": 146.85000610351562,
+      "ret_60": 26.0,
+      "r2": 0.807,
+      "score": 50.8
     },
     {
       "symbol": "HITECHCORP",
       "name": "Hitech Corporation Limited",
-      "price": 414.0,
-      "ret_60": 22.8,
-      "r2": 0.798,
-      "score": 49.0
+      "price": 414.3999938964844,
+      "ret_60": 23.9,
+      "r2": 0.79,
+      "score": 49.1
     },
     {
       "symbol": "DLF",
       "name": "DLF Limited",
-      "price": 799.0,
-      "ret_60": 17.2,
-      "r2": 0.769,
-      "score": 45.3
+      "price": 786.0,
+      "ret_60": 16.8,
+      "r2": 0.799,
+      "score": 46.7
+    },
+    {
+      "symbol": "BSE",
+      "name": "BSE Limited",
+      "price": 4078.89990234375,
+      "ret_60": 18.4,
+      "r2": 0.763,
+      "score": 45.5
+    },
+    {
+      "symbol": "COFORGE",
+      "name": "Coforge Limited",
+      "price": 2252.0,
+      "ret_60": 16.4,
+      "r2": 0.757,
+      "score": 44.4
     }
   ]
 }
