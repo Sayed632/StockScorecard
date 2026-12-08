@@ -1,32 +1,8 @@
 {
-  "saved_at": "07 Dec 2026 | 9:53 PM IST",
+  "saved_at": "08 Dec 2026 | 9:30 PM IST",
   "universe": 800,
-  "candidates": 39,
+  "candidates": 47,
   "items": [
-    {
-      "symbol": "HGINFRA",
-      "name": "H.G. Infra Engineering Limited",
-      "price": 397.6000061035156,
-      "ret_1d": 0.6072858862228747,
-      "vol_ratio": 357.69,
-      "score": 3577.9
-    },
-    {
-      "symbol": "APCOTEXIND",
-      "name": "Apcotex Industries Limited",
-      "price": 522.25,
-      "ret_1d": 7.359438152862552,
-      "vol_ratio": 159.27,
-      "score": 1603.8
-    },
-    {
-      "symbol": "AWHCL",
-      "name": "Antony Waste Handling Cell Limited",
-      "price": 323.1499938964844,
-      "ret_1d": 7.180760828021349,
-      "vol_ratio": 12.31,
-      "score": 133.8
-    },
     {
       "symbol": "EDUCOMP",
       "name": "Educomp Solutions Limited",
@@ -34,6 +10,22 @@
       "ret_1d": 0.0,
       "vol_ratio": 10.93,
       "score": 109.3
+    },
+    {
+      "symbol": "EUROTEXIND",
+      "name": "Eurotex Industries and Exports Limited",
+      "price": 11.3100004196167,
+      "ret_1d": -1.3949419676304475,
+      "vol_ratio": 10.61,
+      "score": 106.1
+    },
+    {
+      "symbol": "BVCL",
+      "name": "Barak Valley Cements Limited",
+      "price": 36.720001220703125,
+      "ret_1d": 2.8859698336422213,
+      "vol_ratio": 10.15,
+      "score": 105.8
     },
     {
       "symbol": "CMICABLES",
@@ -44,84 +36,92 @@
       "score": 105.2
     },
     {
-      "symbol": "GLOBAL",
-      "name": "Global Education Limited",
-      "price": 146.55999755859375,
-      "ret_1d": 4.993195360383562,
-      "vol_ratio": 8.44,
-      "score": 91.9
+      "symbol": "BHARATFORG",
+      "name": "Bharat Forge Limited",
+      "price": 1967.199951171875,
+      "ret_1d": 6.7969571754546765,
+      "vol_ratio": 9.12,
+      "score": 101.4
     },
     {
-      "symbol": "ICRA",
-      "name": "ICRA Limited",
-      "price": 4618.5,
-      "ret_1d": 2.5923008657778635,
-      "vol_ratio": 6.5,
-      "score": 68.9
+      "symbol": "DBL",
+      "name": "Dilip Buildcon Limited",
+      "price": 392.8500061035156,
+      "ret_1d": 2.504893960473753,
+      "vol_ratio": 8.92,
+      "score": 92.9
     },
     {
-      "symbol": "ELECTHERM",
-      "name": "Electrotherm (India) Limited",
-      "price": 645.25,
-      "ret_1d": 0.2875311650201162,
-      "vol_ratio": 6.71,
-      "score": 67.6
+      "symbol": "AARTIDRUGS",
+      "name": "Aarti Drugs Limited",
+      "price": 541.7999877929688,
+      "ret_1d": 5.830642616308057,
+      "vol_ratio": 7.91,
+      "score": 87.8
     },
     {
-      "symbol": "DLINKINDIA",
-      "name": "D-Link (India) Limited",
-      "price": 413.79998779296875,
-      "ret_1d": 3.102026037154726,
-      "vol_ratio": 6.19,
-      "score": 66.6
+      "symbol": "IFCI",
+      "name": "IFCI Limited",
+      "price": 56.31999969482422,
+      "ret_1d": 3.853955689157118,
+      "vol_ratio": 7.54,
+      "score": 81.2
     },
     {
-      "symbol": "BLUECOAST",
-      "name": "Blue Coast Hotels Limited",
-      "price": 20.799999237060547,
-      "ret_1d": 1.0689956956757563,
-      "vol_ratio": 5.37,
-      "score": 55.3
+      "symbol": "ISFT",
+      "name": "Intrasoft Technologies Limited",
+      "price": 125.0,
+      "ret_1d": -0.17569175735381304,
+      "vol_ratio": 5.82,
+      "score": 58.2
     },
     {
-      "symbol": "JPOLYINVST",
-      "name": "Jindal Poly Investment and Finance Company Limited",
-      "price": 929.5,
-      "ret_1d": 3.358168866558886,
-      "vol_ratio": 4.91,
-      "score": 54.1
-    },
-    {
-      "symbol": "FLUOROCHEM",
-      "name": "Gujarat Fluorochemicals Limited",
-      "price": 5397.39990234375,
-      "ret_1d": 4.1908790193919465,
-      "vol_ratio": 4.64,
-      "score": 52.7
-    },
-    {
-      "symbol": "INFOMEDIA",
-      "name": "Infomedia Press Limited",
-      "price": 5.449999809265137,
-      "ret_1d": 2.830181379851515,
-      "vol_ratio": 4.79,
-      "score": 52.1
-    },
-    {
-      "symbol": "CYBERTECH",
-      "name": "Cybertech Systems And Software Limited",
-      "price": 126.56999969482422,
-      "ret_1d": 4.361808186652438,
-      "vol_ratio": 4.54,
+      "symbol": "3PLAND",
+      "name": "3P Land Holdings Limited",
+      "price": 30.280000686645508,
+      "ret_1d": 0.5980076508125043,
+      "vol_ratio": 5.11,
       "score": 52.0
     },
     {
-      "symbol": "AVANTIFEED",
-      "name": "Avanti Feeds Limited",
-      "price": 720.2999877929688,
-      "ret_1d": 3.7821483267326705,
-      "vol_ratio": 4.25,
-      "score": 48.2
+      "symbol": "GKWLIMITED",
+      "name": "GKW Limited",
+      "price": 1650.0,
+      "ret_1d": 0.0,
+      "vol_ratio": 5.16,
+      "score": 51.6
+    },
+    {
+      "symbol": "ARENTERP",
+      "name": "Rajdarshan Industries Limited",
+      "price": 32.970001220703125,
+      "ret_1d": -0.06062581614455498,
+      "vol_ratio": 4.98,
+      "score": 49.8
+    },
+    {
+      "symbol": "BGRENERGY",
+      "name": "BGR Energy Systems Limited",
+      "price": 344.25,
+      "ret_1d": 4.986278257960941,
+      "vol_ratio": 4.13,
+      "score": 48.8
+    },
+    {
+      "symbol": "JMA",
+      "name": "Jullundur Motor Agency (Delhi) Limited",
+      "price": 113.3499984741211,
+      "ret_1d": 6.152837394579591,
+      "vol_ratio": 3.68,
+      "score": 46.1
+    },
+    {
+      "symbol": "GOODYEAR",
+      "name": "Goodyear India Limited",
+      "price": 669.3499755859375,
+      "ret_1d": -0.39434887114024875,
+      "vol_ratio": 4.41,
+      "score": 44.1
     }
   ]
 }
