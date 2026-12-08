@@ -1,63 +1,71 @@
 {
-  "saved_at": "05 Dec 2026 | 1:19 AM IST",
+  "saved_at": "08 Dec 2026 | 6:09 AM IST",
   "universe": 700,
-  "candidates": 7,
+  "candidates": 8,
   "items": [
     {
       "symbol": "BAFNAPH",
       "name": "Bafna Pharmaceuticals Limited",
-      "price": 660.2000122070312,
-      "ret_60": 118.7,
-      "r2": 0.907,
-      "score": 77.3
-    },
-    {
-      "symbol": "ALICON",
-      "name": "Alicon Castalloy Limited",
-      "price": 1019.5999755859375,
-      "ret_60": 49.6,
-      "r2": 0.813,
-      "score": 60.5
+      "price": 673.4000244140625,
+      "ret_60": 127.6,
+      "r2": 0.904,
+      "score": 77.2
     },
     {
       "symbol": "CUPID",
       "name": "Cupid Limited",
-      "price": 429.1499938964844,
-      "ret_60": 53.3,
-      "r2": 0.758,
-      "score": 59.2
+      "price": 439.8999938964844,
+      "ret_60": 55.4,
+      "r2": 0.767,
+      "score": 60.5
     },
     {
-      "symbol": "DRREDDY",
-      "name": "Dr. Reddy's Laboratories Limited",
-      "price": 1405.0,
-      "ret_60": 21.6,
-      "r2": 0.902,
-      "score": 53.7
-    },
-    {
-      "symbol": "AJMERA",
-      "name": "Ajmera Realty & Infra India Limited",
-      "price": 154.11000061035156,
-      "ret_60": 34.7,
-      "r2": 0.793,
-      "score": 53.5
+      "symbol": "ALICON",
+      "name": "Alicon Castalloy Limited",
+      "price": 1004.1500244140625,
+      "ret_60": 47.4,
+      "r2": 0.81,
+      "score": 59.4
     },
     {
       "symbol": "INDHOTEL",
       "name": "The Indian Hotels Company Limited",
-      "price": 901.9000244140625,
-      "ret_60": 23.2,
-      "r2": 0.858,
-      "score": 52.2
+      "price": 905.8499755859375,
+      "ret_60": 25.8,
+      "r2": 0.871,
+      "score": 53.9
+    },
+    {
+      "symbol": "DRREDDY",
+      "name": "Dr. Reddy's Laboratories Limited",
+      "price": 1383.5999755859375,
+      "ret_60": 20.2,
+      "r2": 0.898,
+      "score": 53.0
+    },
+    {
+      "symbol": "AJMERA",
+      "name": "Ajmera Realty & Infra India Limited",
+      "price": 151.4499969482422,
+      "ret_60": 29.7,
+      "r2": 0.801,
+      "score": 51.9
     },
     {
       "symbol": "HITECHCORP",
       "name": "Hitech Corporation Limited",
-      "price": 409.75,
-      "ret_60": 21.9,
-      "r2": 0.804,
+      "price": 414.0,
+      "ret_60": 22.8,
+      "r2": 0.798,
       "score": 49.0
+    },
+    {
+      "symbol": "DLF",
+      "name": "DLF Limited",
+      "price": 799.0,
+      "ret_60": 17.2,
+      "r2": 0.769,
+      "score": 45.3
     }
   ]
 }
