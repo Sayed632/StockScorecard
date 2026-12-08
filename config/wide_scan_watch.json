@@ -1,16 +1,156 @@
 {
-  "saved_at": "08 Dec 2026 | 8:38 PM IST",
+  "saved_at": "08 Dec 2026 | 10:28 PM IST",
   "captured_day": "2026-12-08",
-  "count": 1,
+  "count": 15,
   "items": [
     {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Limited",
-      "capture_price": 127.25,
-      "capture_ret_1d": 3.4973592179656343,
-      "capture_ret_5d": 10.989967995139537,
-      "capture_vol_ratio": 1.3924033571084,
-      "capture_score": 7.343848016264472,
+      "symbol": "QUICKHEAL",
+      "name": "Quick Heal Technologies Limited",
+      "capture_price": 193.80999755859375,
+      "capture_ret_1d": 19.998764256283042,
+      "capture_ret_5d": 36.62060956205253,
+      "capture_vol_ratio": 24.606684848801994,
+      "capture_score": 56.81573045425804,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "AURIONPRO",
+      "name": "Aurionpro Solutions Limited",
+      "capture_price": 680.1500244140625,
+      "capture_ret_1d": 19.998242600967785,
+      "capture_ret_5d": 20.851108593886835,
+      "capture_vol_ratio": 123.17756706123687,
+      "capture_score": 51.29577912902173,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "GOLDTECH",
+      "name": "Goldstone Technologies Limited",
+      "capture_price": 47.40999984741211,
+      "capture_ret_1d": 19.9949427018157,
+      "capture_ret_5d": 20.086120560088006,
+      "capture_vol_ratio": 13.784940194786742,
+      "capture_score": 51.02407343820964,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "CENTUM",
+      "name": "Centum Electronics Limited",
+      "capture_price": 4698.2998046875,
+      "capture_ret_1d": 13.296677405502578,
+      "capture_ret_5d": 12.93989915114182,
+      "capture_vol_ratio": 22.41890074141805,
+      "capture_score": 40.48497758950273,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "TPLPLASTEH",
+      "name": "TPL Plastech Limited",
+      "capture_price": 88.12999725341797,
+      "capture_ret_1d": 10.939066647714824,
+      "capture_ret_5d": 12.683797832846121,
+      "capture_vol_ratio": 11.250240003247288,
+      "capture_score": 37.566209218753926,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "APCOTEXIND",
+      "name": "Apcotex Industries Limited",
+      "capture_price": 568.7999877929688,
+      "capture_ret_1d": 8.913353335178309,
+      "capture_ret_5d": 16.6888857418648,
+      "capture_vol_ratio": 25.298274859929922,
+      "capture_score": 36.537134011866655,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "HSCL",
+      "name": "Himadri Speciality Chemical Limited",
+      "capture_price": 614.0999755859375,
+      "capture_ret_1d": 8.882974394669763,
+      "capture_ret_5d": 12.554985899043647,
+      "capture_vol_ratio": 37.023862430684844,
+      "capture_score": 35.05381433826899,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "DATAPATTNS",
+      "name": "Data Patterns (India) Ltd",
+      "capture_price": 4812.0,
+      "capture_ret_1d": 9.6127562642369,
+      "capture_ret_5d": 8.868778280542976,
+      "capture_vol_ratio": 9.092946381366993,
+      "capture_score": 34.63937991527432,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "VIVIMEDLAB",
+      "name": "Vivimed Labs Limited",
+      "capture_price": 7.360000133514404,
+      "capture_ret_1d": 4.9928658089130495,
+      "capture_ret_5d": 27.11571989646293,
+      "capture_vol_ratio": 11.357412815667413,
+      "capture_score": 34.483367772675074,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "MIRZAINT",
+      "name": "Mirza International Limited",
+      "capture_price": 28.209999084472656,
+      "capture_ret_1d": 8.541744258964968,
+      "capture_ret_5d": 9.894814961548759,
+      "capture_vol_ratio": 9.554161547835346,
+      "capture_score": 33.713278347300026,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "RAMANEWS",
+      "name": "Shree Rama Newsprint Limited",
+      "capture_price": 29.959999084472656,
+      "capture_ret_1d": 10.228104297583428,
+      "capture_ret_5d": 14.482227730720854,
+      "capture_vol_ratio": 4.0328742084992495,
+      "capture_score": 33.47400169684941,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "LIKHITHA",
+      "name": "Likhitha Infrastructure Limited",
+      "capture_price": 210.19000244140625,
+      "capture_ret_1d": 11.2705183868818,
+      "capture_ret_5d": 7.762111844536057,
+      "capture_vol_ratio": 4.75480869181961,
+      "capture_score": 32.5438568315366,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "VINYLINDIA",
+      "name": "Vinyl Chemicals (India) Limited",
+      "capture_price": 265.1499938964844,
+      "capture_ret_1d": 6.906696769993359,
+      "capture_ret_5d": 10.322875067250026,
+      "capture_vol_ratio": 12.061353746466347,
+      "capture_score": 31.90104239752954,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "BHARATFORG",
+      "name": "Bharat Forge Limited",
+      "capture_price": 1967.199951171875,
+      "capture_ret_1d": 6.7969571754546765,
+      "capture_ret_5d": 8.099785602196752,
+      "capture_vol_ratio": 8.802723495450383,
+      "capture_score": 30.991273571314473,
+      "captured_at": "2026-12-08"
+    },
+    {
+      "symbol": "NDL",
+      "name": "Nandan Denim Limited",
+      "capture_price": 2.4000000953674316,
+      "capture_ret_1d": 12.14953166906032,
+      "capture_ret_5d": 7.623321741700084,
+      "capture_vol_ratio": 4.100199819853256,
+      "capture_score": 30.980237282285408,
       "captured_at": "2026-12-08"
     }
   ]
