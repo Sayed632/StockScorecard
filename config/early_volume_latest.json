@@ -1,15 +1,15 @@
 {
-  "saved_at": "08 Dec 2026 | 9:30 PM IST",
+  "saved_at": "10 Dec 2026 | 12:01 AM IST",
   "universe": 800,
-  "candidates": 47,
+  "candidates": 45,
   "items": [
     {
-      "symbol": "EDUCOMP",
-      "name": "Educomp Solutions Limited",
-      "price": 0.8700000047683716,
-      "ret_1d": 0.0,
-      "vol_ratio": 10.93,
-      "score": 109.3
+      "symbol": "BVCL",
+      "name": "Barak Valley Cements Limited",
+      "price": 36.720001220703125,
+      "ret_1d": 2.8859698336422213,
+      "vol_ratio": 10.17,
+      "score": 106.1
     },
     {
       "symbol": "EUROTEXIND",
@@ -20,28 +20,12 @@
       "score": 106.1
     },
     {
-      "symbol": "BVCL",
-      "name": "Barak Valley Cements Limited",
-      "price": 36.720001220703125,
-      "ret_1d": 2.8859698336422213,
-      "vol_ratio": 10.15,
-      "score": 105.8
-    },
-    {
-      "symbol": "CMICABLES",
-      "name": "CMI Limited",
-      "price": 2.009999990463257,
-      "ret_1d": 4.687501843242647,
-      "vol_ratio": 9.81,
-      "score": 105.2
-    },
-    {
       "symbol": "BHARATFORG",
       "name": "Bharat Forge Limited",
       "price": 1967.199951171875,
       "ret_1d": 6.7969571754546765,
-      "vol_ratio": 9.12,
-      "score": 101.4
+      "vol_ratio": 9.1,
+      "score": 101.2
     },
     {
       "symbol": "DBL",
@@ -120,8 +104,24 @@
       "name": "Goodyear India Limited",
       "price": 669.3499755859375,
       "ret_1d": -0.39434887114024875,
-      "vol_ratio": 4.41,
-      "score": 44.1
+      "vol_ratio": 4.43,
+      "score": 44.3
+    },
+    {
+      "symbol": "BAJAJCON",
+      "name": "Bajaj Consumer Care Limited",
+      "price": 388.1499938964844,
+      "ret_1d": 5.748537475886506,
+      "vol_ratio": 3.49,
+      "score": 43.6
+    },
+    {
+      "symbol": "BUTTERFLY",
+      "name": "Butterfly Gandhimathi Appliances Limited",
+      "price": 579.9500122070312,
+      "ret_1d": 0.12084802883578494,
+      "vol_ratio": 4.24,
+      "score": 42.6
     }
   ]
 }
