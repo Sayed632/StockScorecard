@@ -1,5 +1,5 @@
 {
-  "saved_at": "10 Dec 2026 | 12:41 AM IST",
+  "saved_at": "10 Dec 2026 | 6:12 AM IST",
   "captured_day": "2026-12-10",
   "count": 15,
   "items": [
@@ -74,6 +74,26 @@
       "captured_at": "2026-12-10"
     },
     {
+      "symbol": "DATAPATTNS",
+      "name": "Data Patterns (India) Ltd",
+      "capture_price": 4812.0,
+      "capture_ret_1d": 9.6127562642369,
+      "capture_ret_5d": 8.868778280542976,
+      "capture_vol_ratio": 9.091083318188577,
+      "capture_score": 34.63937991527432,
+      "captured_at": "2026-12-10"
+    },
+    {
+      "symbol": "VIVIMEDLAB",
+      "name": "Vivimed Labs Limited",
+      "capture_price": 7.360000133514404,
+      "capture_ret_1d": 4.9928658089130495,
+      "capture_ret_5d": 27.11571989646293,
+      "capture_vol_ratio": 11.357412815667413,
+      "capture_score": 34.483367772675074,
+      "captured_at": "2026-12-10"
+    },
+    {
       "symbol": "MIRZAINT",
       "name": "Mirza International Limited",
       "capture_price": 28.209999084472656,
@@ -131,26 +151,6 @@
       "capture_ret_5d": 7.623321741700084,
       "capture_vol_ratio": 4.1014702881507015,
       "capture_score": 30.98531915547519,
-      "captured_at": "2026-12-10"
-    },
-    {
-      "symbol": "EASTSILK",
-      "name": "Eastern Silk Industries Limited",
-      "capture_price": 116.05999755859375,
-      "capture_ret_1d": 4.993664372487827,
-      "capture_ret_5d": 27.538458855597536,
-      "capture_vol_ratio": 3.9857680545753937,
-      "capture_score": 30.575197190248538,
-      "captured_at": "2026-12-10"
-    },
-    {
-      "symbol": "AARTIDRUGS",
-      "name": "Aarti Drugs Limited",
-      "capture_price": 541.7999877929688,
-      "capture_ret_1d": 5.830642616308057,
-      "capture_ret_5d": 9.565214922743937,
-      "capture_vol_ratio": 7.996358070004723,
-      "capture_score": 30.344596362530048,
       "captured_at": "2026-12-10"
     }
   ]
