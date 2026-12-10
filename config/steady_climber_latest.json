@@ -1,86 +1,102 @@
 {
-  "saved_at": "09 Dec 2026 | 4:01 AM IST",
+  "saved_at": "10 Dec 2026 | 7:07 AM IST",
   "universe": 700,
-  "candidates": 10,
+  "candidates": 12,
   "items": [
     {
       "symbol": "BAFNAPH",
       "name": "Bafna Pharmaceuticals Limited",
-      "price": 686.8499755859375,
-      "ret_60": 127.6,
-      "r2": 0.901,
-      "score": 77.1
+      "price": 673.1500244140625,
+      "ret_60": 118.7,
+      "r2": 0.9,
+      "score": 77.0
     },
     {
       "symbol": "CUPID",
       "name": "Cupid Limited",
-      "price": 453.75,
-      "ret_60": 61.5,
-      "r2": 0.776,
-      "score": 63.4
+      "price": 443.5,
+      "ret_60": 61.4,
+      "r2": 0.784,
+      "score": 63.8
     },
     {
       "symbol": "ALICON",
       "name": "Alicon Castalloy Limited",
-      "price": 1021.1500244140625,
-      "ret_60": 50.4,
-      "r2": 0.808,
-      "score": 60.5
+      "price": 1061.050048828125,
+      "ret_60": 53.2,
+      "r2": 0.807,
+      "score": 61.6
     },
     {
       "symbol": "DRREDDY",
       "name": "Dr. Reddy's Laboratories Limited",
-      "price": 1437.0,
-      "ret_60": 25.6,
+      "price": 1446.800048828125,
+      "ret_60": 25.7,
       "r2": 0.9,
-      "score": 55.2
+      "score": 55.3
     },
     {
       "symbol": "INDHOTEL",
       "name": "The Indian Hotels Company Limited",
-      "price": 906.9000244140625,
-      "ret_60": 26.6,
-      "r2": 0.877,
-      "score": 54.5
+      "price": 904.5,
+      "ret_60": 25.6,
+      "r2": 0.881,
+      "score": 54.3
     },
     {
       "symbol": "AJMERA",
       "name": "Ajmera Realty & Infra India Limited",
-      "price": 146.85000610351562,
-      "ret_60": 26.0,
-      "r2": 0.807,
-      "score": 50.8
-    },
-    {
-      "symbol": "HITECHCORP",
-      "name": "Hitech Corporation Limited",
-      "price": 414.3999938964844,
-      "ret_60": 23.9,
-      "r2": 0.79,
-      "score": 49.1
+      "price": 147.3699951171875,
+      "ret_60": 25.9,
+      "r2": 0.812,
+      "score": 51.0
     },
     {
       "symbol": "DLF",
       "name": "DLF Limited",
-      "price": 786.0,
-      "ret_60": 16.8,
-      "r2": 0.799,
-      "score": 46.7
+      "price": 803.5499877929688,
+      "ret_60": 19.0,
+      "r2": 0.823,
+      "score": 48.8
     },
     {
       "symbol": "BSE",
       "name": "BSE Limited",
-      "price": 4078.89990234375,
-      "ret_60": 18.4,
-      "r2": 0.763,
-      "score": 45.5
+      "price": 4048.0,
+      "ret_60": 19.3,
+      "r2": 0.8,
+      "score": 47.7
+    },
+    {
+      "symbol": "HITECHCORP",
+      "name": "Hitech Corporation Limited",
+      "price": 408.5,
+      "ret_60": 21.6,
+      "r2": 0.776,
+      "score": 47.4
+    },
+    {
+      "symbol": "ICICIBANK",
+      "name": "ICICI Bank Limited",
+      "price": 1666.5,
+      "ret_60": 19.1,
+      "r2": 0.785,
+      "score": 46.9
     },
     {
       "symbol": "COFORGE",
       "name": "Coforge Limited",
-      "price": 2252.0,
-      "ret_60": 16.4,
-      "r2": 0.757,
+      "price": 2268.5,
+      "ret_60": 16.3,
+      "r2": 0.8,
+      "score": 46.5
+    },
+    {
+      "symbol": "GLAND",
+      "name": "Gland Pharma Limited",
+      "price": 3423.89990234375,
+      "ret_60": 15.7,
+      "r2": 0.763,
       "score": 44.4
     }
   ]
