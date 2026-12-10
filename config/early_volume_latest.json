@@ -1,127 +1,127 @@
 {
-  "saved_at": "10 Dec 2026 | 12:01 AM IST",
+  "saved_at": "11 Dec 2026 | 1:49 AM IST",
   "universe": 800,
-  "candidates": 45,
+  "candidates": 43,
   "items": [
     {
-      "symbol": "BVCL",
-      "name": "Barak Valley Cements Limited",
-      "price": 36.720001220703125,
-      "ret_1d": 2.8859698336422213,
-      "vol_ratio": 10.17,
-      "score": 106.1
+      "symbol": "JINDALPOLY",
+      "name": "Jindal Poly Films Limited",
+      "price": 658.2000122070312,
+      "ret_1d": 6.067202506597025,
+      "vol_ratio": 129.3,
+      "score": 1302.1
     },
     {
-      "symbol": "EUROTEXIND",
-      "name": "Eurotex Industries and Exports Limited",
-      "price": 11.3100004196167,
-      "ret_1d": -1.3949419676304475,
-      "vol_ratio": 10.61,
-      "score": 106.1
+      "symbol": "GODREJIND",
+      "name": "Godrej Industries Limited",
+      "price": 1071.800048828125,
+      "ret_1d": 4.535257757292377,
+      "vol_ratio": 11.56,
+      "score": 122.4
     },
     {
-      "symbol": "BHARATFORG",
-      "name": "Bharat Forge Limited",
-      "price": 1967.199951171875,
-      "ret_1d": 6.7969571754546765,
-      "vol_ratio": 9.1,
-      "score": 101.2
+      "symbol": "AURIONPRO",
+      "name": "Aurionpro Solutions Limited",
+      "price": 701.25,
+      "ret_1d": 3.1022531542382437,
+      "vol_ratio": 8.38,
+      "score": 88.5
     },
     {
-      "symbol": "DBL",
-      "name": "Dilip Buildcon Limited",
-      "price": 392.8500061035156,
-      "ret_1d": 2.504893960473753,
-      "vol_ratio": 8.92,
-      "score": 92.9
+      "symbol": "APTECHT",
+      "name": "Aptech Limited",
+      "price": 75.43000030517578,
+      "ret_1d": -2.1025343055389722,
+      "vol_ratio": 7.73,
+      "score": 77.3
     },
     {
-      "symbol": "AARTIDRUGS",
-      "name": "Aarti Drugs Limited",
-      "price": 541.7999877929688,
-      "ret_1d": 5.830642616308057,
-      "vol_ratio": 7.91,
-      "score": 87.8
+      "symbol": "ASHIANA",
+      "name": "Ashiana Housing Limited",
+      "price": 347.54998779296875,
+      "ret_1d": -0.344089521729396,
+      "vol_ratio": 7.37,
+      "score": 73.7
     },
     {
-      "symbol": "IFCI",
-      "name": "IFCI Limited",
-      "price": 56.31999969482422,
-      "ret_1d": 3.853955689157118,
-      "vol_ratio": 7.54,
-      "score": 81.2
+      "symbol": "BERGEPAINT",
+      "name": "Berger Paints (I) Limited",
+      "price": 445.5,
+      "ret_1d": -2.420323751707021,
+      "vol_ratio": 6.87,
+      "score": 68.7
     },
     {
-      "symbol": "ISFT",
-      "name": "Intrasoft Technologies Limited",
-      "price": 125.0,
-      "ret_1d": -0.17569175735381304,
-      "vol_ratio": 5.82,
-      "score": 58.2
-    },
-    {
-      "symbol": "3PLAND",
-      "name": "3P Land Holdings Limited",
-      "price": 30.280000686645508,
-      "ret_1d": 0.5980076508125043,
-      "vol_ratio": 5.11,
-      "score": 52.0
-    },
-    {
-      "symbol": "GKWLIMITED",
-      "name": "GKW Limited",
-      "price": 1650.0,
+      "symbol": "EMKAY",
+      "name": "Emkay Global Financial Services Limited",
+      "price": 229.35000610351562,
       "ret_1d": 0.0,
-      "vol_ratio": 5.16,
-      "score": 51.6
+      "vol_ratio": 6.77,
+      "score": 67.7
     },
     {
-      "symbol": "ARENTERP",
-      "name": "Rajdarshan Industries Limited",
-      "price": 32.970001220703125,
-      "ret_1d": -0.06062581614455498,
+      "symbol": "ALBERTDAVD",
+      "name": "Albert David Limited",
+      "price": 786.5499877929688,
+      "ret_1d": 5.224078634510865,
+      "vol_ratio": 5.68,
+      "score": 64.7
+    },
+    {
+      "symbol": "BLUECOAST",
+      "name": "Blue Coast Hotels Limited",
+      "price": 22.479999542236328,
+      "ret_1d": 7.97310216976026,
+      "vol_ratio": 4.5,
+      "score": 56.9
+    },
+    {
+      "symbol": "EVEREADY",
+      "name": "Eveready Industries India Limited",
+      "price": 315.5,
+      "ret_1d": 2.9363784665579207,
+      "vol_ratio": 5.1,
+      "score": 55.4
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "name": "Adani Power Limited",
+      "price": 185.6999969482422,
+      "ret_1d": -0.6633173622391131,
+      "vol_ratio": 5.48,
+      "score": 54.8
+    },
+    {
+      "symbol": "AMJLAND",
+      "name": "Amj Land Holdings Limited",
+      "price": 32.63999938964844,
+      "ret_1d": -2.596236870969082,
+      "vol_ratio": 5.29,
+      "score": 52.9
+    },
+    {
+      "symbol": "HIKAL",
+      "name": "Hikal Limited",
+      "price": 235.19000244140625,
+      "ret_1d": 3.7267340317220565,
+      "vol_ratio": 4.58,
+      "score": 51.4
+    },
+    {
+      "symbol": "DBREALTY",
+      "name": "D B Realty Limited",
+      "price": 77.56999969482422,
+      "ret_1d": 0.6095995201100823,
       "vol_ratio": 4.98,
-      "score": 49.8
+      "score": 50.7
     },
     {
-      "symbol": "BGRENERGY",
-      "name": "BGR Energy Systems Limited",
-      "price": 344.25,
-      "ret_1d": 4.986278257960941,
-      "vol_ratio": 4.13,
-      "score": 48.8
-    },
-    {
-      "symbol": "JMA",
-      "name": "Jullundur Motor Agency (Delhi) Limited",
-      "price": 113.3499984741211,
-      "ret_1d": 6.152837394579591,
-      "vol_ratio": 3.68,
-      "score": 46.1
-    },
-    {
-      "symbol": "GOODYEAR",
-      "name": "Goodyear India Limited",
-      "price": 669.3499755859375,
-      "ret_1d": -0.39434887114024875,
-      "vol_ratio": 4.43,
-      "score": 44.3
-    },
-    {
-      "symbol": "BAJAJCON",
-      "name": "Bajaj Consumer Care Limited",
-      "price": 388.1499938964844,
-      "ret_1d": 5.748537475886506,
-      "vol_ratio": 3.49,
-      "score": 43.6
-    },
-    {
-      "symbol": "BUTTERFLY",
-      "name": "Butterfly Gandhimathi Appliances Limited",
-      "price": 579.9500122070312,
-      "ret_1d": 0.12084802883578494,
-      "vol_ratio": 4.24,
-      "score": 42.6
+      "symbol": "BHAGERIA",
+      "name": "Bhageria Industries Limited",
+      "price": 357.25,
+      "ret_1d": 3.355997774728614,
+      "vol_ratio": 4.42,
+      "score": 49.2
     }
   ]
 }
