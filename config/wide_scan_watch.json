@@ -1,5 +1,5 @@
 {
-  "saved_at": "12 Dec 2026 | 1:42 AM IST",
+  "saved_at": "12 Dec 2026 | 3:42 AM IST",
   "captured_day": "2026-12-12",
   "count": 15,
   "items": [
@@ -41,6 +41,36 @@
       "capture_ret_5d": 20.588232973867648,
       "capture_vol_ratio": 6.292514899322409,
       "capture_score": 40.17885164026457,
+      "captured_at": "2026-12-12"
+    },
+    {
+      "symbol": "CMLL",
+      "name": "Caliber Mining and Logistics Ltd",
+      "capture_price": 610.7999877929688,
+      "capture_ret_1d": 12.289727748088342,
+      "capture_ret_5d": 11.004086831979777,
+      "capture_vol_ratio": 28.26465788352682,
+      "capture_score": 38.599103688898936,
+      "captured_at": "2026-12-12"
+    },
+    {
+      "symbol": "TRIGYN",
+      "name": "Trigyn Technologies Limited",
+      "capture_price": 74.66000366210938,
+      "capture_ret_1d": 6.141608685145261,
+      "capture_ret_5d": 31.143515302812453,
+      "capture_vol_ratio": 5.672996341421054,
+      "capture_score": 38.27016077815867,
+      "captured_at": "2026-12-12"
+    },
+    {
+      "symbol": "TRIDENT",
+      "name": "Trident Limited",
+      "capture_price": 27.899999618530273,
+      "capture_ret_1d": 10.451303902325026,
+      "capture_ret_5d": 15.432352215400824,
+      "capture_vol_ratio": 27.262853437770122,
+      "capture_score": 37.94288795818032,
       "captured_at": "2026-12-12"
     },
     {
@@ -114,43 +144,13 @@
       "captured_at": "2026-12-12"
     },
     {
-      "symbol": "NKIND",
-      "name": "NK Industries Limited",
-      "capture_price": 60.08000183105469,
-      "capture_ret_1d": 8.369414356569482,
-      "capture_ret_5d": 6.619349526063623,
-      "capture_vol_ratio": 11.597402597402597,
-      "capture_score": 30.04329722788338,
-      "captured_at": "2026-12-12"
-    },
-    {
-      "symbol": "KHADIM",
-      "name": "Khadim India Limited",
-      "capture_price": 128.27000427246094,
-      "capture_ret_1d": 7.971381294137947,
-      "capture_ret_5d": 8.464402127017866,
-      "capture_vol_ratio": 4.36800264380267,
-      "capture_score": 30.000208872632466,
-      "captured_at": "2026-12-12"
-    },
-    {
-      "symbol": "KALYANIFRG",
-      "name": "Kalyani Forge Limited",
-      "capture_price": 950.1500244140625,
-      "capture_ret_1d": 6.239173740857695,
-      "capture_ret_5d": 11.389217399069462,
-      "capture_vol_ratio": 4.611492078505557,
-      "capture_score": 29.91920289272577,
-      "captured_at": "2026-12-12"
-    },
-    {
-      "symbol": "MALUPAPER",
-      "name": "Malu Paper Mills Limited",
-      "capture_price": 32.75,
-      "capture_ret_1d": 6.921321897876087,
-      "capture_ret_5d": 7.131175423416436,
-      "capture_vol_ratio": 5.1136977229891505,
-      "capture_score": 28.305586277451305,
+      "symbol": "SPAL",
+      "name": "S. P. Apparels Limited",
+      "capture_price": 214.0500030517578,
+      "capture_ret_1d": 8.765243766517262,
+      "capture_ret_5d": 7.2771033735742785,
+      "capture_vol_ratio": 4.916161332615595,
+      "capture_score": 30.182937850283096,
       "captured_at": "2026-12-12"
     }
   ]
