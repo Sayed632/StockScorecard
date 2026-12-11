@@ -1,6 +1,19 @@
 {
-  "saved_at": "11 Dec 2026 | 1:24 AM IST",
+  "saved_at": "11 Dec 2026 | 9:10 AM IST",
   "items": [
+    {
+      "symbol": "QUICKHEAL",
+      "name": "Quick Heal Technologies Limited",
+      "price": 224.64999389648438,
+      "ret_1d": 0.0,
+      "ret_5d": 32.68560459268739,
+      "ret_10d": 56.191330763078426,
+      "score": 110.83887072841736,
+      "extended": true,
+      "still_raising": true,
+      "filter_label": "CONTINUE",
+      "filter_note": "Raising + not extreme 1D"
+    },
     {
       "symbol": "GFSTEELS",
       "name": "Grand Foundry Limited",
@@ -10,6 +23,19 @@
       "ret_10d": 54.093262296073476,
       "score": 102.04497101579567,
       "extended": true,
+      "still_raising": true,
+      "filter_label": "CONTINUE",
+      "filter_note": "Raising + not extreme 1D"
+    },
+    {
+      "symbol": "NELCAST",
+      "name": "Nelcast Limited",
+      "price": 192.64999389648438,
+      "ret_1d": -1.593712166259298,
+      "ret_5d": 20.25592856829217,
+      "ret_10d": 33.74757211616131,
+      "score": 67.5062221802157,
+      "extended": false,
       "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
@@ -41,19 +67,6 @@
       "filter_note": "Raising + not extreme 1D"
     },
     {
-      "symbol": "KAPSTON",
-      "name": "Kapston Facilities Management Limited",
-      "price": 138.3800048828125,
-      "ret_1d": 3.1454987369644583,
-      "ret_5d": 18.435475196892458,
-      "ret_10d": 29.71503982654069,
-      "score": 61.126131288774566,
-      "extended": false,
-      "still_raising": true,
-      "filter_label": "CONTINUE",
-      "filter_note": "Raising + not extreme 1D"
-    },
-    {
       "symbol": "CYIENT",
       "name": "Cyient Limited",
       "price": 1462.0999755859375,
@@ -75,7 +88,7 @@
       "ret_10d": 25.49780658710543,
       "score": 59.217363475423085,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -87,19 +100,6 @@
       "ret_5d": 21.775639736971254,
       "ret_10d": 22.21552372737019,
       "score": 58.179672643008935,
-      "extended": false,
-      "still_raising": true,
-      "filter_label": "CONTINUE",
-      "filter_note": "Raising + not extreme 1D"
-    },
-    {
-      "symbol": "MANAKSTEEL",
-      "name": "Manaksia Steels Limited",
-      "price": 159.89999389648438,
-      "ret_1d": 4.845583670463771,
-      "ret_5d": 13.613747090731021,
-      "ret_10d": 32.565072339144365,
-      "score": 57.45359612677128,
       "extended": false,
       "still_raising": true,
       "filter_label": "CONTINUE",
@@ -119,17 +119,17 @@
       "filter_note": "Raising + not extreme 1D"
     },
     {
-      "symbol": "KITEX",
-      "name": "Kitex Garments Limited",
-      "price": 171.11000061035156,
-      "ret_1d": 4.201932655972351,
-      "ret_5d": 6.810239619189384,
-      "ret_10d": 37.559290497585685,
-      "score": 52.58106214012142,
+      "symbol": "MANAKSTEEL",
+      "name": "Manaksia Steels Limited",
+      "price": 159.0399932861328,
+      "ret_1d": -0.5378365498302062,
+      "ret_5d": 13.99899616391993,
+      "ret_10d": 28.756474747734906,
+      "score": 52.6306164683883,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
-      "filter_note": "10D strength + not extreme 1D"
+      "filter_note": "Raising + not extreme 1D"
     },
     {
       "symbol": "HILTON",
@@ -145,28 +145,15 @@
       "filter_note": "Raising + not extreme 1D"
     },
     {
-      "symbol": "ONEPOINT",
-      "name": "One Point One Solutions Limited",
-      "price": 86.08999633789062,
-      "ret_1d": 3.8855960957976388,
-      "ret_5d": 11.544436379222622,
-      "ret_10d": 26.602935791015625,
-      "score": 47.55128296290054,
+      "symbol": "MAWANASUG",
+      "name": "Mawana Sugars Limited",
+      "price": 174.11000061035156,
+      "ret_1d": 4.620840359341649,
+      "ret_5d": 13.293863162572839,
+      "ret_10d": 24.00113672052868,
+      "score": 47.49725522627622,
       "extended": false,
       "still_raising": true,
-      "filter_label": "CONTINUE",
-      "filter_note": "Raising + not extreme 1D"
-    },
-    {
-      "symbol": "CUPID",
-      "name": "Cupid Limited",
-      "price": 469.5,
-      "ret_1d": 5.862457722660652,
-      "ret_5d": 8.894817730815774,
-      "ret_10d": 28.15613270860391,
-      "score": 45.779587006353125,
-      "extended": false,
-      "still_raising": false,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -210,6 +197,19 @@
       "filter_note": "10D strength + not extreme 1D"
     },
     {
+      "symbol": "CUPID",
+      "name": "Cupid Limited",
+      "price": 470.1000061035156,
+      "ret_1d": 0.12779682715988727,
+      "ret_5d": 9.542121120688819,
+      "ret_10d": 26.67744499373159,
+      "score": 43.69032038092796,
+      "extended": false,
+      "still_raising": true,
+      "filter_label": "CONTINUE",
+      "filter_note": "Raising + not extreme 1D"
+    },
+    {
       "symbol": "FINEORG",
       "name": "Fine Organic Industries Limited",
       "price": 6589.5,
@@ -217,19 +217,6 @@
       "ret_5d": 14.829659318637267,
       "ret_10d": 18.038513210927,
       "score": 42.53876544508568,
-      "extended": false,
-      "still_raising": true,
-      "filter_label": "CONTINUE",
-      "filter_note": "Raising + not extreme 1D"
-    },
-    {
-      "symbol": "FLUOROCHEM",
-      "name": "Gujarat Fluorochemicals Limited",
-      "price": 5579.60009765625,
-      "ret_1d": 3.1139693770031007,
-      "ret_5d": 14.519105824599187,
-      "ret_10d": 17.917078658502984,
-      "score": 42.265937605502835,
       "extended": false,
       "still_raising": true,
       "filter_label": "CONTINUE",
@@ -249,15 +236,28 @@
       "filter_note": "Raising + not extreme 1D"
     },
     {
-      "symbol": "HCLTECH",
-      "name": "HCL Technologies Limited",
-      "price": 1604.5999755859375,
-      "ret_1d": 3.1897090408963047,
-      "ret_5d": 15.025087855622754,
-      "ret_10d": 16.27536054970562,
-      "score": 41.237955648334385,
+      "symbol": "GFLLIMITED",
+      "name": "GFL Limited",
+      "price": 71.55999755859375,
+      "ret_1d": 3.1569766834406376,
+      "ret_5d": 14.845122743437656,
+      "ret_10d": 16.509279863142922,
+      "score": 41.21713613547386,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
+      "filter_label": "CONTINUE",
+      "filter_note": "Raising + not extreme 1D"
+    },
+    {
+      "symbol": "MBECL",
+      "name": "Mcnally Bharat Engineering Company Limited",
+      "price": 346.6000061035156,
+      "ret_1d": 1.98617033361006,
+      "ret_5d": 10.364597858862146,
+      "ret_10d": 21.806368291146395,
+      "score": 40.03044449195677,
+      "extended": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     }
