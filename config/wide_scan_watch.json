@@ -1,87 +1,37 @@
 {
-  "saved_at": "11 Dec 2026 | 8:39 AM IST",
-  "captured_day": "2026-12-11",
+  "saved_at": "12 Dec 2026 | 1:42 AM IST",
+  "captured_day": "2026-12-12",
   "count": 15,
   "items": [
     {
-      "symbol": "GOLDTECH",
-      "name": "Goldstone Technologies Limited",
-      "capture_price": 55.58000183105469,
-      "capture_ret_1d": 17.23265557886,
-      "capture_ret_5d": 43.729000421027386,
-      "capture_vol_ratio": 43.54724341177291,
-      "capture_score": 54.679186694632,
-      "captured_at": "2026-12-11"
+      "symbol": "HPL",
+      "name": "HPL Electric & Power Limited",
+      "capture_price": 288.3999938964844,
+      "capture_ret_1d": 19.996670671088324,
+      "capture_ret_5d": 20.25184159388207,
+      "capture_vol_ratio": 69.59850899244807,
+      "capture_score": 51.08414936316471,
+      "captured_at": "2026-12-12"
     },
     {
-      "symbol": "EMAMIREAL",
-      "name": "Emami Realty Limited",
-      "capture_price": 79.08999633789062,
-      "capture_ret_1d": 19.99695333556508,
-      "capture_ret_5d": 19.85149098074661,
-      "capture_vol_ratio": 38.17281050475846,
-      "capture_score": 50.94436584593941,
-      "captured_at": "2026-12-11"
+      "symbol": "BEARDSELL",
+      "name": "Beardsell Limited",
+      "capture_price": 31.780000686645508,
+      "capture_ret_1d": 19.11544349000758,
+      "capture_ret_5d": 20.10582685656537,
+      "capture_vol_ratio": 20.178880083882806,
+      "capture_score": 49.975571587806975,
+      "captured_at": "2026-12-12"
     },
     {
-      "symbol": "NIITLTD",
-      "name": "NIIT Limited",
-      "capture_price": 80.70999908447266,
-      "capture_ret_1d": 17.516014452303796,
-      "capture_ret_5d": 19.3405328437946,
-      "capture_vol_ratio": 155.32279338290374,
-      "capture_score": 47.78840383809266,
-      "captured_at": "2026-12-11"
-    },
-    {
-      "symbol": "NELCAST",
-      "name": "Nelcast Limited",
-      "capture_price": 195.77000427246094,
-      "capture_ret_1d": 14.118333307983555,
-      "capture_ret_5d": 28.50016175217163,
-      "capture_vol_ratio": 9.321217642017746,
-      "capture_score": 46.91705658284033,
-      "captured_at": "2026-12-11"
-    },
-    {
-      "symbol": "NDL",
-      "name": "Nandan Denim Limited",
-      "capture_price": 2.7100000381469727,
-      "capture_ret_1d": 12.916663769218761,
-      "capture_ret_5d": 24.88478999389121,
-      "capture_vol_ratio": 16.399006673836357,
-      "capture_score": 44.209673020924434,
-      "captured_at": "2026-12-11"
-    },
-    {
-      "symbol": "ACCURACY",
-      "name": "Accuracy Shipping Limited",
-      "capture_price": 4.889999866485596,
-      "capture_ret_1d": 13.720922083259325,
-      "capture_ret_5d": 21.339940742041396,
-      "capture_vol_ratio": 10.260099400395113,
-      "capture_score": 43.934085759625674,
-      "captured_at": "2026-12-11"
-    },
-    {
-      "symbol": "DSSL",
-      "name": "Dynacons Systems & Solutions Limited",
-      "capture_price": 1260.5,
-      "capture_ret_1d": 11.726649047511772,
-      "capture_ret_5d": 18.825409311819442,
-      "capture_vol_ratio": 24.738533182023623,
-      "capture_score": 40.66087211615093,
-      "captured_at": "2026-12-11"
-    },
-    {
-      "symbol": "63MOONS",
-      "name": "63 moons technologies limited",
-      "capture_price": 1003.0,
-      "capture_ret_1d": 13.096919164633537,
-      "capture_ret_5d": 13.326932244941414,
-      "capture_vol_ratio": 23.798671936905013,
-      "capture_score": 40.38072928328974,
-      "captured_at": "2026-12-11"
+      "symbol": "HIMATSEIDE",
+      "name": "Himatsingka Seide Limited",
+      "capture_price": 70.5199966430664,
+      "capture_ret_1d": 15.49294965118262,
+      "capture_ret_5d": 9.35028528305244,
+      "capture_vol_ratio": 23.78982575869187,
+      "capture_score": 41.8641394304875,
+      "captured_at": "2026-12-12"
     },
     {
       "symbol": "MITTAL",
@@ -91,47 +41,17 @@
       "capture_ret_5d": 20.588232973867648,
       "capture_vol_ratio": 6.292514899322409,
       "capture_score": 40.17885164026457,
-      "captured_at": "2026-12-11"
+      "captured_at": "2026-12-12"
     },
     {
-      "symbol": "TRIGYN",
-      "name": "Trigyn Technologies Limited",
-      "capture_price": 74.66000366210938,
-      "capture_ret_1d": 6.141608685145261,
-      "capture_ret_5d": 31.143515302812453,
-      "capture_vol_ratio": 5.672996341421054,
-      "capture_score": 38.27016077815867,
-      "captured_at": "2026-12-11"
-    },
-    {
-      "symbol": "TRIDENT",
-      "name": "Trident Limited",
-      "capture_price": 27.899999618530273,
-      "capture_ret_1d": 10.451303902325026,
-      "capture_ret_5d": 15.432352215400824,
-      "capture_vol_ratio": 27.262853437770122,
-      "capture_score": 37.94288795818032,
-      "captured_at": "2026-12-11"
-    },
-    {
-      "symbol": "CYBERTECH",
-      "name": "Cybertech Systems And Software Limited",
-      "capture_price": 138.4199981689453,
-      "capture_ret_1d": 9.848421412848074,
-      "capture_ret_5d": 13.44971374919921,
-      "capture_vol_ratio": 19.834381261659644,
-      "capture_score": 36.52550550763741,
-      "captured_at": "2026-12-11"
-    },
-    {
-      "symbol": "INDSWFTLAB",
-      "name": "Ind-Swift Laboratories Limited",
-      "capture_price": 350.6000061035156,
-      "capture_ret_1d": 10.61681419797651,
-      "capture_ret_5d": 9.340406292569604,
-      "capture_vol_ratio": 10.350526759818877,
-      "capture_score": 36.00931923997118,
-      "captured_at": "2026-12-11"
+      "symbol": "EMAMIREAL",
+      "name": "Emami Realty Limited",
+      "capture_price": 82.97000122070312,
+      "capture_ret_1d": 4.9058099158789,
+      "capture_ret_5d": 27.254609055530054,
+      "capture_vol_ratio": 38.839760657570544,
+      "capture_score": 34.444923085314414,
+      "captured_at": "2026-12-12"
     },
     {
       "symbol": "KEC",
@@ -141,17 +61,97 @@
       "capture_ret_5d": 9.627975674240874,
       "capture_vol_ratio": 10.330433037861395,
       "capture_score": 33.48904191187867,
-      "captured_at": "2026-12-11"
+      "captured_at": "2026-12-12"
     },
     {
-      "symbol": "ROSSARI",
-      "name": "Rossari Biotech Limited",
-      "capture_price": 439.8500061035156,
-      "capture_ret_1d": 8.578128727828327,
-      "capture_ret_5d": 8.685444239251172,
-      "capture_vol_ratio": 53.22502357094704,
-      "capture_score": 33.3336599571319,
-      "captured_at": "2026-12-11"
+      "symbol": "GHCL",
+      "name": "GHCL Limited",
+      "capture_price": 471.54998779296875,
+      "capture_ret_1d": 7.402346180072139,
+      "capture_ret_5d": 9.739347078671724,
+      "capture_vol_ratio": 6.618143539230798,
+      "capture_score": 32.29158689362167,
+      "captured_at": "2026-12-12"
+    },
+    {
+      "symbol": "INDIANHUME",
+      "name": "Indian Hume Pipe Company Limited",
+      "capture_price": 317.6499938964844,
+      "capture_ret_1d": 7.259834692927614,
+      "capture_ret_5d": 9.026939159776258,
+      "capture_vol_ratio": 12.25158736461943,
+      "capture_score": 31.871230337434827,
+      "captured_at": "2026-12-12"
+    },
+    {
+      "symbol": "MBLINFRA",
+      "name": "MBL Infrastructures Limited",
+      "capture_price": 21.489999771118164,
+      "capture_ret_1d": 9.979522846599597,
+      "capture_ret_5d": 11.116854196314897,
+      "capture_vol_ratio": 3.891802927456346,
+      "capture_score": 31.433538094455116,
+      "captured_at": "2026-12-12"
+    },
+    {
+      "symbol": "NITCO",
+      "name": "Nitco Limited",
+      "capture_price": 80.72000122070312,
+      "capture_ret_1d": 9.243472577442645,
+      "capture_ret_5d": 3.381146679992053,
+      "capture_vol_ratio": 173.7631643124105,
+      "capture_score": 31.092167092931174,
+      "captured_at": "2026-12-12"
+    },
+    {
+      "symbol": "CENTRALBK",
+      "name": "Central Bank of India",
+      "capture_price": 35.88999938964844,
+      "capture_ret_1d": 5.652040329557484,
+      "capture_ret_5d": 10.566852747745559,
+      "capture_vol_ratio": 5.222402773007259,
+      "capture_score": 30.480846857179927,
+      "captured_at": "2026-12-12"
+    },
+    {
+      "symbol": "NKIND",
+      "name": "NK Industries Limited",
+      "capture_price": 60.08000183105469,
+      "capture_ret_1d": 8.369414356569482,
+      "capture_ret_5d": 6.619349526063623,
+      "capture_vol_ratio": 11.597402597402597,
+      "capture_score": 30.04329722788338,
+      "captured_at": "2026-12-12"
+    },
+    {
+      "symbol": "KHADIM",
+      "name": "Khadim India Limited",
+      "capture_price": 128.27000427246094,
+      "capture_ret_1d": 7.971381294137947,
+      "capture_ret_5d": 8.464402127017866,
+      "capture_vol_ratio": 4.36800264380267,
+      "capture_score": 30.000208872632466,
+      "captured_at": "2026-12-12"
+    },
+    {
+      "symbol": "KALYANIFRG",
+      "name": "Kalyani Forge Limited",
+      "capture_price": 950.1500244140625,
+      "capture_ret_1d": 6.239173740857695,
+      "capture_ret_5d": 11.389217399069462,
+      "capture_vol_ratio": 4.611492078505557,
+      "capture_score": 29.91920289272577,
+      "captured_at": "2026-12-12"
+    },
+    {
+      "symbol": "MALUPAPER",
+      "name": "Malu Paper Mills Limited",
+      "capture_price": 32.75,
+      "capture_ret_1d": 6.921321897876087,
+      "capture_ret_5d": 7.131175423416436,
+      "capture_vol_ratio": 5.1136977229891505,
+      "capture_score": 28.305586277451305,
+      "captured_at": "2026-12-12"
     }
   ]
 }
