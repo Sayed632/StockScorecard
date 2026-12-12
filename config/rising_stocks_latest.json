@@ -1,5 +1,5 @@
 {
-  "saved_at": "12 Dec 2026 | 2:35 AM IST",
+  "saved_at": "12 Dec 2026 | 9:01 AM IST",
   "universe_size": 1200,
   "candidates": 96,
   "thresholds": {
@@ -149,7 +149,7 @@
       "ret_10d": 19.060396723483187,
       "score": 55.094198786654616,
       "extended": true,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "WAIT",
       "filter_note": "EXTENDED \u2013 spike chase risk"
     },
@@ -162,7 +162,7 @@
       "ret_10d": 19.026216399054462,
       "score": 54.83757832380796,
       "extended": true,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "WAIT",
       "filter_note": "EXTENDED \u2013 spike chase risk"
     },
@@ -175,7 +175,7 @@
       "ret_10d": 31.837716265122662,
       "score": 52.79691581621359,
       "extended": true,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "WAIT",
       "filter_note": "EXTENDED \u2013 spike chase risk"
     },
@@ -435,7 +435,7 @@
       "ret_10d": 14.062802227222981,
       "score": 37.15215600760724,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -461,7 +461,7 @@
       "ret_10d": 15.829579245814385,
       "score": 36.05615670421444,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -487,7 +487,7 @@
       "ret_10d": 40.64815500474872,
       "score": 35.83873097756488,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "10D strength + not extreme 1D"
     },
@@ -604,7 +604,7 @@
       "ret_10d": 13.956037921442821,
       "score": 33.0669844992099,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
