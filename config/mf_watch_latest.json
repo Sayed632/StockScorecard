@@ -1,83 +1,83 @@
 {
-  "saved_at": "06 Dec 2026 | 5:48 PM IST",
+  "saved_at": "13 Dec 2026 | 11:37 PM IST",
   "schemes": [
     {
       "code": 120716,
       "label": "UTI Nifty 50 Index Direct Growth",
       "bucket": "index_large",
       "name": "UTI Nifty 50 Index Fund - Direct Plan - Growth",
-      "nav": 181.0474,
-      "ret_1m": 7.277430945642949,
-      "ret_1y": -0.4755000197615322,
-      "ret_3y": 8.212119477654367
+      "nav": 182.6105,
+      "ret_1m": 2.636816395766406,
+      "ret_1y": 0.913042393779695,
+      "ret_3y": 8.435558340245276
     },
     {
       "code": 118989,
       "label": "Parag Parikh Flexi Cap Direct Growth",
       "bucket": "flexi",
       "name": "HDFC Mid Cap Fund - Direct Plan - Growth Option",
-      "nav": 231.595,
-      "ret_1m": 3.7900312810906334,
-      "ret_1y": 3.2707296152953758,
-      "ret_3y": 14.207243356907796
+      "nav": 233.351,
+      "ret_1m": 1.654962709974206,
+      "ret_1y": 5.296063854267596,
+      "ret_3y": 14.036870413962422
     },
     {
       "code": 125497,
       "label": "Quant Small Cap Direct Growth",
       "bucket": "small_cap",
       "name": "SBI SMALL CAP FUND - Direct Plan - Growth",
-      "nav": 212.0912,
-      "ret_1m": 3.4901185037859994,
-      "ret_1y": 9.63747900406684,
-      "ret_3y": 9.97108748482094
+      "nav": 212.7998,
+      "ret_1m": 2.8548532021094974,
+      "ret_1y": 11.272688005413766,
+      "ret_3y": 10.02652181655872
     },
     {
       "code": 120505,
       "label": "Mirae Asset Large Cap Direct Growth",
       "bucket": "large_cap",
       "name": "Axis Midcap Fund - Direct Plan - Growth Option",
-      "nav": 147.36,
-      "ret_1m": 4.421768707483009,
-      "ret_1y": 11.265207320483107,
-      "ret_3y": 15.6279437811788
+      "nav": 149.04,
+      "ret_1m": 3.464074973967368,
+      "ret_1y": 13.79843224069226,
+      "ret_3y": 16.143244879408194
     },
     {
       "code": 119062,
       "label": "SBI Magnum Midcap Direct Growth",
       "bucket": "mid_cap",
       "name": "HDFC Aggressive Hybrid Fund - Direct Plan - Growth Option",
-      "nav": 130.914,
-      "ret_1m": 6.315729634472156,
-      "ret_1y": -0.21357041928934395,
-      "ret_3y": 7.466427149242549
+      "nav": 131.557,
+      "ret_1m": 2.4746845303006637,
+      "ret_1y": 0.6399694242593901,
+      "ret_3y": 7.639142103129748
     },
     {
       "code": 120578,
       "label": "ICICI Pru Bluechip Direct Growth",
       "bucket": "large_cap",
       "name": "SBI TECHNOLOGY OPPORTUNITIES FUND - Direct Plan - Growth",
-      "nav": 239.3612,
-      "ret_1m": 0.522642888969993,
-      "ret_1y": -10.076129986038197,
-      "ret_3y": 9.270661075757314
+      "nav": 244.3988,
+      "ret_1m": 1.7424944767791661,
+      "ret_1y": -7.371094129211675,
+      "ret_3y": 9.495503906404569
     },
     {
       "code": 120503,
       "label": "Axis ELSS Direct Growth",
       "bucket": "elss",
       "name": "Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option",
-      "nav": 118.5172,
-      "ret_1m": 7.242476697374878,
-      "ret_1y": 6.922983442848696,
-      "ret_3y": 11.467954884538155
+      "nav": 119.8303,
+      "ret_1m": 3.3203310243025808,
+      "ret_1y": 9.165276925405808,
+      "ret_3y": 11.806064147725447
     }
   ],
   "nfo_headlines": [
-    "NFO Alert: Edelweiss Mutual Fund\u2019s Altiva SIF launches active asset allocator long-short fund - The Economic Times",
+    "New NFO: Invesco Mutual Fund launches Invesco India Nifty IT ETF; check offer period, minimum investment, other details - Livemint",
+    "Invesco Mutual Fund launches Nifty IT ETF; NFO opens on December 9 - Cafemutual",
     "NFO Warning: When to Skip a New Fund Offer in India - Value Research",
-    "NFOs open on December 4 - Cafemutual",
-    "India's 3rd-largest mutual fund house enters SIF space: Check long-short hybrid NFO details; how existing schemes fared - Livemint",
-    "SBI Defence ETF FoF NFO Opens Today: HAL, BEL Holdings, Dates and Minimum Investment - Kotak Neo",
-    "India's 3rd-largest mutual fund house enters SIF space: Check long-short hybrid NFO details; how existing schemes fared - TradingView"
+    "NFO Update: Invesco Mutual Fund launches Nifty IT ETF \u2013 check key details - CNBC TV18",
+    "Nippon India launches \u2018Nippon India Life Cycle Fund 2036 and 2051\u2019 NFOs for automatic rebalancing toward long-term financial goals - Busines",
+    "Nippon India MF launches Life Cycle Fund with 10-year and 25-year target-date schemes - Moneycontrol.com"
   ]
 }
