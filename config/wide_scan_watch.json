@@ -1,157 +1,157 @@
 {
-  "saved_at": "12 Dec 2026 | 8:37 AM IST",
-  "captured_day": "2026-12-12",
+  "saved_at": "15 Dec 2026 | 1:35 AM IST",
+  "captured_day": "2026-12-15",
   "count": 15,
   "items": [
     {
       "symbol": "HPL",
       "name": "HPL Electric & Power Limited",
-      "capture_price": 288.3999938964844,
-      "capture_ret_1d": 19.996670671088324,
-      "capture_ret_5d": 20.25184159388207,
-      "capture_vol_ratio": 69.59850899244807,
-      "capture_score": 51.08414936316471,
-      "captured_at": "2026-12-12"
+      "capture_price": 329.1700134277344,
+      "capture_ret_1d": 14.136622882829752,
+      "capture_ret_5d": 38.28929761619801,
+      "capture_vol_ratio": 136.6011305762609,
+      "capture_score": 50.365201625065005,
+      "captured_at": "2026-12-15"
     },
     {
-      "symbol": "BEARDSELL",
-      "name": "Beardsell Limited",
-      "capture_price": 31.780000686645508,
-      "capture_ret_1d": 19.11544349000758,
-      "capture_ret_5d": 20.10582685656537,
-      "capture_vol_ratio": 20.178880083882806,
-      "capture_score": 49.975571587806975,
-      "captured_at": "2026-12-12"
+      "symbol": "SWIGGY",
+      "name": "Swiggy Ltd",
+      "capture_price": 217.22999572753906,
+      "capture_ret_1d": 12.671157826290557,
+      "capture_ret_5d": 22.47969946999453,
+      "capture_vol_ratio": 6.732354798167433,
+      "capture_score": 43.07328420604675,
+      "captured_at": "2026-12-15"
     },
     {
-      "symbol": "HIMATSEIDE",
-      "name": "Himatsingka Seide Limited",
-      "capture_price": 70.5199966430664,
-      "capture_ret_1d": 15.49294965118262,
-      "capture_ret_5d": 9.35028528305244,
-      "capture_vol_ratio": 23.78982575869187,
-      "capture_score": 41.8641394304875,
-      "captured_at": "2026-12-12"
-    },
-    {
-      "symbol": "MITTAL",
-      "name": "Mittal Life Style Limited",
-      "capture_price": 0.8199999928474426,
-      "capture_ret_1d": 10.810808416175743,
-      "capture_ret_5d": 20.588232973867648,
-      "capture_vol_ratio": 6.292514899322409,
-      "capture_score": 40.17885164026457,
-      "captured_at": "2026-12-12"
-    },
-    {
-      "symbol": "EMAMIREAL",
-      "name": "Emami Realty Limited",
-      "capture_price": 82.97000122070312,
-      "capture_ret_1d": 4.9058099158789,
-      "capture_ret_5d": 27.254609055530054,
-      "capture_vol_ratio": 38.839760657570544,
-      "capture_score": 34.444923085314414,
-      "captured_at": "2026-12-12"
-    },
-    {
-      "symbol": "KEC",
-      "name": "KEC International Limited",
-      "capture_price": 318.25,
-      "capture_ret_1d": 8.432708688245306,
-      "capture_ret_5d": 9.627975674240874,
-      "capture_vol_ratio": 10.330433037861395,
-      "capture_score": 33.48904191187867,
-      "captured_at": "2026-12-12"
-    },
-    {
-      "symbol": "GHCL",
-      "name": "GHCL Limited",
-      "capture_price": 471.54998779296875,
-      "capture_ret_1d": 7.402346180072139,
-      "capture_ret_5d": 9.739347078671724,
-      "capture_vol_ratio": 6.618143539230798,
-      "capture_score": 32.29158689362167,
-      "captured_at": "2026-12-12"
-    },
-    {
-      "symbol": "INDIANHUME",
-      "name": "Indian Hume Pipe Company Limited",
-      "capture_price": 317.6499938964844,
-      "capture_ret_1d": 7.259834692927614,
-      "capture_ret_5d": 9.026939159776258,
-      "capture_vol_ratio": 12.25158736461943,
-      "capture_score": 31.871230337434827,
-      "captured_at": "2026-12-12"
+      "symbol": "BANCOINDIA",
+      "name": "Banco Products (I) Limited",
+      "capture_price": 798.0999755859375,
+      "capture_ret_1d": 14.743726488784414,
+      "capture_ret_5d": 13.57620061500715,
+      "capture_vol_ratio": 120.89914978352213,
+      "capture_score": 42.4441420017938,
+      "captured_at": "2026-12-15"
     },
     {
       "symbol": "MBLINFRA",
       "name": "MBL Infrastructures Limited",
-      "capture_price": 21.489999771118164,
-      "capture_ret_1d": 9.979522846599597,
-      "capture_ret_5d": 11.116854196314897,
-      "capture_vol_ratio": 3.891802927456346,
-      "capture_score": 31.433538094455116,
-      "captured_at": "2026-12-12"
+      "capture_price": 23.6299991607666,
+      "capture_ret_1d": 9.958117321734573,
+      "capture_ret_5d": 24.565102878688894,
+      "capture_vol_ratio": 6.514177005569578,
+      "capture_score": 40.547526793622595,
+      "captured_at": "2026-12-15"
     },
     {
-      "symbol": "NITCO",
-      "name": "Nitco Limited",
-      "capture_price": 80.72000122070312,
-      "capture_ret_1d": 9.243472577442645,
-      "capture_ret_5d": 3.381146679992053,
-      "capture_vol_ratio": 173.7631643124105,
-      "capture_score": 31.092167092931174,
-      "captured_at": "2026-12-12"
-    },
-    {
-      "symbol": "CENTRALBK",
-      "name": "Central Bank of India",
-      "capture_price": 35.88999938964844,
-      "capture_ret_1d": 5.652040329557484,
-      "capture_ret_5d": 10.566852747745559,
-      "capture_vol_ratio": 5.222402773007259,
-      "capture_score": 30.480846857179927,
-      "captured_at": "2026-12-12"
-    },
-    {
-      "symbol": "NKIND",
-      "name": "NK Industries Limited",
-      "capture_price": 60.08000183105469,
-      "capture_ret_1d": 8.369414356569482,
-      "capture_ret_5d": 6.619349526063623,
-      "capture_vol_ratio": 11.597402597402597,
-      "capture_score": 30.04329722788338,
-      "captured_at": "2026-12-12"
-    },
-    {
-      "symbol": "KHADIM",
-      "name": "Khadim India Limited",
-      "capture_price": 128.27000427246094,
-      "capture_ret_1d": 7.971381294137947,
-      "capture_ret_5d": 8.464402127017866,
-      "capture_vol_ratio": 4.36800264380267,
-      "capture_score": 30.000208872632466,
-      "captured_at": "2026-12-12"
+      "symbol": "PATSPINLTD",
+      "name": "Patspin India Limited",
+      "capture_price": 6.679999828338623,
+      "capture_ret_1d": 13.412563323611737,
+      "capture_ret_5d": 11.333330472310376,
+      "capture_vol_ratio": 5.02029840388619,
+      "capture_score": 40.06174165364271,
+      "captured_at": "2026-12-15"
     },
     {
       "symbol": "KALYANIFRG",
       "name": "Kalyani Forge Limited",
-      "capture_price": 950.1500244140625,
-      "capture_ret_1d": 6.239173740857695,
-      "capture_ret_5d": 11.389217399069462,
-      "capture_vol_ratio": 4.611492078505557,
-      "capture_score": 29.91920289272577,
-      "captured_at": "2026-12-12"
+      "capture_price": 1045.1500244140625,
+      "capture_ret_1d": 9.998421044990714,
+      "capture_ret_5d": 19.363870894887224,
+      "capture_vol_ratio": 8.517845554834523,
+      "capture_score": 38.77546006719938,
+      "captured_at": "2026-12-15"
     },
     {
-      "symbol": "MALUPAPER",
-      "name": "Malu Paper Mills Limited",
-      "capture_price": 32.75,
-      "capture_ret_1d": 6.921321897876087,
-      "capture_ret_5d": 7.131175423416436,
-      "capture_vol_ratio": 5.1136977229891505,
-      "capture_score": 28.305586277451305,
-      "captured_at": "2026-12-12"
+      "symbol": "HIKAL",
+      "name": "Hikal Limited",
+      "capture_price": 257.1199951171875,
+      "capture_ret_1d": 11.191830569640992,
+      "capture_ret_5d": 12.880848404217904,
+      "capture_vol_ratio": 117.27191841763054,
+      "capture_score": 37.93849362504545,
+      "captured_at": "2026-12-15"
+    },
+    {
+      "symbol": "DCW",
+      "name": "DCW Limited",
+      "capture_price": 53.7400016784668,
+      "capture_ret_1d": 10.100389605548132,
+      "capture_ret_5d": 14.413455997058055,
+      "capture_vol_ratio": 29.42825347539843,
+      "capture_score": 37.16517712562808,
+      "captured_at": "2026-12-15"
+    },
+    {
+      "symbol": "VINYLINDIA",
+      "name": "Vinyl Chemicals (India) Limited",
+      "capture_price": 290.5299987792969,
+      "capture_ret_1d": 5.647272283380689,
+      "capture_ret_5d": 22.179236714011765,
+      "capture_vol_ratio": 8.16538163309939,
+      "capture_score": 34.53945958996094,
+      "captured_at": "2026-12-15"
+    },
+    {
+      "symbol": "MITTAL",
+      "name": "Mittal Life Style Limited",
+      "capture_price": 0.8700000047683716,
+      "capture_ret_1d": 6.097562482568364,
+      "capture_ret_5d": 26.08695764848099,
+      "capture_vol_ratio": 4.466143084339427,
+      "capture_score": 34.31208249340809,
+      "captured_at": "2026-12-15"
+    },
+    {
+      "symbol": "DBREALTY",
+      "name": "D B Realty Limited",
+      "capture_price": 84.88999938964844,
+      "capture_ret_1d": 9.07104894320685,
+      "capture_ret_5d": 6.285209052758223,
+      "capture_vol_ratio": 7.844887539474017,
+      "capture_score": 30.885258731848218,
+      "captured_at": "2026-12-15"
+    },
+    {
+      "symbol": "ORICONENT",
+      "name": "Oricon Enterprises Limited",
+      "capture_price": 56.900001525878906,
+      "capture_ret_1d": 7.50047458494898,
+      "capture_ret_5d": 1.552744539597417,
+      "capture_vol_ratio": 6.239645508374746,
+      "capture_score": 29.000569501938777,
+      "captured_at": "2026-12-15"
+    },
+    {
+      "symbol": "ALBERTDAVD",
+      "name": "Albert David Limited",
+      "capture_price": 827.5499877929688,
+      "capture_ret_1d": 4.73990803243074,
+      "capture_ret_5d": 10.96138392840702,
+      "capture_vol_ratio": 6.948336666060716,
+      "capture_score": 28.5763924073732,
+      "captured_at": "2026-12-15"
+    },
+    {
+      "symbol": "AHLEAST",
+      "name": "Asian Hotels (East) Limited",
+      "capture_price": 141.75,
+      "capture_ret_1d": 6.8198969554517985,
+      "capture_ret_5d": 7.647332840466392,
+      "capture_vol_ratio": 81.82328004945686,
+      "capture_score": 28.183876346542156,
+      "captured_at": "2026-12-15"
+    },
+    {
+      "symbol": "PATELENG",
+      "name": "Patel Engineering Limited",
+      "capture_price": 25.799999237060547,
+      "capture_ret_1d": 6.347893625925538,
+      "capture_ret_5d": 5.220223309137806,
+      "capture_vol_ratio": 9.549276904973633,
+      "capture_score": 27.617472351110646,
+      "captured_at": "2026-12-15"
     }
   ]
 }
