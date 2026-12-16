@@ -1,23 +1,23 @@
 {
-  "saved_at": "15 Dec 2026 | 2:19 PM IST",
+  "saved_at": "16 Dec 2026 | 10:37 AM IST",
   "universe": 700,
-  "candidates": 16,
+  "candidates": 15,
   "items": [
     {
       "symbol": "BAFNAPH",
       "name": "Bafna Pharmaceuticals Limited",
-      "price": 699.0999755859375,
-      "ret_60": 126.2,
+      "price": 713.0499877929688,
+      "ret_60": 130.8,
       "r2": 0.901,
       "score": 77.0
     },
     {
       "symbol": "CUPID",
       "name": "Cupid Limited",
-      "price": 439.6000061035156,
-      "ret_60": 57.0,
-      "r2": 0.806,
-      "score": 63.1
+      "price": 446.25,
+      "ret_60": 59.9,
+      "r2": 0.809,
+      "score": 64.4
     },
     {
       "symbol": "ICIL",
@@ -30,98 +30,98 @@
     {
       "symbol": "ALICON",
       "name": "Alicon Castalloy Limited",
-      "price": 1028.5,
-      "ret_60": 50.0,
-      "r2": 0.798,
-      "score": 59.9
+      "price": 1020.2999877929688,
+      "ret_60": 48.8,
+      "r2": 0.797,
+      "score": 59.4
     },
     {
       "symbol": "FORCEMOT",
       "name": "FORCE MOTORS LTD",
-      "price": 25600.0,
-      "ret_60": 47.3,
-      "r2": 0.771,
-      "score": 57.4
+      "price": 25920.0,
+      "ret_60": 49.1,
+      "r2": 0.769,
+      "score": 58.1
     },
     {
       "symbol": "DIVISLAB",
       "name": "Divi's Laboratories Limited",
-      "price": 12886.0,
-      "ret_60": 40.7,
-      "r2": 0.813,
-      "score": 56.9
-    },
-    {
-      "symbol": "COFORGE",
-      "name": "Coforge Limited",
-      "price": 2284.0,
-      "ret_60": 29.3,
-      "r2": 0.887,
-      "score": 56.1
-    },
-    {
-      "symbol": "INDHOTEL",
-      "name": "The Indian Hotels Company Limited",
-      "price": 912.0,
-      "ret_60": 27.8,
-      "r2": 0.891,
-      "score": 55.7
-    },
-    {
-      "symbol": "DLF",
-      "name": "DLF Limited",
-      "price": 807.4500122070312,
-      "ret_60": 29.6,
-      "r2": 0.864,
-      "score": 55.0
+      "price": 12922.0,
+      "ret_60": 38.6,
+      "r2": 0.823,
+      "score": 56.6
     },
     {
       "symbol": "BSE",
       "name": "BSE Limited",
-      "price": 4063.0,
-      "ret_60": 25.4,
-      "r2": 0.894,
+      "price": 4065.699951171875,
+      "ret_60": 24.8,
+      "r2": 0.899,
       "score": 54.9
+    },
+    {
+      "symbol": "COFORGE",
+      "name": "Coforge Limited",
+      "price": 2256.10009765625,
+      "ret_60": 25.8,
+      "r2": 0.888,
+      "score": 54.7
+    },
+    {
+      "symbol": "INDHOTEL",
+      "name": "The Indian Hotels Company Limited",
+      "price": 910.9500122070312,
+      "ret_60": 25.4,
+      "r2": 0.887,
+      "score": 54.5
     },
     {
       "symbol": "ICICIBANK",
       "name": "ICICI Bank Limited",
-      "price": 1671.0999755859375,
-      "ret_60": 23.0,
-      "r2": 0.888,
-      "score": 53.6
+      "price": 1647.800048828125,
+      "ret_60": 22.3,
+      "r2": 0.896,
+      "score": 53.7
     },
     {
-      "symbol": "DHANBANK",
-      "name": "Dhanlaxmi Bank Limited",
-      "price": 40.93000030517578,
-      "ret_60": 39.1,
-      "r2": 0.752,
+      "symbol": "DLF",
+      "name": "DLF Limited",
+      "price": 802.9500122070312,
+      "ret_60": 25.5,
+      "r2": 0.861,
       "score": 53.2
     },
     {
       "symbol": "BANKBARODA",
       "name": "Bank of Baroda",
-      "price": 297.1000061035156,
-      "ret_60": 26.4,
-      "r2": 0.836,
-      "score": 52.4
+      "price": 288.5,
+      "ret_60": 24.2,
+      "r2": 0.847,
+      "score": 52.1
     },
     {
       "symbol": "DRREDDY",
       "name": "Dr. Reddy's Laboratories Limited",
-      "price": 1383.0999755859375,
-      "ret_60": 21.3,
-      "r2": 0.851,
-      "score": 51.1
+      "price": 1373.5999755859375,
+      "ret_60": 20.5,
+      "r2": 0.848,
+      "score": 50.6
     },
     {
       "symbol": "GLAND",
       "name": "Gland Pharma Limited",
-      "price": 3374.10009765625,
-      "ret_60": 19.4,
-      "r2": 0.799,
-      "score": 47.7
+      "price": 3340.199951171875,
+      "ret_60": 18.2,
+      "r2": 0.796,
+      "score": 47.1
+    },
+    {
+      "symbol": "AXISBANK",
+      "name": "Axis Bank Limited",
+      "price": 1450.800048828125,
+      "ret_60": 17.0,
+      "r2": 0.766,
+      "score": 45.1
     }
   ]
 }
