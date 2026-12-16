@@ -1,127 +1,127 @@
 {
-  "saved_at": "15 Dec 2026 | 3:13 AM IST",
+  "saved_at": "16 Dec 2026 | 6:18 AM IST",
   "universe": 800,
-  "candidates": 24,
+  "candidates": 27,
   "items": [
     {
-      "symbol": "AHLEAST",
-      "name": "Asian Hotels (East) Limited",
-      "price": 141.75,
-      "ret_1d": 6.8198969554517985,
-      "vol_ratio": 71.07,
-      "score": 721.0
+      "symbol": "ENDURANCE",
+      "name": "Endurance Technologies Limited",
+      "price": 2970.39990234375,
+      "ret_1d": 7.709037992292633,
+      "vol_ratio": 28.14,
+      "score": 293.0
     },
     {
-      "symbol": "CARBORUNIV",
-      "name": "Carborundum Universal Limited",
-      "price": 1088.9000244140625,
-      "ret_1d": 5.187410720160646,
-      "vol_ratio": 34.28,
-      "score": 350.5
-    },
-    {
-      "symbol": "CAMLINFINE",
-      "name": "Camlin Fine Sciences Limited",
-      "price": 75.1500015258789,
-      "ret_1d": 5.99435812204987,
-      "vol_ratio": 10.44,
-      "score": 113.4
-    },
-    {
-      "symbol": "ANIKINDS",
-      "name": "Anik Industries Limited",
-      "price": 37.970001220703125,
-      "ret_1d": 0.8231581905126184,
-      "vol_ratio": 7.35,
-      "score": 74.8
-    },
-    {
-      "symbol": "ALBERTDAVD",
-      "name": "Albert David Limited",
-      "price": 827.5499877929688,
-      "ret_1d": 4.73990803243074,
-      "vol_ratio": 6.49,
-      "score": 72.1
-    },
-    {
-      "symbol": "CEATLTD",
-      "name": "CEAT Limited",
-      "price": 3715.5,
-      "ret_1d": 4.072712203201356,
-      "vol_ratio": 6.06,
-      "score": 66.7
-    },
-    {
-      "symbol": "APOLLOTYRE",
-      "name": "Apollo Tyres Limited",
-      "price": 456.79998779296875,
-      "ret_1d": 4.842775991457038,
-      "vol_ratio": 5.67,
-      "score": 64.0
-    },
-    {
-      "symbol": "ARCHIES",
-      "name": "Archies Limited",
-      "price": 10.479999542236328,
-      "ret_1d": 0.7692300638503236,
-      "vol_ratio": 5.94,
-      "score": 60.6
-    },
-    {
-      "symbol": "DGCONTENT",
-      "name": "Digicontent Limited",
-      "price": 20.809999465942383,
-      "ret_1d": 5.473897358152913,
-      "vol_ratio": 4.06,
-      "score": 48.9
-    },
-    {
-      "symbol": "DYNPRO",
-      "name": "Dynemic Products Limited",
-      "price": 227.02000427246094,
-      "ret_1d": -1.3128104250618278,
-      "vol_ratio": 4.28,
-      "score": 42.8
-    },
-    {
-      "symbol": "GEEKAYWIRE",
-      "name": "Geekay Wires Limited",
-      "price": 26.43000030517578,
-      "ret_1d": 7.134171963676095,
-      "vol_ratio": 2.99,
-      "score": 40.6
+      "symbol": "FACT",
+      "name": "Fertilizers and Chemicals Travancore Limited",
+      "price": 794.0,
+      "ret_1d": 1.9386282080677386,
+      "vol_ratio": 15.69,
+      "score": 159.8
     },
     {
       "symbol": "CELEBRITY",
       "name": "Celebrity Fashions Limited",
-      "price": 5.949999809265137,
-      "ret_1d": -0.8333365122477177,
-      "vol_ratio": 3.82,
-      "score": 38.2
+      "price": 6.119999885559082,
+      "ret_1d": 2.857144230983444,
+      "vol_ratio": 12.58,
+      "score": 130.1
     },
     {
-      "symbol": "DCM",
-      "name": "DCM  Limited",
-      "price": 76.08000183105469,
-      "ret_1d": 6.108793680945723,
-      "vol_ratio": 2.8,
-      "score": 37.1
+      "symbol": "GAYAHWS",
+      "name": "Gayatri Highways Limited",
+      "price": 1.7200000286102295,
+      "ret_1d": 5.521474456557396,
+      "vol_ratio": 10.16,
+      "score": 109.9
     },
     {
-      "symbol": "BANG",
-      "name": "Bang Overseas Limited",
-      "price": 27.639999389648438,
-      "ret_1d": 0.3266793287849623,
-      "vol_ratio": 3.58,
-      "score": 36.3
+      "symbol": "APLLTD",
+      "name": "Alembic Pharmaceuticals Limited",
+      "price": 1107.9000244140625,
+      "ret_1d": 7.961418547027765,
+      "vol_ratio": 9.27,
+      "score": 104.7
     },
     {
-      "symbol": "DIGISPICE",
-      "name": "DiGiSPICE Technologies Limited",
-      "price": 15.84000015258789,
-      "ret_1d": 5.249169115222796,
-      "vol_ratio": 2.78,
-      "score": 35.7
+      "symbol": "EDUCOMP",
+      "name": "Educomp Solutions Limited",
+      "price": 0.9100000262260437,
+      "ret_1d": 4.59770359062488,
+      "vol_ratio": 8.23,
+      "score": 89.2
+    },
+    {
+      "symbol": "ELECTHERM",
+      "name": "Electrotherm (India) Limited",
+      "price": 598.25,
+      "ret_1d": -0.058465686637376724,
+      "vol_ratio": 5.89,
+      "score": 58.9
+    },
+    {
+      "symbol": "EUROTEXIND",
+      "name": "Eurotex Industries and Exports Limited",
+      "price": 13.720000267028809,
+      "ret_1d": 4.892969014188009,
+      "vol_ratio": 4.88,
+      "score": 56.2
+    },
+    {
+      "symbol": "GOLDIAM",
+      "name": "Goldiam International Limited",
+      "price": 280.45001220703125,
+      "ret_1d": 0.5918308774417014,
+      "vol_ratio": 5.49,
+      "score": 55.8
+    },
+    {
+      "symbol": "CAMS",
+      "name": "Computer Age Management Services Limited",
+      "price": 762.4000244140625,
+      "ret_1d": 4.696513544867664,
+      "vol_ratio": 4.84,
+      "score": 55.5
+    },
+    {
+      "symbol": "ADL",
+      "name": "Archidply Decor Limited",
+      "price": 67.55999755859375,
+      "ret_1d": -0.059172953299191366,
+      "vol_ratio": 4.94,
+      "score": 49.4
+    },
+    {
+      "symbol": "GOKEX",
+      "name": "Gokaldas Exports Limited",
+      "price": 918.3499755859375,
+      "ret_1d": 3.4585647865148283,
+      "vol_ratio": 4.36,
+      "score": 48.8
+    },
+    {
+      "symbol": "KAYA",
+      "name": "Kaya Limited",
+      "price": 300.0,
+      "ret_1d": -1.9928147604978297,
+      "vol_ratio": 4.75,
+      "score": 47.5
+    },
+    {
+      "symbol": "CHEMBOND",
+      "name": "Chembond Chemicals Ltd",
+      "price": 216.8699951171875,
+      "ret_1d": 4.404965262234173,
+      "vol_ratio": 4.03,
+      "score": 46.9
+    },
+    {
+      "symbol": "EIHOTEL",
+      "name": "EIH Limited",
+      "price": 369.8500061035156,
+      "ret_1d": 1.8449710366623462,
+      "vol_ratio": 3.96,
+      "score": 42.3
     }
   ]
 }
