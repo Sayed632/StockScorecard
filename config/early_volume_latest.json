@@ -1,127 +1,127 @@
 {
-  "saved_at": "16 Dec 2026 | 6:18 AM IST",
+  "saved_at": "16 Dec 2026 | 9:10 PM IST",
   "universe": 800,
-  "candidates": 27,
+  "candidates": 22,
   "items": [
     {
-      "symbol": "ENDURANCE",
-      "name": "Endurance Technologies Limited",
-      "price": 2970.39990234375,
-      "ret_1d": 7.709037992292633,
-      "vol_ratio": 28.14,
-      "score": 293.0
+      "symbol": "BLS",
+      "name": "BLS International Services Limited",
+      "price": 248.3699951171875,
+      "ret_1d": 5.210313640595587,
+      "vol_ratio": 28.16,
+      "score": 289.4
     },
     {
-      "symbol": "FACT",
-      "name": "Fertilizers and Chemicals Travancore Limited",
-      "price": 794.0,
-      "ret_1d": 1.9386282080677386,
-      "vol_ratio": 15.69,
-      "score": 159.8
+      "symbol": "CRISIL",
+      "name": "CRISIL Limited",
+      "price": 3886.0,
+      "ret_1d": 0.1314153362515169,
+      "vol_ratio": 16.57,
+      "score": 165.9
     },
     {
-      "symbol": "CELEBRITY",
-      "name": "Celebrity Fashions Limited",
-      "price": 6.119999885559082,
-      "ret_1d": 2.857144230983444,
-      "vol_ratio": 12.58,
-      "score": 130.1
+      "symbol": "ADVANIHOTR",
+      "name": "Advani Hotels & Resorts (India) Limited",
+      "price": 47.4900016784668,
+      "ret_1d": -0.835242673375558,
+      "vol_ratio": 12.18,
+      "score": 121.8
     },
     {
-      "symbol": "GAYAHWS",
-      "name": "Gayatri Highways Limited",
-      "price": 1.7200000286102295,
-      "ret_1d": 5.521474456557396,
-      "vol_ratio": 10.16,
-      "score": 109.9
+      "symbol": "GUJAPOLLO",
+      "name": "Gujarat Apollo Industries Limited",
+      "price": 313.29998779296875,
+      "ret_1d": 2.9406872055093958,
+      "vol_ratio": 10.2,
+      "score": 106.4
     },
     {
-      "symbol": "APLLTD",
-      "name": "Alembic Pharmaceuticals Limited",
-      "price": 1107.9000244140625,
-      "ret_1d": 7.961418547027765,
-      "vol_ratio": 9.27,
-      "score": 104.7
+      "symbol": "BANSWRAS",
+      "name": "Banswara Syntex Limited",
+      "price": 116.3499984741211,
+      "ret_1d": 3.4406072205624083,
+      "vol_ratio": 6.45,
+      "score": 69.7
     },
     {
-      "symbol": "EDUCOMP",
-      "name": "Educomp Solutions Limited",
-      "price": 0.9100000262260437,
-      "ret_1d": 4.59770359062488,
-      "vol_ratio": 8.23,
-      "score": 89.2
+      "symbol": "GFSTEELS",
+      "name": "Grand Foundry Limited",
+      "price": 54.209999084472656,
+      "ret_1d": 4.997090766962486,
+      "vol_ratio": 6.18,
+      "score": 69.3
     },
     {
-      "symbol": "ELECTHERM",
-      "name": "Electrotherm (India) Limited",
-      "price": 598.25,
-      "ret_1d": -0.058465686637376724,
-      "vol_ratio": 5.89,
-      "score": 58.9
+      "symbol": "HITECHCORP",
+      "name": "Hitech Corporation Limited",
+      "price": 416.6000061035156,
+      "ret_1d": 0.8961037204468614,
+      "vol_ratio": 5.4,
+      "score": 55.4
     },
     {
-      "symbol": "EUROTEXIND",
-      "name": "Eurotex Industries and Exports Limited",
-      "price": 13.720000267028809,
-      "ret_1d": 4.892969014188009,
-      "vol_ratio": 4.88,
-      "score": 56.2
+      "symbol": "GTNTEX",
+      "name": "GTN Textiles Limited",
+      "price": 8.680000305175781,
+      "ret_1d": -0.11506646364047857,
+      "vol_ratio": 5.19,
+      "score": 51.9
     },
     {
-      "symbol": "GOLDIAM",
-      "name": "Goldiam International Limited",
-      "price": 280.45001220703125,
-      "ret_1d": 0.5918308774417014,
-      "vol_ratio": 5.49,
-      "score": 55.8
+      "symbol": "DIAMONDYD",
+      "name": "Prataap Snacks Limited",
+      "price": 1030.5999755859375,
+      "ret_1d": 2.833762026839759,
+      "vol_ratio": 4.51,
+      "score": 49.3
     },
     {
-      "symbol": "CAMS",
-      "name": "Computer Age Management Services Limited",
-      "price": 762.4000244140625,
-      "ret_1d": 4.696513544867664,
-      "vol_ratio": 4.84,
-      "score": 55.5
+      "symbol": "HUBTOWN",
+      "name": "Hubtown Limited",
+      "price": 254.0800018310547,
+      "ret_1d": 5.694913464023155,
+      "vol_ratio": 3.99,
+      "score": 48.5
     },
     {
-      "symbol": "ADL",
-      "name": "Archidply Decor Limited",
-      "price": 67.55999755859375,
-      "ret_1d": -0.059172953299191366,
-      "vol_ratio": 4.94,
-      "score": 49.4
+      "symbol": "KARMAENG",
+      "name": "Karma Energy Limited",
+      "price": 35.220001220703125,
+      "ret_1d": 3.0427176894139984,
+      "vol_ratio": 4.12,
+      "score": 45.7
     },
     {
-      "symbol": "GOKEX",
-      "name": "Gokaldas Exports Limited",
-      "price": 918.3499755859375,
-      "ret_1d": 3.4585647865148283,
-      "vol_ratio": 4.36,
-      "score": 48.8
+      "symbol": "ANSALAPI",
+      "name": "Ansal Properties & Infrastructure Limited",
+      "price": 3.6600000858306885,
+      "ret_1d": 1.9498655525058473,
+      "vol_ratio": 4.27,
+      "score": 45.6
     },
     {
-      "symbol": "KAYA",
-      "name": "Kaya Limited",
-      "price": 300.0,
-      "ret_1d": -1.9928147604978297,
-      "vol_ratio": 4.75,
-      "score": 47.5
+      "symbol": "GANECOS",
+      "name": "Ganesha Ecosphere Limited",
+      "price": 841.9500122070312,
+      "ret_1d": -0.5492515370896345,
+      "vol_ratio": 4.35,
+      "score": 43.5
     },
     {
-      "symbol": "CHEMBOND",
-      "name": "Chembond Chemicals Ltd",
-      "price": 216.8699951171875,
-      "ret_1d": 4.404965262234173,
-      "vol_ratio": 4.03,
-      "score": 46.9
+      "symbol": "KANPRPLA",
+      "name": "Kanpur Plastipack Limited",
+      "price": 218.42999267578125,
+      "ret_1d": -0.6865553100224631,
+      "vol_ratio": 3.93,
+      "score": 39.3
     },
     {
-      "symbol": "EIHOTEL",
-      "name": "EIH Limited",
-      "price": 369.8500061035156,
-      "ret_1d": 1.8449710366623462,
-      "vol_ratio": 3.96,
-      "score": 42.3
+      "symbol": "BALPHARMA",
+      "name": "Bal Pharma Limited",
+      "price": 79.5199966430664,
+      "ret_1d": 1.4673903996188509,
+      "vol_ratio": 3.18,
+      "score": 34.0
     }
   ]
 }
