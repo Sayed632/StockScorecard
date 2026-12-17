@@ -1,5 +1,5 @@
 {
-  "saved_at": "17 Dec 2026 | 4:35 PM IST",
+  "saved_at": "17 Dec 2026 | 10:14 PM IST",
   "items": [
     {
       "symbol": "QUICKHEAL",
@@ -101,7 +101,7 @@
       "ret_10d": 15.718509711546913,
       "score": 47.45461764377361,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -140,7 +140,7 @@
       "ret_10d": 19.04920327673465,
       "score": 41.63534912455335,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -166,7 +166,7 @@
       "ret_10d": 13.262534328192466,
       "score": 40.00299257966414,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -205,7 +205,7 @@
       "ret_10d": 14.838361223417929,
       "score": 35.524748717391674,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -218,7 +218,7 @@
       "ret_10d": 21.409953320938445,
       "score": 34.81134931938157,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "10D strength + not extreme 1D"
     },
