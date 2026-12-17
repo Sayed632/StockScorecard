@@ -1,5 +1,5 @@
 {
-  "saved_at": "17 Dec 2026 | 4:08 PM IST",
+  "saved_at": "17 Dec 2026 | 5:20 PM IST",
   "captured_day": "2026-12-17",
   "count": 15,
   "items": [
@@ -11,16 +11,6 @@
       "capture_ret_5d": 41.89116146873082,
       "capture_vol_ratio": 6.754510627780524,
       "capture_score": 58.00000279977773,
-      "captured_at": "2026-12-17"
-    },
-    {
-      "symbol": "UNICHEMLAB",
-      "name": "Unichem Laboratories Limited",
-      "capture_price": 558.1500244140625,
-      "capture_ret_1d": 19.99355729074235,
-      "capture_ret_5d": 20.329851691217236,
-      "capture_vol_ratio": 807.3518576656933,
-      "capture_score": 51.10771684081685,
       "captured_at": "2026-12-17"
     },
     {
@@ -94,16 +84,6 @@
       "captured_at": "2026-12-17"
     },
     {
-      "symbol": "XPROINDIA",
-      "name": "Xpro India Limited",
-      "capture_price": 1323.5,
-      "capture_ret_1d": 11.09711623884506,
-      "capture_ret_5d": 16.06594258766785,
-      "capture_vol_ratio": 33.86486288695362,
-      "capture_score": 38.939619392297814,
-      "captured_at": "2026-12-17"
-    },
-    {
       "symbol": "NIRAJISPAT",
       "name": "Niraj Ispat Industries Limited",
       "capture_price": 316.3999938964844,
@@ -144,13 +124,33 @@
       "captured_at": "2026-12-17"
     },
     {
-      "symbol": "UNIVPHOTO",
-      "name": "Universus Photo Imagings Limited",
-      "capture_price": 617.0999755859375,
-      "capture_ret_1d": 4.993615582464916,
-      "capture_ret_5d": 15.313453692093582,
-      "capture_vol_ratio": 5.977048537769745,
-      "capture_score": 30.35332437469767,
+      "symbol": "JAIBALAJI",
+      "name": "Jai Balaji Industries Limited",
+      "capture_price": 70.37999725341797,
+      "capture_ret_1d": 3.469568842726667,
+      "capture_ret_5d": 19.53124316692689,
+      "capture_vol_ratio": 15.19066569757436,
+      "capture_score": 30.305503951151078,
+      "captured_at": "2026-12-17"
+    },
+    {
+      "symbol": "KIRLOSBROS",
+      "name": "Kirloskar Brothers Limited",
+      "capture_price": 1706.699951171875,
+      "capture_ret_1d": 7.332870723614193,
+      "capture_ret_5d": 7.71900560927099,
+      "capture_vol_ratio": 7.306843923078154,
+      "capture_score": 28.799444868337034,
+      "captured_at": "2026-12-17"
+    },
+    {
+      "symbol": "SFL",
+      "name": "Sheela Foam Limited",
+      "capture_price": 565.2000122070312,
+      "capture_ret_1d": 6.8431024966032705,
+      "capture_ret_5d": 4.7636723275312765,
+      "capture_vol_ratio": 30.30160323187154,
+      "capture_score": 28.211722995923925,
       "captured_at": "2026-12-17"
     }
   ]
