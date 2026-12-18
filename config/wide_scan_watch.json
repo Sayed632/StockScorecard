@@ -1,17 +1,17 @@
 {
-  "saved_at": "17 Dec 2026 | 9:53 PM IST",
-  "captured_day": "2026-12-17",
+  "saved_at": "18 Dec 2026 | 9:09 AM IST",
+  "captured_day": "2026-12-18",
   "count": 15,
   "items": [
     {
-      "symbol": "MANAKSIA",
-      "name": "Manaksia Limited",
-      "capture_price": 78.4800033569336,
-      "capture_ret_1d": 20.000002333148114,
-      "capture_ret_5d": 41.89116146873082,
-      "capture_vol_ratio": 6.754510627780524,
-      "capture_score": 58.00000279977773,
-      "captured_at": "2026-12-17"
+      "symbol": "UNICHEMLAB",
+      "name": "Unichem Laboratories Limited",
+      "capture_price": 558.1500244140625,
+      "capture_ret_1d": 19.99355729074235,
+      "capture_ret_5d": 20.329851691217236,
+      "capture_vol_ratio": 807.3674518219703,
+      "capture_score": 51.10771684081685,
+      "captured_at": "2026-12-18"
     },
     {
       "symbol": "AWHCL",
@@ -19,29 +19,29 @@
       "capture_price": 361.95001220703125,
       "capture_ret_1d": 19.99006117375879,
       "capture_ret_5d": 12.880093278242754,
-      "capture_vol_ratio": 103.915749716908,
+      "capture_vol_ratio": 103.91649704481692,
       "capture_score": 48.49610605589551,
-      "captured_at": "2026-12-17"
+      "captured_at": "2026-12-18"
     },
     {
-      "symbol": "NRAIL",
-      "name": "N R Agarwal Industries Limited",
-      "capture_price": 669.9500122070312,
-      "capture_ret_1d": 16.25022148147355,
-      "capture_ret_5d": 11.21347693481134,
-      "capture_vol_ratio": 30.631952922255927,
-      "capture_score": 43.42498270495223,
-      "captured_at": "2026-12-17"
+      "symbol": "ARCOTECH",
+      "name": "Arcotech Limited",
+      "capture_price": 9.65999984741211,
+      "capture_ret_1d": 312.8205214418292,
+      "capture_ret_5d": 312.8205214418292,
+      "capture_vol_ratio": null,
+      "capture_score": 44.0,
+      "captured_at": "2026-12-18"
     },
     {
-      "symbol": "MANAKALUCO",
-      "name": "Manaksia Aluminium Company Limited",
-      "capture_price": 33.38999938964844,
-      "capture_ret_1d": 15.098238973490098,
-      "capture_ret_5d": 13.378602800130214,
-      "capture_vol_ratio": 15.834935399555377,
-      "capture_score": 42.80039774823369,
-      "captured_at": "2026-12-17"
+      "symbol": "CHOICEIN",
+      "name": "Choice International Ltd",
+      "capture_price": 773.25,
+      "capture_ret_1d": 100.0,
+      "capture_ret_5d": 101.00077345042182,
+      "capture_vol_ratio": 0.6727624262373074,
+      "capture_score": 44.0,
+      "captured_at": "2026-12-18"
     },
     {
       "symbol": "BLS",
@@ -49,19 +49,9 @@
       "capture_price": 280.5,
       "capture_ret_1d": 12.936347189463326,
       "capture_ret_5d": 19.65192542062397,
-      "capture_vol_ratio": 12.359853144820843,
+      "capture_vol_ratio": 12.361891400186243,
       "capture_score": 42.40179052457438,
-      "captured_at": "2026-12-17"
-    },
-    {
-      "symbol": "GLFL",
-      "name": "Gujarat Lease Financing Limited",
-      "capture_price": 5.949999809265137,
-      "capture_ret_1d": 19.959672651293413,
-      "capture_ret_5d": 12.903222595820063,
-      "capture_vol_ratio": 3.4102432565797507,
-      "capture_score": 42.108708116408124,
-      "captured_at": "2026-12-17"
+      "captured_at": "2026-12-18"
     },
     {
       "symbol": "ORIENTELEC",
@@ -69,59 +59,49 @@
       "capture_price": 195.44000244140625,
       "capture_ret_1d": 14.674652843060887,
       "capture_ret_5d": 10.737150183258493,
-      "capture_vol_ratio": 317.73809707995014,
+      "capture_vol_ratio": 317.7474962997136,
       "capture_score": 41.36758597581354,
-      "captured_at": "2026-12-17"
+      "captured_at": "2026-12-18"
     },
     {
-      "symbol": "SPAL",
-      "name": "S. P. Apparels Limited",
-      "capture_price": 242.5500030517578,
-      "capture_ret_1d": 13.6597984953146,
-      "capture_ret_5d": 13.314645920891977,
-      "capture_vol_ratio": 7.667300649674928,
-      "capture_score": 41.05188426668971,
-      "captured_at": "2026-12-17"
+      "symbol": "XPROINDIA",
+      "name": "Xpro India Limited",
+      "capture_price": 1323.5,
+      "capture_ret_1d": 11.09711623884506,
+      "capture_ret_5d": 16.06594258766785,
+      "capture_vol_ratio": 33.866022551535515,
+      "capture_score": 38.939619392297814,
+      "captured_at": "2026-12-18"
     },
     {
       "symbol": "NIRAJISPAT",
       "name": "Niraj Ispat Industries Limited",
-      "capture_price": 316.3999938964844,
-      "capture_ret_1d": 9.994785541468199,
-      "capture_ret_5d": 24.46892120179953,
-      "capture_vol_ratio": 3.2867341856217833,
-      "capture_score": 33.704801812878806,
-      "captured_at": "2026-12-17"
+      "capture_price": 287.6499938964844,
+      "capture_ret_1d": 9.999997665959604,
+      "capture_ret_5d": 13.853156875333305,
+      "capture_vol_ratio": 12.318266253869968,
+      "capture_score": 36.84860210551818,
+      "captured_at": "2026-12-18"
     },
     {
-      "symbol": "ORTEL",
-      "name": "Ortel Communications Limited",
-      "capture_price": 1.6299999952316284,
-      "capture_ret_1d": 4.487183014081664,
-      "capture_ret_5d": 25.384619616898018,
-      "capture_vol_ratio": 5.267122768161891,
-      "capture_score": 33.37179987999597,
-      "captured_at": "2026-12-17"
+      "symbol": "SOLARA",
+      "name": "Solara Active Pharma Sciences Limited",
+      "capture_price": 740.5499877929688,
+      "capture_ret_1d": 6.853762475527159,
+      "capture_ret_5d": 18.119463015246673,
+      "capture_vol_ratio": 8.89225001161084,
+      "capture_score": 34.566327025968924,
+      "captured_at": "2026-12-18"
     },
     {
-      "symbol": "HIMATSEIDE",
-      "name": "Himatsingka Seide Limited",
-      "capture_price": 73.2300033569336,
-      "capture_ret_1d": 10.988177676772004,
-      "capture_ret_5d": 3.842891155516859,
-      "capture_vol_ratio": 6.6642298605744,
-      "capture_score": 33.185813212126405,
-      "captured_at": "2026-12-17"
-    },
-    {
-      "symbol": "MANALIPETC",
-      "name": "Manali Petrochemicals Limited",
-      "capture_price": 71.0199966430664,
-      "capture_ret_1d": 9.938077895647602,
-      "capture_ret_5d": 1.1824963282385248,
-      "capture_vol_ratio": 26.359330872479177,
-      "capture_score": 31.92569347477712,
-      "captured_at": "2026-12-17"
+      "symbol": "RICOAUTO",
+      "name": "Rico Auto Industries Limited",
+      "capture_price": 104.0199966430664,
+      "capture_ret_1d": 5.53977193559354,
+      "capture_ret_5d": 16.535955807293078,
+      "capture_vol_ratio": 11.433887946257636,
+      "capture_score": 32.435310855264824,
+      "captured_at": "2026-12-18"
     },
     {
       "symbol": "JAIBALAJI",
@@ -129,19 +109,9 @@
       "capture_price": 70.37999725341797,
       "capture_ret_1d": 3.469568842726667,
       "capture_ret_5d": 19.53124316692689,
-      "capture_vol_ratio": 15.19066569757436,
+      "capture_vol_ratio": 15.191475965657402,
       "capture_score": 30.305503951151078,
-      "captured_at": "2026-12-17"
-    },
-    {
-      "symbol": "KIRLOSBROS",
-      "name": "Kirloskar Brothers Limited",
-      "capture_price": 1706.699951171875,
-      "capture_ret_1d": 7.332870723614193,
-      "capture_ret_5d": 7.71900560927099,
-      "capture_vol_ratio": 7.306843923078154,
-      "capture_score": 28.799444868337034,
-      "captured_at": "2026-12-17"
+      "captured_at": "2026-12-18"
     },
     {
       "symbol": "SFL",
@@ -149,9 +119,39 @@
       "capture_price": 565.2000122070312,
       "capture_ret_1d": 6.8431024966032705,
       "capture_ret_5d": 4.7636723275312765,
-      "capture_vol_ratio": 30.30160323187154,
+      "capture_vol_ratio": 30.30702779612785,
       "capture_score": 28.211722995923925,
-      "captured_at": "2026-12-17"
+      "captured_at": "2026-12-18"
+    },
+    {
+      "symbol": "BANSWRAS",
+      "name": "Banswara Syntex Limited",
+      "capture_price": 116.3499984741211,
+      "capture_ret_1d": 3.4406072205624083,
+      "capture_ret_5d": 9.023610516554047,
+      "capture_vol_ratio": 6.280441243205804,
+      "capture_score": 26.598870901356324,
+      "captured_at": "2026-12-18"
+    },
+    {
+      "symbol": "USHAMART",
+      "name": "Usha Martin Limited",
+      "capture_price": 446.75,
+      "capture_ret_1d": 4.234716201124078,
+      "capture_ret_5d": -0.044750464608689366,
+      "capture_vol_ratio": 8.408586371419803,
+      "capture_score": 24.23471620112408,
+      "captured_at": "2026-12-18"
+    },
+    {
+      "symbol": "IRCON",
+      "name": "Ircon International Limited",
+      "capture_price": 108.63999938964844,
+      "capture_ret_1d": 4.041372624691508,
+      "capture_ret_5d": 0.5739703442416477,
+      "capture_vol_ratio": 14.376783779956236,
+      "capture_score": 24.04137262469151,
+      "captured_at": "2026-12-18"
     }
   ]
 }
