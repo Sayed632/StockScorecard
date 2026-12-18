@@ -1,5 +1,5 @@
 {
-  "saved_at": "18 Dec 2026 | 4:10 PM IST",
+  "saved_at": "18 Dec 2026 | 9:53 PM IST",
   "universe_size": 1200,
   "candidates": 63,
   "thresholds": {
@@ -266,7 +266,7 @@
       "ret_10d": 16.268207470124985,
       "score": 40.40649770951883,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -305,7 +305,7 @@
       "ret_10d": 13.75121445188241,
       "score": 35.6331455297045,
       "extended": true,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "WAIT",
       "filter_note": "EXTENDED \u2013 spike chase risk"
     },
@@ -331,7 +331,7 @@
       "ret_10d": 14.429799895614526,
       "score": 32.33171129716146,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -383,7 +383,7 @@
       "ret_10d": 12.98365021036374,
       "score": 30.04841709616304,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -422,7 +422,7 @@
       "ret_10d": 19.7787893889932,
       "score": 29.41100816776624,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "10D strength + not extreme 1D"
     },
@@ -448,7 +448,7 @@
       "ret_10d": 17.455234360307426,
       "score": 29.247202058948098,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "10D strength + not extreme 1D"
     },
@@ -487,7 +487,7 @@
       "ret_10d": 13.89140341323445,
       "score": 28.08095418908242,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -513,7 +513,7 @@
       "ret_10d": 12.461903573836008,
       "score": 27.182902377039433,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -565,7 +565,7 @@
       "ret_10d": 9.487302347867743,
       "score": 26.16083236527127,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -578,7 +578,7 @@
       "ret_10d": 12.00453486721893,
       "score": 25.83941809930677,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "10D strength + not extreme 1D"
     },
@@ -630,7 +630,7 @@
       "ret_10d": 8.771826252775682,
       "score": 24.52835766073328,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -643,7 +643,7 @@
       "ret_10d": 8.032893419305442,
       "score": 24.210263800869136,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -656,7 +656,7 @@
       "ret_10d": 13.001215066828674,
       "score": 23.570454551959653,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "10D strength + not extreme 1D"
     }

@@ -1,5 +1,5 @@
 {
-  "saved_at": "18 Dec 2026 | 4:10 PM IST",
+  "saved_at": "18 Dec 2026 | 9:53 PM IST",
   "items": [
     {
       "symbol": "QUICKHEAL",
@@ -192,7 +192,7 @@
       "ret_10d": 16.268207470124985,
       "score": 40.40649770951883,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -231,7 +231,7 @@
       "ret_10d": 14.429799895614526,
       "score": 32.33171129716146,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
