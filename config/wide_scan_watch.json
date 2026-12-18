@@ -1,5 +1,5 @@
 {
-  "saved_at": "18 Dec 2026 | 5:00 PM IST",
+  "saved_at": "18 Dec 2026 | 9:37 PM IST",
   "captured_day": "2026-12-18",
   "count": 15,
   "items": [
@@ -94,16 +94,6 @@
       "captured_at": "2026-12-18"
     },
     {
-      "symbol": "UNICHEMLAB",
-      "name": "Unichem Laboratories Limited",
-      "capture_price": 576.2999877929688,
-      "capture_ret_1d": 3.2518073250932478,
-      "capture_ret_5d": 22.05866678869819,
-      "capture_vol_ratio": 15.87120013193584,
-      "capture_score": 30.972340701137615,
-      "captured_at": "2026-12-18"
-    },
-    {
       "symbol": "BLUECOAST",
       "name": "Blue Coast Hotels Limited",
       "capture_price": 23.40999984741211,
@@ -151,6 +141,16 @@
       "capture_ret_5d": 5.320512201345595,
       "capture_vol_ratio": 116.38741529462702,
       "capture_score": 28.925950344202064,
+      "captured_at": "2026-12-18"
+    },
+    {
+      "symbol": "SHYAMTEL",
+      "name": "Shyam Telecom Limited",
+      "capture_price": 11.430000305175781,
+      "capture_ret_1d": 6.822434662835564,
+      "capture_ret_5d": 6.029690058493498,
+      "capture_vol_ratio": 5.156980441425093,
+      "capture_score": 28.186921595402676,
       "captured_at": "2026-12-18"
     }
   ]
