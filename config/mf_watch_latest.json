@@ -1,83 +1,83 @@
 {
-  "saved_at": "13 Dec 2026 | 11:37 PM IST",
+  "saved_at": "20 Dec 2026 | 3:07 PM IST",
   "schemes": [
     {
       "code": 120716,
       "label": "UTI Nifty 50 Index Direct Growth",
       "bucket": "index_large",
       "name": "UTI Nifty 50 Index Fund - Direct Plan - Growth",
-      "nav": 182.6105,
-      "ret_1m": 2.636816395766406,
-      "ret_1y": 0.913042393779695,
-      "ret_3y": 8.435558340245276
+      "nav": 181.2431,
+      "ret_1m": 1.96724096803087,
+      "ret_1y": 0.48361242202985544,
+      "ret_3y": 7.23809223849563
     },
     {
       "code": 118989,
       "label": "Parag Parikh Flexi Cap Direct Growth",
       "bucket": "flexi",
       "name": "HDFC Mid Cap Fund - Direct Plan - Growth Option",
-      "nav": 233.351,
-      "ret_1m": 1.654962709974206,
-      "ret_1y": 5.296063854267596,
-      "ret_3y": 14.036870413962422
+      "nav": 235.822,
+      "ret_1m": 3.145242771102774,
+      "ret_1y": 6.169264119311357,
+      "ret_3y": 13.736112672785449
     },
     {
       "code": 125497,
       "label": "Quant Small Cap Direct Growth",
       "bucket": "small_cap",
       "name": "SBI SMALL CAP FUND - Direct Plan - Growth",
-      "nav": 212.7998,
-      "ret_1m": 2.8548532021094974,
-      "ret_1y": 11.272688005413766,
-      "ret_3y": 10.02652181655872
+      "nav": 214.3935,
+      "ret_1m": 2.6139101584150337,
+      "ret_1y": 13.120887409664572,
+      "ret_3y": 10.01064622015162
     },
     {
       "code": 120505,
       "label": "Mirae Asset Large Cap Direct Growth",
       "bucket": "large_cap",
       "name": "Axis Midcap Fund - Direct Plan - Growth Option",
-      "nav": 149.04,
-      "ret_1m": 3.464074973967368,
-      "ret_1y": 13.79843224069226,
-      "ret_3y": 16.143244879408194
+      "nav": 150.47,
+      "ret_1m": 5.172293283008322,
+      "ret_1y": 15.38471010576512,
+      "ret_3y": 15.712182733697212
     },
     {
       "code": 119062,
       "label": "SBI Magnum Midcap Direct Growth",
       "bucket": "mid_cap",
       "name": "HDFC Aggressive Hybrid Fund - Direct Plan - Growth Option",
-      "nav": 131.557,
-      "ret_1m": 2.4746845303006637,
-      "ret_1y": 0.6399694242593901,
-      "ret_3y": 7.639142103129748
+      "nav": 131.024,
+      "ret_1m": 2.1581836327345227,
+      "ret_1y": 0.6356277293447121,
+      "ret_3y": 6.790443508015476
     },
     {
       "code": 120578,
       "label": "ICICI Pru Bluechip Direct Growth",
       "bucket": "large_cap",
       "name": "SBI TECHNOLOGY OPPORTUNITIES FUND - Direct Plan - Growth",
-      "nav": 244.3988,
-      "ret_1m": 1.7424944767791661,
-      "ret_1y": -7.371094129211675,
-      "ret_3y": 9.495503906404569
+      "nav": 240.7563,
+      "ret_1m": 2.350013858870792,
+      "ret_1y": -9.00007407560991,
+      "ret_3y": 7.462658161261926
     },
     {
       "code": 120503,
       "label": "Axis ELSS Direct Growth",
       "bucket": "elss",
       "name": "Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option",
-      "nav": 119.8303,
-      "ret_1m": 3.3203310243025808,
-      "ret_1y": 9.165276925405808,
-      "ret_3y": 11.806064147725447
+      "nav": 120.0649,
+      "ret_1m": 3.8543745334485457,
+      "ret_1y": 9.903106193512201,
+      "ret_3y": 11.04499972701596
     }
   ],
   "nfo_headlines": [
-    "New NFO: Invesco Mutual Fund launches Invesco India Nifty IT ETF; check offer period, minimum investment, other details - Livemint",
-    "Invesco Mutual Fund launches Nifty IT ETF; NFO opens on December 9 - Cafemutual",
-    "NFO Warning: When to Skip a New Fund Offer in India - Value Research",
-    "NFO Update: Invesco Mutual Fund launches Nifty IT ETF \u2013 check key details - CNBC TV18",
-    "Nippon India launches \u2018Nippon India Life Cycle Fund 2036 and 2051\u2019 NFOs for automatic rebalancing toward long-term financial goals - Busines",
-    "Nippon India MF launches Life Cycle Fund with 10-year and 25-year target-date schemes - Moneycontrol.com"
+    "New NFO alert! Bandhan MF announces Bandhan Nifty India Defence Index Fund\u2014Offer period, minimum investment, benchmark - Livemint",
+    "NFO Update: SBI Mutual Fund launches MSCI India ETF \u2013 check key details - CNBC TV18 - LinkedIn",
+    "NFO Update: SBI Mutual Fund launches MSCI India ETF \u2013 check key details - CNBC TV18",
+    "SBI Mutual Fund launches MSCI India ETF - Cafemutual",
+    "Many mutual fund NFOs launched near market peaks, analysis shows - Industry Odisha",
+    "Canara Robeco Innovation Fund-Direct (G) NFO \u2013 Launch Date, Offer Price & Details - Multibagg AI"
   ]
 }
