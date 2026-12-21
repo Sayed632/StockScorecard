@@ -1,5 +1,5 @@
 {
-  "saved_at": "21 Dec 2026 | 4:46 PM IST",
+  "saved_at": "21 Dec 2026 | 6:51 PM IST",
   "captured_day": "2026-12-21",
   "count": 15,
   "items": [
@@ -54,16 +54,6 @@
       "captured_at": "2026-12-21"
     },
     {
-      "symbol": "NAZARA",
-      "name": "Nazara Technologies Ltd",
-      "capture_price": 393.20001220703125,
-      "capture_ret_1d": 6.34212635754734,
-      "capture_ret_5d": 3.7603904317107695,
-      "capture_vol_ratio": 48.79223656720932,
-      "capture_score": 27.610551629056808,
-      "captured_at": "2026-12-21"
-    },
-    {
       "symbol": "JAGSNPHARM",
       "name": "Jagsonpal Pharmaceuticals Limited",
       "capture_price": 208.97999572753906,
@@ -84,16 +74,6 @@
       "captured_at": "2026-12-21"
     },
     {
-      "symbol": "SWSOLAR",
-      "name": "Sterling And Wilson Solar Limited",
-      "capture_price": 155.8000030517578,
-      "capture_ret_1d": 5.384203808876231,
-      "capture_ret_5d": 0.4318946353746522,
-      "capture_vol_ratio": 15.044370508226457,
-      "capture_score": 26.461044570651477,
-      "captured_at": "2026-12-21"
-    },
-    {
       "symbol": "ADVENZYMES",
       "name": "Advanced Enzyme Technologies Limited",
       "capture_price": 305.79998779296875,
@@ -111,16 +91,6 @@
       "capture_ret_5d": 78.64533249732972,
       "capture_vol_ratio": 1.0692705791460515,
       "capture_score": 25.997215872004343,
-      "captured_at": "2026-12-21"
-    },
-    {
-      "symbol": "ZYDUSWELL",
-      "name": "Zydus Wellness Limited",
-      "capture_price": 458.45001220703125,
-      "capture_ret_1d": 5.694527309978392,
-      "capture_ret_5d": 7.227230802547724,
-      "capture_vol_ratio": 4.6111944414875605,
-      "capture_score": 25.278210537924313,
       "captured_at": "2026-12-21"
     },
     {
@@ -151,6 +121,36 @@
       "capture_ret_5d": 6.7068267537358395,
       "capture_vol_ratio": 4.461550128475306,
       "capture_score": 22.814446542532597,
+      "captured_at": "2026-12-21"
+    },
+    {
+      "symbol": "METROPOLIS",
+      "name": "Metropolis Healthcare Limited",
+      "capture_price": 662.7999877929688,
+      "capture_ret_1d": 4.989703882321361,
+      "capture_ret_5d": 7.353411335218629,
+      "capture_vol_ratio": 4.250976593539491,
+      "capture_score": 21.993610256479325,
+      "captured_at": "2026-12-21"
+    },
+    {
+      "symbol": "NITINSPIN",
+      "name": "Nitin Spinners Limited",
+      "capture_price": 777.7000122070312,
+      "capture_ret_1d": 4.061020621202105,
+      "capture_ret_5d": 5.059103303888035,
+      "capture_vol_ratio": 4.361592360038656,
+      "capture_score": 21.507390061356727,
+      "captured_at": "2026-12-21"
+    },
+    {
+      "symbol": "HAL",
+      "name": "Hindustan Aeronautics Limited",
+      "capture_price": 5762.5,
+      "capture_ret_1d": 3.6141328778207304,
+      "capture_ret_5d": 4.954011474364806,
+      "capture_vol_ratio": 4.400461442201198,
+      "capture_score": 21.215978646625523,
       "captured_at": "2026-12-21"
     }
   ]
