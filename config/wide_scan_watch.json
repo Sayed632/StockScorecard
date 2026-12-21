@@ -1,67 +1,17 @@
 {
-  "saved_at": "18 Dec 2026 | 9:37 PM IST",
-  "captured_day": "2026-12-18",
+  "saved_at": "21 Dec 2026 | 9:50 AM IST",
+  "captured_day": "2026-12-21",
   "count": 15,
   "items": [
     {
-      "symbol": "MANAKSIA",
-      "name": "Manaksia Limited",
-      "capture_price": 86.31999969482422,
-      "capture_ret_1d": 9.989801226477613,
-      "capture_ret_5d": 59.232616035127016,
-      "capture_vol_ratio": 15.545275075718589,
-      "capture_score": 45.98776147177313,
-      "captured_at": "2026-12-18"
-    },
-    {
-      "symbol": "MANAKALUCO",
-      "name": "Manaksia Aluminium Company Limited",
-      "capture_price": 37.220001220703125,
-      "capture_ret_1d": 11.470505843261748,
-      "capture_ret_5d": 27.684396939212498,
-      "capture_vol_ratio": 15.648760672604912,
-      "capture_score": 43.45414594063847,
-      "captured_at": "2026-12-18"
-    },
-    {
-      "symbol": "GLFL",
-      "name": "Gujarat Lease Financing Limited",
-      "capture_price": 6.650000095367432,
-      "capture_ret_1d": 11.764711067927735,
-      "capture_ret_5d": 25.70888739738311,
-      "capture_vol_ratio": 19.86461796781487,
-      "capture_score": 43.11576387059737,
-      "captured_at": "2026-12-18"
-    },
-    {
-      "symbol": "NIRAJISPAT",
-      "name": "Niraj Ispat Industries Limited",
-      "capture_price": 348.0,
-      "capture_ret_1d": 9.987359896680047,
-      "capture_ret_5d": 37.549407114624515,
-      "capture_vol_ratio": 3.3174366616989572,
-      "capture_score": 38.39687101293047,
-      "captured_at": "2026-12-18"
-    },
-    {
-      "symbol": "JPOLYINVST",
-      "name": "Jindal Poly Investment and Finance Company Limited",
-      "capture_price": 1045.5999755859375,
-      "capture_ret_1d": 6.944866782361081,
-      "capture_ret_5d": 13.85016853119405,
-      "capture_vol_ratio": 6.540377141212034,
-      "capture_score": 33.181399124751216,
-      "captured_at": "2026-12-18"
-    },
-    {
-      "symbol": "SPMLINFRA",
-      "name": "SPML Infra Limited",
-      "capture_price": 148.64999389648438,
-      "capture_ret_1d": 10.029598209334312,
-      "capture_ret_5d": 6.520953526136042,
-      "capture_vol_ratio": 116.87515635336197,
-      "capture_score": 32.03551785120118,
-      "captured_at": "2026-12-18"
+      "symbol": "AFFLE",
+      "name": "Affle (India) Limited",
+      "capture_price": 1585.199951171875,
+      "capture_ret_1d": 9.71000930079624,
+      "capture_ret_5d": 5.778725276708863,
+      "capture_vol_ratio": 6.100414279046003,
+      "capture_score": 31.65201116095549,
+      "captured_at": "2026-12-21"
     },
     {
       "symbol": "EUROTEXIND",
@@ -71,87 +21,137 @@
       "capture_ret_5d": 23.241597349077026,
       "capture_vol_ratio": 17.834550879720137,
       "capture_score": 31.600546993689697,
-      "captured_at": "2026-12-18"
+      "captured_at": "2026-12-21"
     },
     {
-      "symbol": "PARAGMILK",
-      "name": "Parag Milk Foods Limited",
-      "capture_price": 393.0,
-      "capture_ret_1d": 9.31849791376913,
-      "capture_ret_5d": 4.604734423973222,
-      "capture_vol_ratio": 5.194733092538201,
-      "capture_score": 31.182197496522956,
-      "captured_at": "2026-12-18"
+      "symbol": "JAGSNPHARM",
+      "name": "Jagsonpal Pharmaceuticals Limited",
+      "capture_price": 211.99000549316406,
+      "capture_ret_1d": 7.59275582731167,
+      "capture_ret_5d": 7.222699051324888,
+      "capture_vol_ratio": 17.399407752029735,
+      "capture_score": 29.111306992774004,
+      "captured_at": "2026-12-21"
     },
     {
-      "symbol": "BSE",
-      "name": "BSE Limited",
-      "capture_price": 4317.10009765625,
-      "capture_ret_1d": 9.210728501296494,
-      "capture_ret_5d": 5.681764936505518,
-      "capture_vol_ratio": 5.0420362021504985,
-      "capture_score": 31.05287420155579,
-      "captured_at": "2026-12-18"
+      "symbol": "SWSOLAR",
+      "name": "Sterling And Wilson Solar Limited",
+      "capture_price": 155.60000610351562,
+      "capture_ret_1d": 5.248924484474005,
+      "capture_ret_5d": 0.30297247850805675,
+      "capture_vol_ratio": 7.457181433759141,
+      "capture_score": 26.298709381368806,
+      "captured_at": "2026-12-21"
     },
     {
-      "symbol": "BLUECOAST",
-      "name": "Blue Coast Hotels Limited",
-      "capture_price": 23.40999984741211,
-      "capture_ret_1d": 13.806515287904864,
-      "capture_ret_5d": 11.370120540438421,
-      "capture_vol_ratio": 2.5929746990911324,
-      "capture_score": 30.91925933100381,
-      "captured_at": "2026-12-18"
+      "symbol": "MANAKSIA",
+      "name": "Manaksia Limited",
+      "capture_price": 94.94999694824219,
+      "capture_ret_1d": 9.997679893336953,
+      "capture_ret_5d": 78.64533249732972,
+      "capture_vol_ratio": 0.8476833640585578,
+      "capture_score": 25.997215872004343,
+      "captured_at": "2026-12-21"
     },
     {
-      "symbol": "POLYMED",
-      "name": "Poly Medicure Limited",
-      "capture_price": 1834.199951171875,
-      "capture_ret_1d": 5.809054004723113,
-      "capture_ret_5d": 18.41951851383947,
-      "capture_vol_ratio": 4.24169876044755,
-      "capture_score": 30.38449132730175,
-      "captured_at": "2026-12-18"
+      "symbol": "GFLLIMITED",
+      "name": "GFL Limited",
+      "capture_price": 72.0999984741211,
+      "capture_ret_1d": 8.355872380663442,
+      "capture_ret_5d": 1.5064053402970012,
+      "capture_vol_ratio": 2.052137480782725,
+      "capture_score": 18.23559677992703,
+      "captured_at": "2026-12-21"
     },
     {
-      "symbol": "GRAPHITE",
-      "name": "Graphite India Limited",
-      "capture_price": 868.3499755859375,
-      "capture_ret_1d": 8.259568883742219,
-      "capture_ret_5d": 6.343761994654806,
-      "capture_vol_ratio": 9.13353745604404,
-      "capture_score": 29.911482660490663,
-      "captured_at": "2026-12-18"
+      "symbol": "JSWHL",
+      "name": "JSW Holdings Limited",
+      "capture_price": 11376.0,
+      "capture_ret_1d": 7.839605649824621,
+      "capture_ret_5d": 5.489614243323437,
+      "capture_vol_ratio": 2.104456415279138,
+      "capture_score": 17.825352440906098,
+      "captured_at": "2026-12-21"
     },
     {
-      "symbol": "NATCOPHARM",
-      "name": "Natco Pharma Limited",
-      "capture_price": 881.6500244140625,
-      "capture_ret_1d": 5.555225910094275,
-      "capture_ret_5d": 8.993694870104306,
-      "capture_vol_ratio": 8.147092027331627,
-      "capture_score": 29.814064296649637,
-      "captured_at": "2026-12-18"
+      "symbol": "MIDHANI",
+      "name": "Mishra Dhatu Nigam Limited",
+      "capture_price": 407.70001220703125,
+      "capture_ret_1d": 6.909664529115811,
+      "capture_ret_5d": 6.518618473424231,
+      "capture_vol_ratio": 1.9647983450773785,
+      "capture_score": 16.150790815248488,
+      "captured_at": "2026-12-21"
     },
     {
-      "symbol": "NFL",
-      "name": "National Fertilizers Limited",
-      "capture_price": 65.72000122070312,
-      "capture_ret_1d": 7.438291953501719,
-      "capture_ret_5d": 5.320512201345595,
-      "capture_vol_ratio": 116.38741529462702,
-      "capture_score": 28.925950344202064,
-      "captured_at": "2026-12-18"
+      "symbol": "ADVENZYMES",
+      "name": "Advanced Enzyme Technologies Limited",
+      "capture_price": 304.79998779296875,
+      "capture_ret_1d": 4.904491687727708,
+      "capture_ret_5d": 7.646121971805275,
+      "capture_vol_ratio": 2.794785619608405,
+      "capture_score": 16.08363416616133,
+      "captured_at": "2026-12-21"
     },
     {
-      "symbol": "SHYAMTEL",
-      "name": "Shyam Telecom Limited",
-      "capture_price": 11.430000305175781,
-      "capture_ret_1d": 6.822434662835564,
-      "capture_ret_5d": 6.029690058493498,
-      "capture_vol_ratio": 5.156980441425093,
-      "capture_score": 28.186921595402676,
-      "captured_at": "2026-12-18"
+      "symbol": "HAL",
+      "name": "Hindustan Aeronautics Limited",
+      "capture_price": 5881.5,
+      "capture_ret_1d": 5.753843387575297,
+      "capture_ret_5d": 7.121391494399409,
+      "capture_vol_ratio": 2.1562702302891084,
+      "capture_score": 15.52969298624679,
+      "captured_at": "2026-12-21"
+    },
+    {
+      "symbol": "MANAKSTEEL",
+      "name": "Manaksia Steels Limited",
+      "capture_price": 188.83999633789062,
+      "capture_ret_1d": 4.9986043532301405,
+      "capture_ret_5d": 20.08139573582519,
+      "capture_vol_ratio": 1.007220415640127,
+      "capture_score": 12.027092860768956,
+      "captured_at": "2026-12-21"
+    },
+    {
+      "symbol": "ARSHIYA",
+      "name": "Arshiya Limited",
+      "capture_price": 0.949999988079071,
+      "capture_ret_1d": 4.395600076948947,
+      "capture_ret_5d": 18.74999674037103,
+      "capture_vol_ratio": 0.17241711036041868,
+      "capture_score": 10.958098936078807,
+      "captured_at": "2026-12-21"
+    },
+    {
+      "symbol": "MADHUCON",
+      "name": "Madhucon Projects Limited",
+      "capture_price": 4.980000019073486,
+      "capture_ret_1d": 8.97154993460445,
+      "capture_ret_5d": -0.5988065556445155,
+      "capture_vol_ratio": 0.29403194099431923,
+      "capture_score": 10.76585992152534,
+      "captured_at": "2026-12-21"
+    },
+    {
+      "symbol": "ANSALHSG",
+      "name": "Ansal Housing Limited",
+      "capture_price": 4.369999885559082,
+      "capture_ret_1d": 7.3710000305784895,
+      "capture_ret_5d": 5.301199641832111,
+      "capture_vol_ratio": 0.23848738148507131,
+      "capture_score": 8.845200036694187,
+      "captured_at": "2026-12-21"
+    },
+    {
+      "symbol": "AMDIND",
+      "name": "AMD Industries Limited",
+      "capture_price": 48.869998931884766,
+      "capture_ret_1d": 7.312248461598125,
+      "capture_ret_5d": 2.1316624666463113,
+      "capture_vol_ratio": 0.3163534408572301,
+      "capture_score": 8.77469815391775,
+      "captured_at": "2026-12-21"
     }
   ]
 }
