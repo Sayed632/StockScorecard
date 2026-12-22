@@ -1,5 +1,5 @@
 {
-  "saved_at": "22 Dec 2026 | 4:22 PM IST",
+  "saved_at": "22 Dec 2026 | 6:22 PM IST",
   "captured_day": "2026-12-22",
   "count": 15,
   "items": [
@@ -41,6 +41,16 @@
       "capture_ret_5d": 5.579404235951313,
       "capture_vol_ratio": 5.0068213328403735,
       "capture_score": 29.190369141854884,
+      "captured_at": "2026-12-22"
+    },
+    {
+      "symbol": "SUVEN",
+      "name": "Suven Life Sciences Limited",
+      "capture_price": 304.45001220703125,
+      "capture_ret_1d": 6.339512814505355,
+      "capture_ret_5d": 8.693325802540919,
+      "capture_vol_ratio": 4.584682562672313,
+      "capture_score": 28.988809658984998,
       "captured_at": "2026-12-22"
     },
     {
@@ -141,16 +151,6 @@
       "capture_ret_5d": 5.2210563198445525,
       "capture_vol_ratio": 3.1994644851586944,
       "capture_score": 17.26043396585913,
-      "captured_at": "2026-12-22"
-    },
-    {
-      "symbol": "MAHESHWARI",
-      "name": "Maheshwari Logistics Limited",
-      "capture_price": 78.66999816894531,
-      "capture_ret_1d": 3.5949376346747774,
-      "capture_ret_5d": 4.517074103247087,
-      "capture_vol_ratio": 2.987902520420384,
-      "capture_score": 15.546547716356315,
       "captured_at": "2026-12-22"
     }
   ]
