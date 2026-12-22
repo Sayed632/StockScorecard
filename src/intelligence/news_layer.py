@@ -84,6 +84,12 @@ IMPACT_KEYWORDS: List[Tuple[str, int]] = [
     (r"\bgap up\b|\bgap down\b|\bcrash\b|\brally\b", 3),
     (r"\bwar\b|\bgeopolit\b|\bsanction\b", 4),
     (r"\bmonsoon\b|\binflation\b|\bgdp\b", 3),
+    # Trade / policy / metals (Hindalco-style catalysts)
+    (r"\banti[- ]?dumping\b|\bdumping\b", 5),
+    (r"\bimport duty\b|\btariff\b|\btrade barrier\b|\bsafeguard duty\b", 4),
+    (r"\baluminium\b|\baluminum\b|\bextrusion\b|\bhindalco\b|\bnational aluminium\b|\bnalco\b", 5),
+    (r"\bsteel\b|\bjsw\b|\btata steel\b|\bsail\b", 3),
+    (r"\bdgtr\b|\bcommerce ministry\b|\btrade remedy\b", 4),
 ]
 
 SECTOR_TAGS: List[Tuple[str, str]] = [
@@ -92,7 +98,7 @@ SECTOR_TAGS: List[Tuple[str, str]] = [
     (r"\bit\b|\bsoftware\b|\binfosys\b|\btcs\b", "IT"),
     (r"\bauto\b|\bev\b|\bvehicle\b", "Auto/EV"),
     (r"\bdefence\b|\baerospace\b|\bhal\b|\bdrone\b|\baequs\b|\bairbus\b|\bboeing\b", "Aerospace & Defence"),
-    (r"\bmetal\b|\bsteel\b|\bcopper\b", "Metals"),
+    (r"\bmetal\b|\bsteel\b|\bcopper\b|\baluminium\b|\baluminum\b|\bextrusion\b|\bhindalco\b|\bnalco\b", "Metals"),
     (r"\boil\b|\bgas\b|\bcrude\b|\bongc\b", "Energy"),
     (r"\brealty\b|\bhousing\b|\bproperty\b", "Realty"),
     (r"\bfmcg\b|\bconsumer\b", "FMCG"),

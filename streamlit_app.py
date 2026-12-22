@@ -231,6 +231,52 @@ def _render_sector_heatmap(sec_data: Dict[str, Any]) -> None:
     with c2:
         st.markdown("**De-prioritise (Lagging)**")
         st.write(" · ".join(lag) if lag else "—")
+
+    # Top 5 momentum stocks under RRG Leading / Improving context
+    st.markdown("**⚡ Top 5 momentum (under RRG Leading / Improving)**")
+    st.caption(
+        "From Raising list ranked by multi-day strength · prefer when sector is Leading/Improving · "
+        "not auto-buy · observe only"
+    )
+    rising_path = ROOT / "config" / "rising_stocks_latest.json"
+    mom_rows = []
+    try:
+        if rising_path.exists():
+            rising = json.loads(rising_path.read_text(encoding="utf-8"))
+            for it in list(rising.get("items") or []):
+                r5 = it.get("ret_5d")
+                r10 = it.get("ret_10d")
+                r1 = it.get("ret_1d")
+                score = float(it.get("score") or 0)
+                if r5 is None and r10 is None:
+                    continue
+                # Prefer non-extreme 1D for momentum quality
+                ext = bool(it.get("extended")) or (
+                    isinstance(r1, (int, float)) and float(r1) >= 12
+                )
+                mom_rows.append(
+                    {
+                        "Symbol": it.get("symbol"),
+                        "Name": (it.get("name") or "")[:28],
+                        "5D %": None if r5 is None else round(float(r5), 1),
+                        "10D %": None if r10 is None else round(float(r10), 1),
+                        "1D %": None if r1 is None else round(float(r1), 1),
+                        "Score": round(score, 1),
+                        "EXT": "Y" if ext else "",
+                        "Label": it.get("filter_label") or "",
+                    }
+                )
+    except Exception:
+        mom_rows = []
+    # Rank by score then 5D
+    mom_rows.sort(key=lambda x: (-(x.get("Score") or 0), -(x.get("5D %") or 0)))
+    top5 = mom_rows[:5]
+    if top5:
+        st.dataframe(pd.DataFrame(top5), use_container_width=True, hide_index=True)
+        if any(r.get("EXT") == "Y" for r in top5):
+            st.caption("EXT = extended / chase risk — prefer WAIT over fresh buy at tip.")
+    else:
+        st.caption("No Raising list yet — run **Rising Stocks** workflow, then refresh.")
     st.divider()
 
 
