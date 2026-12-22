@@ -1,5 +1,5 @@
 {
-  "saved_at": "22 Dec 2026 | 6:22 PM IST",
+  "saved_at": "22 Dec 2026 | 10:58 PM IST",
   "captured_day": "2026-12-22",
   "count": 15,
   "items": [
@@ -21,6 +21,16 @@
       "capture_ret_5d": 15.6159398781605,
       "capture_vol_ratio": 16.313650155879568,
       "capture_score": 49.44753348091381,
+      "captured_at": "2026-12-22"
+    },
+    {
+      "symbol": "TALBROAUTO",
+      "name": "Talbros Automotive Components Limited",
+      "capture_price": 448.20001220703125,
+      "capture_ret_1d": 15.277784536786632,
+      "capture_ret_5d": 6.968976660389314,
+      "capture_vol_ratio": 114.73926055885337,
+      "capture_score": 38.333341444143954,
       "captured_at": "2026-12-22"
     },
     {
@@ -94,6 +104,16 @@
       "captured_at": "2026-12-22"
     },
     {
+      "symbol": "VADILALIND",
+      "name": "Vadilal Industries Limited",
+      "capture_price": 7725.0,
+      "capture_ret_1d": 6.8243103090645185,
+      "capture_ret_5d": 5.245231607629419,
+      "capture_vol_ratio": 3.9674279221512725,
+      "capture_score": 24.058884059482512,
+      "captured_at": "2026-12-22"
+    },
+    {
       "symbol": "ALEMBICLTD",
       "name": "Alembic Limited",
       "capture_price": 113.52999877929688,
@@ -131,26 +151,6 @@
       "capture_ret_5d": 1.1852113921811513,
       "capture_vol_ratio": 2.96165966901411,
       "capture_score": 19.40182619684687,
-      "captured_at": "2026-12-22"
-    },
-    {
-      "symbol": "BBL",
-      "name": "Bharat Bijlee Limited",
-      "capture_price": 2470.89990234375,
-      "capture_ret_1d": 3.117433966032035,
-      "capture_ret_5d": 2.17930494731573,
-      "capture_vol_ratio": 3.7608963574933107,
-      "capture_score": 18.16101939600528,
-      "captured_at": "2026-12-22"
-    },
-    {
-      "symbol": "LTTS",
-      "name": "L&T Technology Services Limited",
-      "capture_price": 4709.7998046875,
-      "capture_ret_1d": 4.462576025224352,
-      "capture_ret_5d": 5.2210563198445525,
-      "capture_vol_ratio": 3.1994644851586944,
-      "capture_score": 17.26043396585913,
       "captured_at": "2026-12-22"
     }
   ]
