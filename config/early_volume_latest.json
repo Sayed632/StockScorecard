@@ -1,16 +1,8 @@
 {
-  "saved_at": "21 Dec 2026 | 5:54 PM IST",
+  "saved_at": "22 Dec 2026 | 5:40 PM IST",
   "universe": 800,
-  "candidates": 29,
+  "candidates": 33,
   "items": [
-    {
-      "symbol": "JAGSNPHARM",
-      "name": "Jagsonpal Pharmaceuticals Limited",
-      "price": 208.97999572753906,
-      "ret_1d": 6.0650647222649345,
-      "vol_ratio": 43.37,
-      "score": 442.8
-    },
     {
       "symbol": "HITECHCORP",
       "name": "Hitech Corporation Limited",
@@ -20,60 +12,28 @@
       "score": 242.2
     },
     {
-      "symbol": "DIAMONDYD",
-      "name": "Prataap Snacks Limited",
-      "price": 1046.699951171875,
-      "ret_1d": 0.33550615067305944,
-      "vol_ratio": 14.28,
-      "score": 143.3
+      "symbol": "GODREJAGRO",
+      "name": "Godrej Agrovet Limited",
+      "price": 599.75,
+      "ret_1d": 5.2008464626908335,
+      "vol_ratio": 20.44,
+      "score": 212.2
     },
     {
-      "symbol": "GKWLIMITED",
-      "name": "GKW Limited",
-      "price": 1651.300048828125,
-      "ret_1d": 0.07879083806818787,
-      "vol_ratio": 9.24,
-      "score": 92.5
+      "symbol": "DNAMEDIA",
+      "name": "Diligent Media Corporation Limited",
+      "price": 1.9299999475479126,
+      "ret_1d": -0.5154695555459998,
+      "vol_ratio": 8.22,
+      "score": 82.2
     },
     {
-      "symbol": "ADVENZYMES",
-      "name": "Advanced Enzyme Technologies Limited",
-      "price": 305.79998779296875,
-      "ret_1d": 5.248666543006841,
-      "vol_ratio": 8.14,
-      "score": 89.3
-    },
-    {
-      "symbol": "BOROLTD",
-      "name": "Borosil Limited",
-      "price": 337.75,
-      "ret_1d": 6.394703736766494,
-      "vol_ratio": 6.38,
-      "score": 73.4
-    },
-    {
-      "symbol": "ITI",
-      "name": "ITI Limited",
-      "price": 252.60000610351562,
-      "ret_1d": 2.2672089487917546,
-      "vol_ratio": 6.61,
-      "score": 69.5
-    },
-    {
-      "symbol": "BASF",
-      "name": "BASF India Limited",
-      "price": 2988.0,
-      "ret_1d": -0.2070653688124091,
-      "vol_ratio": 6.74,
-      "score": 67.4
-    },
-    {
-      "symbol": "HAL",
-      "name": "Hindustan Aeronautics Limited",
-      "price": 5762.5,
-      "ret_1d": 3.6141328778207304,
-      "vol_ratio": 5.51,
-      "score": 60.6
+      "symbol": "IMAGICAA",
+      "name": "Imagicaaworld Entertainment Limited",
+      "price": 35.0,
+      "ret_1d": -0.8779421162115941,
+      "vol_ratio": 6.77,
+      "score": 67.7
     },
     {
       "symbol": "CMICABLES",
@@ -84,44 +44,84 @@
       "score": 58.4
     },
     {
-      "symbol": "GROBTEA",
-      "name": "The Grob Tea Company Limited",
-      "price": 892.0,
-      "ret_1d": -1.1086474501108667,
-      "vol_ratio": 5.31,
-      "score": 53.1
+      "symbol": "CINEVISTA",
+      "name": "Cinevista Limited",
+      "price": 13.399999618530273,
+      "ret_1d": 1.901140739561047,
+      "vol_ratio": 5.24,
+      "score": 55.2
     },
     {
-      "symbol": "HONAUT",
-      "name": "Honeywell Automation India Limited",
-      "price": 28640.0,
-      "ret_1d": -0.8310249307479256,
-      "vol_ratio": 4.8,
-      "score": 48.0
+      "symbol": "ALEMBICLTD",
+      "name": "Alembic Limited",
+      "price": 113.52999877929688,
+      "ret_1d": 3.2184753016468726,
+      "vol_ratio": 4.53,
+      "score": 50.1
     },
     {
-      "symbol": "CANFINHOME",
-      "name": "Can Fin Homes Limited",
-      "price": 780.1500244140625,
-      "ret_1d": 5.368719433992086,
-      "vol_ratio": 3.68,
-      "score": 44.9
+      "symbol": "3PLAND",
+      "name": "3P Land Holdings Limited",
+      "price": 29.43000030517578,
+      "ret_1d": -0.20345699019348462,
+      "vol_ratio": 4.73,
+      "score": 47.3
     },
     {
-      "symbol": "ENGINERSIN",
-      "name": "Engineers India Limited",
-      "price": 325.6499938964844,
-      "ret_1d": 7.333553212789901,
-      "vol_ratio": 3.33,
+      "symbol": "DCMFINSERV",
+      "name": "DCM Financial Services Limited",
+      "price": 4.0,
+      "ret_1d": -1.4778311237724773,
+      "vol_ratio": 4.53,
+      "score": 45.3
+    },
+    {
+      "symbol": "BBL",
+      "name": "Bharat Bijlee Limited",
+      "price": 2470.89990234375,
+      "ret_1d": 3.117433966032035,
+      "vol_ratio": 3.96,
       "score": 44.3
     },
     {
-      "symbol": "APOLSINHOT",
-      "name": "Apollo Sindoori Hotels Limited",
-      "price": 1161.0999755859375,
-      "ret_1d": -2.4531691207553608,
-      "vol_ratio": 4.4,
-      "score": 44.0
+      "symbol": "GPIL",
+      "name": "Godawari Power And Ispat limited",
+      "price": 212.63999938964844,
+      "ret_1d": 2.749457610685213,
+      "vol_ratio": 3.93,
+      "score": 43.4
+    },
+    {
+      "symbol": "ANANTRAJ",
+      "name": "Anant Raj Limited",
+      "price": 407.5,
+      "ret_1d": 0.6545619010826398,
+      "vol_ratio": 3.99,
+      "score": 40.9
+    },
+    {
+      "symbol": "BALAJITELE",
+      "name": "Balaji Telefilms Limited",
+      "price": 89.37000274658203,
+      "ret_1d": 1.418520155514269,
+      "vol_ratio": 3.84,
+      "score": 40.5
+    },
+    {
+      "symbol": "ACC",
+      "name": "ACC Limited",
+      "price": 1029.5,
+      "ret_1d": -1.989720480606516,
+      "vol_ratio": 3.96,
+      "score": 39.6
+    },
+    {
+      "symbol": "EDUCOMP",
+      "name": "Educomp Solutions Limited",
+      "price": 0.8999999761581421,
+      "ret_1d": -1.0989065691980104,
+      "vol_ratio": 3.69,
+      "score": 36.9
     }
   ]
 }
