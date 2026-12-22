@@ -232,51 +232,107 @@ def _render_sector_heatmap(sec_data: Dict[str, Any]) -> None:
         st.markdown("**De-prioritise (Lagging)**")
         st.write(" · ".join(lag) if lag else "—")
 
-    # Top 5 momentum stocks under RRG Leading / Improving context
-    st.markdown("**⚡ Top 5 momentum (under RRG Leading / Improving)**")
+    # Up to 10 Raising stocks per Leading / Improving sector (below heatmap)
+    st.markdown("**⚡ Raising stocks by Leading / Improving sector (up to 10 each)**")
     st.caption(
-        "From Raising list ranked by multi-day strength · prefer when sector is Leading/Improving · "
-        "not auto-buy · observe only"
+        "Only sectors tagged Leading or Improving · stocks from Raising list "
+        "matched via tickers.yaml · observe only · not auto-buy"
     )
+
+    def _sector_symbol_map() -> Dict[str, set]:
+        out: Dict[str, set] = {}
+        path = ROOT / "config" / "tickers.yaml"
+        if not path.exists():
+            return out
+        try:
+            import yaml
+
+            data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+            for t in data.get("tickers") or []:
+                sym = str(t.get("symbol") or "").upper()
+                if not sym:
+                    continue
+                for src in t.get("sources") or []:
+                    key = str(src).split("/")[-1].replace(".py", "").strip()
+                    if key in ("base", "_helpers", "__init__", ""):
+                        continue
+                    out.setdefault(key, set()).add(sym)
+        except Exception:
+            pass
+        return out
+
     rising_path = ROOT / "config" / "rising_stocks_latest.json"
-    mom_rows = []
+    rising_items: List[Dict[str, Any]] = []
     try:
         if rising_path.exists():
             rising = json.loads(rising_path.read_text(encoding="utf-8"))
-            for it in list(rising.get("items") or []):
-                r5 = it.get("ret_5d")
-                r10 = it.get("ret_10d")
-                r1 = it.get("ret_1d")
-                score = float(it.get("score") or 0)
-                if r5 is None and r10 is None:
+            rising_items = list(rising.get("items") or [])
+    except Exception:
+        rising_items = []
+
+    sec_map = _sector_symbol_map()
+    lead_secs = [
+        s
+        for s in sectors
+        if "Leading" in str(s.get("label") or "")
+        or "Improving" in str(s.get("label") or "")
+    ]
+
+    if not rising_items:
+        st.caption("No Raising list yet — run **Rising Stocks** workflow, then refresh.")
+    elif not lead_secs:
+        st.caption("No Leading/Improving sectors in this snapshot.")
+    else:
+        any_shown = False
+        for s in lead_secs:
+            ss_key = str(s.get("ss_sector") or "")
+            title = s.get("name") or ss_key
+            label = s.get("label") or ""
+            members = sec_map.get(ss_key) or set()
+            matched = []
+            for it in rising_items:
+                sym = str(it.get("symbol") or "").upper()
+                if not members or sym not in members:
                     continue
-                # Prefer non-extreme 1D for momentum quality
+                r5 = it.get("ret_5d")
+                r1 = it.get("ret_1d")
                 ext = bool(it.get("extended")) or (
                     isinstance(r1, (int, float)) and float(r1) >= 12
                 )
-                mom_rows.append(
+                matched.append(
                     {
-                        "Symbol": it.get("symbol"),
+                        "Symbol": sym,
                         "Name": (it.get("name") or "")[:28],
                         "5D %": None if r5 is None else round(float(r5), 1),
-                        "10D %": None if r10 is None else round(float(r10), 1),
+                        "10D %": None
+                        if it.get("ret_10d") is None
+                        else round(float(it["ret_10d"]), 1),
                         "1D %": None if r1 is None else round(float(r1), 1),
-                        "Score": round(score, 1),
+                        "Score": round(float(it.get("score") or 0), 1),
                         "EXT": "Y" if ext else "",
                         "Label": it.get("filter_label") or "",
                     }
                 )
-    except Exception:
-        mom_rows = []
-    # Rank by score then 5D
-    mom_rows.sort(key=lambda x: (-(x.get("Score") or 0), -(x.get("5D %") or 0)))
-    top5 = mom_rows[:5]
-    if top5:
-        st.dataframe(pd.DataFrame(top5), use_container_width=True, hide_index=True)
-        if any(r.get("EXT") == "Y" for r in top5):
-            st.caption("EXT = extended / chase risk — prefer WAIT over fresh buy at tip.")
-    else:
-        st.caption("No Raising list yet — run **Rising Stocks** workflow, then refresh.")
+            matched.sort(key=lambda x: (-(x.get("Score") or 0), -(x.get("5D %") or 0)))
+            top10 = matched[:10]
+            st.markdown(f"**{title}** — {label}")
+            if top10:
+                any_shown = True
+                st.dataframe(
+                    pd.DataFrame(top10),
+                    use_container_width=True,
+                    hide_index=True,
+                )
+            else:
+                st.caption(
+                    f"No Raising names mapped to `{ss_key}` "
+                    f"(sector universe {len(members)} names). "
+                    "Leading sector can still have no names on today’s Raising shortlist."
+                )
+        if any_shown:
+            st.caption(
+                "EXT = extended / chase risk · Label = Filtered tag when available · max 10 per sector."
+            )
     st.divider()
 
 
