@@ -232,11 +232,11 @@ def _render_sector_heatmap(sec_data: Dict[str, Any]) -> None:
         st.markdown("**De-prioritise (Lagging)**")
         st.write(" · ".join(lag) if lag else "—")
 
-    # Up to 10 Raising stocks per Leading / Improving sector (below heatmap)
-    st.markdown("**⚡ Raising stocks by Leading / Improving sector (up to 10 each)**")
+    # Up to 10 momentum names per Leading/Improving sector (Raising + sector fill)
+    st.markdown("**⚡ Sector momentum — Leading / Improving (up to 10 each)**")
     st.caption(
-        "Only sectors tagged Leading or Improving · stocks from Raising list "
-        "matched via tickers.yaml · observe only · not auto-buy"
+        "1) Names already on Raising shortlist · 2) If fewer than 10, fill from that sector’s "
+        "universe ranked by 5D/10D momentum · observe only · not auto-buy"
     )
 
     def _sector_symbol_map() -> Dict[str, set]:
@@ -261,6 +261,85 @@ def _render_sector_heatmap(sec_data: Dict[str, Any]) -> None:
             pass
         return out
 
+    def _ticker_names() -> Dict[str, str]:
+        path = ROOT / "config" / "tickers.yaml"
+        names: Dict[str, str] = {}
+        if not path.exists():
+            return names
+        try:
+            import yaml
+
+            data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+            for t in data.get("tickers") or []:
+                sym = str(t.get("symbol") or "").upper()
+                if sym:
+                    names[sym] = str(t.get("name") or sym)
+        except Exception:
+            pass
+        return names
+
+    @st.cache_data(ttl=600)
+    def _sector_momentum_fill(symbols: tuple) -> List[Dict[str, Any]]:
+        """Rank sector universe by multi-day returns (yfinance). Cached 10 min."""
+        rows: List[Dict[str, Any]] = []
+        if not symbols:
+            return rows
+        try:
+            import yfinance as yf
+
+            tickers = [f"{s}.NS" for s in symbols]
+            data = yf.download(
+                tickers,
+                period="1mo",
+                interval="1d",
+                group_by="ticker",
+                auto_adjust=True,
+                threads=True,
+                progress=False,
+            )
+            if data is None or getattr(data, "empty", True):
+                return rows
+            for sym in symbols:
+                try:
+                    if len(symbols) == 1:
+                        closes = data["Close"]
+                    else:
+                        cols0 = data.columns.get_level_values(0)
+                        key = sym + ".NS"
+                        if key not in cols0:
+                            continue
+                        closes = data[key]["Close"]
+                    closes = closes.dropna()
+                    if len(closes) < 6:
+                        continue
+                    last = float(closes.iloc[-1])
+                    r1 = (last / float(closes.iloc[-2]) - 1) * 100 if len(closes) >= 2 else None
+                    r5 = (last / float(closes.iloc[-6]) - 1) * 100 if len(closes) >= 6 else None
+                    r10 = (last / float(closes.iloc[-11]) - 1) * 100 if len(closes) >= 11 else None
+                    if r5 is None and r10 is None:
+                        continue
+                    if (r5 is not None and r5 < 2) and (r10 is not None and r10 < 3):
+                        continue
+                    score = (r5 or 0) * 1.2 + (r10 or 0) * 0.8 + max(r1 or 0, 0) * 0.3
+                    ext = (r1 is not None and r1 >= 12) or (r5 is not None and r5 >= 22)
+                    rows.append(
+                        {
+                            "symbol": sym,
+                            "ret_1d": r1,
+                            "ret_5d": r5,
+                            "ret_10d": r10,
+                            "score": score,
+                            "extended": ext,
+                            "source": "sector_fill",
+                        }
+                    )
+                except Exception:
+                    continue
+        except Exception:
+            return rows
+        rows.sort(key=lambda x: (-(x.get("score") or 0)))
+        return rows
+
     rising_path = ROOT / "config" / "rising_stocks_latest.json"
     rising_items: List[Dict[str, Any]] = []
     try:
@@ -271,6 +350,7 @@ def _render_sector_heatmap(sec_data: Dict[str, Any]) -> None:
         rising_items = []
 
     sec_map = _sector_symbol_map()
+    name_map = _ticker_names()
     lead_secs = [
         s
         for s in sectors
@@ -278,9 +358,7 @@ def _render_sector_heatmap(sec_data: Dict[str, Any]) -> None:
         or "Improving" in str(s.get("label") or "")
     ]
 
-    if not rising_items:
-        st.caption("No Raising list yet — run **Rising Stocks** workflow, then refresh.")
-    elif not lead_secs:
+    if not lead_secs:
         st.caption("No Leading/Improving sectors in this snapshot.")
     else:
         any_shown = False
@@ -288,8 +366,10 @@ def _render_sector_heatmap(sec_data: Dict[str, Any]) -> None:
             ss_key = str(s.get("ss_sector") or "")
             title = s.get("name") or ss_key
             label = s.get("label") or ""
-            members = sec_map.get(ss_key) or set()
-            matched = []
+            members = sorted(sec_map.get(ss_key) or set())
+            matched: List[Dict[str, Any]] = []
+            used = set()
+
             for it in rising_items:
                 sym = str(it.get("symbol") or "").upper()
                 if not members or sym not in members:
@@ -302,7 +382,7 @@ def _render_sector_heatmap(sec_data: Dict[str, Any]) -> None:
                 matched.append(
                     {
                         "Symbol": sym,
-                        "Name": (it.get("name") or "")[:28],
+                        "Name": (it.get("name") or name_map.get(sym) or "")[:28],
                         "5D %": None if r5 is None else round(float(r5), 1),
                         "10D %": None
                         if it.get("ret_10d") is None
@@ -310,9 +390,37 @@ def _render_sector_heatmap(sec_data: Dict[str, Any]) -> None:
                         "1D %": None if r1 is None else round(float(r1), 1),
                         "Score": round(float(it.get("score") or 0), 1),
                         "EXT": "Y" if ext else "",
+                        "Src": "Raising",
                         "Label": it.get("filter_label") or "",
                     }
                 )
+                used.add(sym)
+
+            if len(matched) < 10 and members:
+                need = [m for m in members if m not in used]
+                fill = _sector_momentum_fill(tuple(need))
+                for it in fill:
+                    if len(matched) >= 10:
+                        break
+                    sym = it["symbol"]
+                    if sym in used:
+                        continue
+                    r5, r10, r1 = it.get("ret_5d"), it.get("ret_10d"), it.get("ret_1d")
+                    matched.append(
+                        {
+                            "Symbol": sym,
+                            "Name": (name_map.get(sym) or sym)[:28],
+                            "5D %": None if r5 is None else round(float(r5), 1),
+                            "10D %": None if r10 is None else round(float(r10), 1),
+                            "1D %": None if r1 is None else round(float(r1), 1),
+                            "Score": round(float(it.get("score") or 0), 1),
+                            "EXT": "Y" if it.get("extended") else "",
+                            "Src": "Sector",
+                            "Label": "",
+                        }
+                    )
+                    used.add(sym)
+
             matched.sort(key=lambda x: (-(x.get("Score") or 0), -(x.get("5D %") or 0)))
             top10 = matched[:10]
             st.markdown(f"**{title}** — {label}")
@@ -325,13 +433,13 @@ def _render_sector_heatmap(sec_data: Dict[str, Any]) -> None:
                 )
             else:
                 st.caption(
-                    f"No Raising names mapped to `{ss_key}` "
-                    f"(sector universe {len(members)} names). "
-                    "Leading sector can still have no names on today’s Raising shortlist."
+                    f"No positive multi-day names in `{ss_key}` universe "
+                    f"({len(members)} tickers). Index can lead while listed names are flat."
                 )
         if any_shown:
             st.caption(
-                "EXT = extended / chase risk · Label = Filtered tag when available · max 10 per sector."
+                "Src=Raising → already on Raising shortlist · Src=Sector → filled from sector universe · "
+                "EXT = chase risk · max 10 per sector."
             )
     st.divider()
 
