@@ -1,5 +1,5 @@
 {
-  "saved_at": "23 Dec 2026 | 6:02 PM IST",
+  "saved_at": "23 Dec 2026 | 10:37 PM IST",
   "captured_day": "2026-12-23",
   "count": 15,
   "items": [
@@ -51,16 +51,6 @@
       "capture_ret_5d": 4.928396842434601,
       "capture_vol_ratio": 49.92396605389417,
       "capture_score": 37.75844903319484,
-      "captured_at": "2026-12-23"
-    },
-    {
-      "symbol": "SJVN",
-      "name": "SJVN Limited",
-      "capture_price": 67.62999725341797,
-      "capture_ret_1d": 5.969911590116683,
-      "capture_ret_5d": 26.624222892026218,
-      "capture_vol_ratio": 5.042124934278398,
-      "capture_score": 36.482371920349195,
       "captured_at": "2026-12-23"
     },
     {
@@ -151,6 +141,16 @@
       "capture_ret_5d": 7.070988028305014,
       "capture_vol_ratio": 8.401924633912504,
       "capture_score": 26.16989353648205,
+      "captured_at": "2026-12-23"
+    },
+    {
+      "symbol": "ESCORTS",
+      "name": "Escorts Limited",
+      "capture_price": 2462.39990234375,
+      "capture_ret_1d": 4.832049245127434,
+      "capture_ret_5d": -0.3076962613866363,
+      "capture_vol_ratio": 6.6817076021014765,
+      "capture_score": 24.832049245127436,
       "captured_at": "2026-12-23"
     }
   ]
