@@ -1,5 +1,5 @@
 {
-  "saved_at": "23 Dec 2026 | 4:29 PM IST",
+  "saved_at": "23 Dec 2026 | 6:02 PM IST",
   "captured_day": "2026-12-23",
   "count": 15,
   "items": [
@@ -94,16 +94,6 @@
       "captured_at": "2026-12-23"
     },
     {
-      "symbol": "TVSELECT",
-      "name": "TVS Electronics Limited",
-      "capture_price": 383.20001220703125,
-      "capture_ret_1d": 11.153012967956855,
-      "capture_ret_5d": 5.988113717337407,
-      "capture_vol_ratio": 119.92637625555798,
-      "capture_score": 33.383615561548226,
-      "captured_at": "2026-12-23"
-    },
-    {
       "symbol": "IMAGICAA",
       "name": "Imagicaaworld Entertainment Limited",
       "capture_price": 38.779998779296875,
@@ -151,6 +141,16 @@
       "capture_ret_5d": 7.486683096900237,
       "capture_vol_ratio": 310.53100955484103,
       "capture_score": 30.197458481675213,
+      "captured_at": "2026-12-23"
+    },
+    {
+      "symbol": "KSCL",
+      "name": "Kaveri Seed Company Limited",
+      "capture_price": 755.5999755859375,
+      "capture_ret_1d": 5.1415779470683765,
+      "capture_ret_5d": 7.070988028305014,
+      "capture_vol_ratio": 8.401924633912504,
+      "capture_score": 26.16989353648205,
       "captured_at": "2026-12-23"
     }
   ]
