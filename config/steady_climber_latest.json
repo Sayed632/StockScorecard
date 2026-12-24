@@ -1,127 +1,127 @@
 {
-  "saved_at": "23 Dec 2026 | 11:31 PM IST",
+  "saved_at": "24 Dec 2026 | 11:21 PM IST",
   "universe": 700,
-  "candidates": 25,
+  "candidates": 24,
   "items": [
     {
       "symbol": "BAFNAPH",
       "name": "Bafna Pharmaceuticals Limited",
-      "price": 644.8499755859375,
-      "ret_60": 87.9,
-      "r2": 0.891,
-      "score": 76.5
+      "price": 634.4000244140625,
+      "ret_60": 81.2,
+      "r2": 0.884,
+      "score": 76.2
     },
     {
       "symbol": "FORCEMOT",
       "name": "FORCE MOTORS LTD",
-      "price": 26720.0,
-      "ret_60": 55.9,
-      "r2": 0.883,
-      "score": 66.5
+      "price": 26525.0,
+      "ret_60": 52.5,
+      "r2": 0.895,
+      "score": 65.8
     },
     {
       "symbol": "ICIL",
       "name": "Indo Count Industries Limited",
-      "price": 681.2000122070312,
-      "ret_60": 51.1,
-      "r2": 0.837,
-      "score": 62.3
+      "price": 681.8499755859375,
+      "ret_60": 53.0,
+      "r2": 0.846,
+      "score": 63.5
     },
     {
       "symbol": "BSE",
       "name": "BSE Limited",
-      "price": 4312.10009765625,
-      "ret_60": 35.4,
+      "price": 4251.0,
+      "ret_60": 33.2,
       "r2": 0.92,
-      "score": 60.2
-    },
-    {
-      "symbol": "CUPID",
-      "name": "Cupid Limited",
-      "price": 408.25,
-      "ret_60": 53.3,
-      "r2": 0.761,
-      "score": 59.4
-    },
-    {
-      "symbol": "DIVISLAB",
-      "name": "Divi's Laboratories Limited",
-      "price": 12887.0,
-      "ret_60": 34.2,
-      "r2": 0.873,
-      "score": 57.4
-    },
-    {
-      "symbol": "GLENMARK",
-      "name": "Glenmark Pharmaceuticals Limited",
-      "price": 3329.300048828125,
-      "ret_60": 37.0,
-      "r2": 0.844,
-      "score": 57.0
+      "score": 59.3
     },
     {
       "symbol": "HMVL",
       "name": "Hindustan Media Ventures Limited",
-      "price": 103.0199966430664,
-      "ret_60": 37.2,
-      "r2": 0.838,
-      "score": 56.8
+      "price": 102.56999969482422,
+      "ret_60": 42.0,
+      "r2": 0.843,
+      "score": 59.0
     },
     {
-      "symbol": "COFORGE",
-      "name": "Coforge Limited",
-      "price": 2288.0,
-      "ret_60": 28.1,
-      "r2": 0.904,
-      "score": 56.4
+      "symbol": "GLENMARK",
+      "name": "Glenmark Pharmaceuticals Limited",
+      "price": 3292.800048828125,
+      "ret_60": 38.4,
+      "r2": 0.87,
+      "score": 58.8
+    },
+    {
+      "symbol": "DIVISLAB",
+      "name": "Divi's Laboratories Limited",
+      "price": 12929.0,
+      "ret_60": 34.4,
+      "r2": 0.885,
+      "score": 58.0
     },
     {
       "symbol": "BANKBARODA",
       "name": "Bank of Baroda",
-      "price": 294.70001220703125,
-      "ret_60": 25.8,
-      "r2": 0.889,
+      "price": 294.5,
+      "ret_60": 25.2,
+      "r2": 0.893,
       "score": 54.7
+    },
+    {
+      "symbol": "COFORGE",
+      "name": "Coforge Limited",
+      "price": 2180.0,
+      "ret_60": 22.2,
+      "r2": 0.892,
+      "score": 53.5
+    },
+    {
+      "symbol": "APLLTD",
+      "name": "Alembic Pharmaceuticals Limited",
+      "price": 1176.0,
+      "ret_60": 36.2,
+      "r2": 0.769,
+      "score": 52.9
     },
     {
       "symbol": "ICICIBANK",
       "name": "ICICI Bank Limited",
-      "price": 1632.0999755859375,
-      "ret_60": 22.3,
-      "r2": 0.883,
-      "score": 53.1
+      "price": 1630.0,
+      "ret_60": 22.9,
+      "r2": 0.875,
+      "score": 52.9
     },
     {
-      "symbol": "INDHOTEL",
-      "name": "The Indian Hotels Company Limited",
-      "price": 885.0,
-      "ret_60": 21.4,
-      "r2": 0.845,
-      "score": 50.8
-    },
-    {
-      "symbol": "DLF",
-      "name": "DLF Limited",
-      "price": 789.5999755859375,
-      "ret_60": 17.8,
-      "r2": 0.851,
-      "score": 49.7
+      "symbol": "BEARDSELL",
+      "name": "Beardsell Limited",
+      "price": 30.40999984741211,
+      "ret_60": 24.3,
+      "r2": 0.804,
+      "score": 49.9
     },
     {
       "symbol": "EICHERMOT",
       "name": "Eicher Motors Limited",
-      "price": 8404.0,
-      "ret_60": 14.5,
-      "r2": 0.873,
-      "score": 49.4
+      "price": 8335.0,
+      "ret_60": 13.2,
+      "r2": 0.89,
+      "score": 49.8
     },
     {
-      "symbol": "BANKINDIA",
-      "name": "Bank of India",
-      "price": 164.8000030517578,
-      "ret_60": 19.6,
-      "r2": 0.811,
-      "score": 48.4
+      "symbol": "INDHOTEL",
+      "name": "The Indian Hotels Company Limited",
+      "price": 880.0,
+      "ret_60": 21.1,
+      "r2": 0.825,
+      "score": 49.7
+    },
+    {
+      "symbol": "AARTIDRUGS",
+      "name": "Aarti Drugs Limited",
+      "price": 539.5,
+      "ret_60": 26.2,
+      "r2": 0.774,
+      "score": 49.2
     }
   ]
 }
