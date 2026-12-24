@@ -1,5 +1,5 @@
 {
-  "saved_at": "24 Dec 2026 | 6:11 PM IST",
+  "saved_at": "24 Dec 2026 | 10:37 PM IST",
   "captured_day": "2026-12-24",
   "count": 15,
   "items": [
@@ -44,6 +44,26 @@
       "captured_at": "2026-12-24"
     },
     {
+      "symbol": "TPLPLASTEH",
+      "name": "TPL Plastech Limited",
+      "capture_price": 83.76000213623047,
+      "capture_ret_1d": 7.71604917073998,
+      "capture_ret_5d": 8.779223553546057,
+      "capture_vol_ratio": 8.52990683686681,
+      "capture_score": 32.3319872486291,
+      "captured_at": "2026-12-24"
+    },
+    {
+      "symbol": "TOTAL",
+      "name": "Total Transport Systems Limited",
+      "capture_price": 88.36000061035156,
+      "capture_ret_1d": 7.025197702605901,
+      "capture_ret_5d": 9.763975913480195,
+      "capture_vol_ratio": 8.09641555800356,
+      "capture_score": 31.84762881284515,
+      "captured_at": "2026-12-24"
+    },
+    {
       "symbol": "INDOTECH",
       "name": "Indo Tech Transformers Limited",
       "capture_price": 2338.199951171875,
@@ -54,6 +74,26 @@
       "captured_at": "2026-12-24"
     },
     {
+      "symbol": "AEROFLEX",
+      "name": "Aeroflex Industries Ltd",
+      "capture_price": 531.0999755859375,
+      "capture_ret_1d": 5.775735735889054,
+      "capture_ret_5d": 11.70469280683788,
+      "capture_vol_ratio": 8.459465385119481,
+      "capture_score": 31.02752536546012,
+      "captured_at": "2026-12-24"
+    },
+    {
+      "symbol": "YESBANK",
+      "name": "Yes Bank Limited",
+      "capture_price": 19.690000534057617,
+      "capture_ret_1d": 6.605312756135406,
+      "capture_ret_5d": 11.054715411312799,
+      "capture_vol_ratio": 4.623305441636953,
+      "capture_score": 30.28874746786978,
+      "captured_at": "2026-12-24"
+    },
+    {
       "symbol": "NRAIL",
       "name": "N R Agarwal Industries Limited",
       "capture_price": 735.2000122070312,
@@ -61,6 +101,26 @@
       "capture_ret_5d": 9.739532623493119,
       "capture_vol_ratio": 15.862344499302864,
       "capture_score": 30.203896798554595,
+      "captured_at": "2026-12-24"
+    },
+    {
+      "symbol": "VINATIORGA",
+      "name": "Vinati Organics Limited",
+      "capture_price": 1171.0999755859375,
+      "capture_ret_1d": 5.656798068460911,
+      "capture_ret_5d": 9.55097994255729,
+      "capture_vol_ratio": 6.183040002800919,
+      "capture_score": 30.131000662048145,
+      "captured_at": "2026-12-24"
+    },
+    {
+      "symbol": "SURANASOL",
+      "name": "Surana Solar Limited",
+      "capture_price": 22.649999618530273,
+      "capture_ret_1d": 8.425085113951525,
+      "capture_ret_5d": 7.549858465852255,
+      "capture_vol_ratio": 14.44964632134762,
+      "capture_score": 30.11010213674183,
       "captured_at": "2026-12-24"
     },
     {
@@ -84,73 +144,13 @@
       "captured_at": "2026-12-24"
     },
     {
-      "symbol": "PNC",
-      "name": "Pritish Nandy Communications Limited",
-      "capture_price": 15.710000038146973,
-      "capture_ret_1d": 7.8983488007382086,
-      "capture_ret_5d": 0.3192860231293393,
-      "capture_vol_ratio": 15.921305572494699,
-      "capture_score": 29.47801856088585,
-      "captured_at": "2026-12-24"
-    },
-    {
-      "symbol": "KIOCL",
-      "name": "KIOCL Limited",
-      "capture_price": 324.25,
-      "capture_ret_1d": 7.474307882193454,
-      "capture_ret_5d": 7.0838880686141525,
-      "capture_vol_ratio": 360.0033344128195,
-      "capture_score": 28.969169458632145,
-      "captured_at": "2026-12-24"
-    },
-    {
-      "symbol": "GMDCLTD",
-      "name": "Gujarat Mineral Development Corporation Limited",
-      "capture_price": 461.8500061035156,
-      "capture_ret_1d": 7.456961196095957,
-      "capture_ret_5d": 6.490660157751327,
-      "capture_vol_ratio": 78.99396087045278,
-      "capture_score": 28.94835343531515,
-      "captured_at": "2026-12-24"
-    },
-    {
-      "symbol": "RKEC",
-      "name": "RKEC Projects Limited",
-      "capture_price": 18.719999313354492,
-      "capture_ret_1d": 4.932730679595587,
-      "capture_ret_5d": 11.296074036879645,
-      "capture_vol_ratio": 13.204689339032397,
-      "capture_score": 28.88635659250346,
-      "captured_at": "2026-12-24"
-    },
-    {
-      "symbol": "NETWORK18",
-      "name": "Network18 Media & Investments Limited",
-      "capture_price": 24.399999618530273,
-      "capture_ret_1d": 6.689981299310532,
-      "capture_ret_5d": 4.184455760221351,
-      "capture_vol_ratio": 10.146196570267728,
-      "capture_score": 28.02797755917264,
-      "captured_at": "2026-12-24"
-    },
-    {
-      "symbol": "MMTC",
-      "name": "MMTC Limited",
-      "capture_price": 51.33000183105469,
-      "capture_ret_1d": 6.251294497858018,
-      "capture_ret_5d": 2.783346500939432,
-      "capture_vol_ratio": 70.26103612956683,
-      "capture_score": 27.50155339742962,
-      "captured_at": "2026-12-24"
-    },
-    {
-      "symbol": "RML",
-      "name": "Rane (Madras) Limited",
-      "capture_price": 1139.9000244140625,
-      "capture_ret_1d": 6.096425773605252,
-      "capture_ret_5d": 3.1023923286491506,
-      "capture_vol_ratio": 109.7163429215855,
-      "capture_score": 27.315710928326304,
+      "symbol": "WALCHANNAG",
+      "name": "Walchandnagar Industries Limited",
+      "capture_price": 166.92999267578125,
+      "capture_ret_1d": 7.961452559394999,
+      "capture_ret_5d": -1.7654329013736092,
+      "capture_vol_ratio": 38.32282449040581,
+      "capture_score": 29.553743071274,
       "captured_at": "2026-12-24"
     }
   ]
