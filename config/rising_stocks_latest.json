@@ -1,5 +1,5 @@
 {
-  "saved_at": "24 Dec 2026 | 10:52 PM IST",
+  "saved_at": "25 Dec 2026 | 5:10 PM IST",
   "universe_size": 1200,
   "candidates": 30,
   "thresholds": {
@@ -232,19 +232,6 @@
       "filter_note": "10D strength + not extreme 1D"
     },
     {
-      "symbol": "MITTAL",
-      "name": "Mittal Life Style Limited",
-      "price": 0.8899999856948853,
-      "ret_1d": 0.0,
-      "ret_5d": 0.0,
-      "ret_10d": 20.270266787164704,
-      "score": 22.297293465881175,
-      "extended": false,
-      "still_raising": true,
-      "filter_label": "SKIP",
-      "filter_note": "Below min price filter"
-    },
-    {
       "symbol": "HCG",
       "name": "Healthcare Global Enterprises Limited",
       "price": 656.5499877929688,
@@ -397,6 +384,19 @@
       "score": 3.920492890279439,
       "extended": false,
       "still_raising": true,
+      "filter_label": "SKIP",
+      "filter_note": "Below min price filter"
+    },
+    {
+      "symbol": "ORTEL",
+      "name": "Ortel Communications Limited",
+      "price": 1.4700000286102295,
+      "ret_1d": 0.0,
+      "ret_5d": -9.81594890119386,
+      "ret_10d": 13.076929425347018,
+      "score": -0.3393009839090695,
+      "extended": false,
+      "still_raising": false,
       "filter_label": "SKIP",
       "filter_note": "Below min price filter"
     }
