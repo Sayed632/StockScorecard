@@ -1,6 +1,6 @@
 {
-  "saved_at": "24 Dec 2026 | 10:37 PM IST",
-  "captured_day": "2026-12-24",
+  "saved_at": "25 Dec 2026 | 4:40 PM IST",
+  "captured_day": "2026-12-25",
   "count": 15,
   "items": [
     {
@@ -9,9 +9,9 @@
       "capture_price": 250.38999938964844,
       "capture_ret_1d": 12.6563509304628,
       "capture_ret_5d": 8.888890068568656,
-      "capture_vol_ratio": 11.79380304408185,
+      "capture_vol_ratio": 11.793908055874676,
       "capture_score": 38.29873264055439,
-      "captured_at": "2026-12-24"
+      "captured_at": "2026-12-25"
     },
     {
       "symbol": "FINEORG",
@@ -19,9 +19,9 @@
       "capture_price": 7271.5,
       "capture_ret_1d": 10.024209411408691,
       "capture_ret_5d": 13.928711320015674,
-      "capture_vol_ratio": 8.884010498687664,
+      "capture_vol_ratio": 8.884047244094488,
       "capture_score": 36.904100255695916,
-      "captured_at": "2026-12-24"
+      "captured_at": "2026-12-25"
     },
     {
       "symbol": "BBL",
@@ -29,9 +29,9 @@
       "capture_price": 2815.0,
       "capture_ret_1d": 8.93962848297214,
       "capture_ret_5d": 15.057626405584767,
-      "capture_vol_ratio": 9.344159094891241,
+      "capture_vol_ratio": 9.344234186878927,
       "capture_score": 35.997723421521236,
-      "captured_at": "2026-12-24"
+      "captured_at": "2026-12-25"
     },
     {
       "symbol": "LINCOLN",
@@ -41,7 +41,7 @@
       "capture_ret_5d": 15.166370505418136,
       "capture_vol_ratio": 5.364270904832329,
       "capture_score": 32.72950955054086,
-      "captured_at": "2026-12-24"
+      "captured_at": "2026-12-25"
     },
     {
       "symbol": "TPLPLASTEH",
@@ -49,9 +49,9 @@
       "capture_price": 83.76000213623047,
       "capture_ret_1d": 7.71604917073998,
       "capture_ret_5d": 8.779223553546057,
-      "capture_vol_ratio": 8.52990683686681,
+      "capture_vol_ratio": 8.530214233488227,
       "capture_score": 32.3319872486291,
-      "captured_at": "2026-12-24"
+      "captured_at": "2026-12-25"
     },
     {
       "symbol": "TOTAL",
@@ -61,7 +61,7 @@
       "capture_ret_5d": 9.763975913480195,
       "capture_vol_ratio": 8.09641555800356,
       "capture_score": 31.84762881284515,
-      "captured_at": "2026-12-24"
+      "captured_at": "2026-12-25"
     },
     {
       "symbol": "INDOTECH",
@@ -69,9 +69,9 @@
       "capture_price": 2338.199951171875,
       "capture_ret_1d": 7.134018381300122,
       "capture_ret_5d": 8.672608526040193,
-      "capture_vol_ratio": 5.149657263550724,
+      "capture_vol_ratio": 5.150745727132546,
       "capture_score": 31.596235041674213,
-      "captured_at": "2026-12-24"
+      "captured_at": "2026-12-25"
     },
     {
       "symbol": "AEROFLEX",
@@ -79,9 +79,9 @@
       "capture_price": 531.0999755859375,
       "capture_ret_1d": 5.775735735889054,
       "capture_ret_5d": 11.70469280683788,
-      "capture_vol_ratio": 8.459465385119481,
+      "capture_vol_ratio": 8.459686524203804,
       "capture_score": 31.02752536546012,
-      "captured_at": "2026-12-24"
+      "captured_at": "2026-12-25"
     },
     {
       "symbol": "YESBANK",
@@ -89,9 +89,9 @@
       "capture_price": 19.690000534057617,
       "capture_ret_1d": 6.605312756135406,
       "capture_ret_5d": 11.054715411312799,
-      "capture_vol_ratio": 4.623305441636953,
-      "capture_score": 30.28874746786978,
-      "captured_at": "2026-12-24"
+      "capture_vol_ratio": 4.616424927152137,
+      "capture_score": 30.261225409930514,
+      "captured_at": "2026-12-25"
     },
     {
       "symbol": "NRAIL",
@@ -101,7 +101,7 @@
       "capture_ret_5d": 9.739532623493119,
       "capture_vol_ratio": 15.862344499302864,
       "capture_score": 30.203896798554595,
-      "captured_at": "2026-12-24"
+      "captured_at": "2026-12-25"
     },
     {
       "symbol": "VINATIORGA",
@@ -111,7 +111,7 @@
       "capture_ret_5d": 9.55097994255729,
       "capture_vol_ratio": 6.183040002800919,
       "capture_score": 30.131000662048145,
-      "captured_at": "2026-12-24"
+      "captured_at": "2026-12-25"
     },
     {
       "symbol": "SURANASOL",
@@ -119,9 +119,9 @@
       "capture_price": 22.649999618530273,
       "capture_ret_1d": 8.425085113951525,
       "capture_ret_5d": 7.549858465852255,
-      "capture_vol_ratio": 14.44964632134762,
+      "capture_vol_ratio": 14.467704928301483,
       "capture_score": 30.11010213674183,
-      "captured_at": "2026-12-24"
+      "captured_at": "2026-12-25"
     },
     {
       "symbol": "MANGLMCEM",
@@ -129,9 +129,9 @@
       "capture_price": 988.0,
       "capture_ret_1d": 5.764596069000194,
       "capture_ret_5d": 8.45820152154053,
-      "capture_vol_ratio": 6.0593714514067765,
+      "capture_vol_ratio": 6.0616093154652395,
       "capture_score": 29.87788581533942,
-      "captured_at": "2026-12-24"
+      "captured_at": "2026-12-25"
     },
     {
       "symbol": "PANACEABIO",
@@ -139,9 +139,9 @@
       "capture_price": 370.45001220703125,
       "capture_ret_1d": 8.002919010796283,
       "capture_ret_5d": 4.854238609289818,
-      "capture_vol_ratio": 38.348232257525055,
+      "capture_vol_ratio": 38.348917691287454,
       "capture_score": 29.60350281295554,
-      "captured_at": "2026-12-24"
+      "captured_at": "2026-12-25"
     },
     {
       "symbol": "WALCHANNAG",
@@ -149,9 +149,9 @@
       "capture_price": 166.92999267578125,
       "capture_ret_1d": 7.961452559394999,
       "capture_ret_5d": -1.7654329013736092,
-      "capture_vol_ratio": 38.32282449040581,
+      "capture_vol_ratio": 38.32591355887883,
       "capture_score": 29.553743071274,
-      "captured_at": "2026-12-24"
+      "captured_at": "2026-12-25"
     }
   ]
 }
