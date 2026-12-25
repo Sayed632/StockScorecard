@@ -1,7 +1,7 @@
 {
-  "saved_at": "24 Dec 2026 | 5:28 PM IST",
+  "saved_at": "25 Dec 2026 | 5:20 PM IST",
   "universe": 800,
-  "candidates": 32,
+  "candidates": 31,
   "items": [
     {
       "symbol": "GMDCLTD",
@@ -40,7 +40,7 @@
       "name": "JK Paper Limited",
       "price": 362.04998779296875,
       "ret_1d": 3.694685413716181,
-      "vol_ratio": 8.58,
+      "vol_ratio": 8.59,
       "score": 91.4
     },
     {
@@ -96,8 +96,8 @@
       "name": "Cineline India Limited",
       "price": 86.04000091552734,
       "ret_1d": 0.6551211237737053,
-      "vol_ratio": 4.72,
-      "score": 48.2
+      "vol_ratio": 4.79,
+      "score": 48.9
     },
     {
       "symbol": "AYMSYNTEX",
