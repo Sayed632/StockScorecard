@@ -1,8 +1,16 @@
 {
-  "saved_at": "24 Dec 2026 | 11:21 PM IST",
+  "saved_at": "25 Dec 2026 | 11:22 PM IST",
   "universe": 700,
-  "candidates": 24,
+  "candidates": 35,
   "items": [
+    {
+      "symbol": "DSKULKARNI",
+      "name": "DS Kulkarni Developers Limited",
+      "price": 74.52999877929688,
+      "ret_60": 209.4,
+      "r2": 0.999,
+      "score": 81.9
+    },
     {
       "symbol": "BAFNAPH",
       "name": "Bafna Pharmaceuticals Limited",
@@ -12,20 +20,36 @@
       "score": 76.2
     },
     {
-      "symbol": "FORCEMOT",
-      "name": "FORCE MOTORS LTD",
-      "price": 26525.0,
-      "ret_60": 52.5,
-      "r2": 0.895,
-      "score": 65.8
+      "symbol": "CHEMPLASTS",
+      "name": "Chemplast Sanmar Limited",
+      "price": 347.54998779296875,
+      "ret_60": 76.0,
+      "r2": 0.828,
+      "score": 71.8
     },
     {
-      "symbol": "ICIL",
-      "name": "Indo Count Industries Limited",
-      "price": 681.8499755859375,
-      "ret_60": 53.0,
-      "r2": 0.846,
-      "score": 63.5
+      "symbol": "DCMSRIND",
+      "name": "DCM Shriram Industries Limited",
+      "price": 65.36000061035156,
+      "ret_60": 64.6,
+      "r2": 0.827,
+      "score": 67.2
+    },
+    {
+      "symbol": "ATHERENERG",
+      "name": "Ather Energy Limited",
+      "price": 2160.60009765625,
+      "ret_60": 44.3,
+      "r2": 0.903,
+      "score": 62.9
+    },
+    {
+      "symbol": "ARIS",
+      "name": "Arisinfra Solutions Limited",
+      "price": 208.92999267578125,
+      "ret_60": 48.9,
+      "r2": 0.825,
+      "score": 60.8
     },
     {
       "symbol": "BSE",
@@ -36,20 +60,12 @@
       "score": 59.3
     },
     {
-      "symbol": "HMVL",
-      "name": "Hindustan Media Ventures Limited",
-      "price": 102.56999969482422,
-      "ret_60": 42.0,
-      "r2": 0.843,
-      "score": 59.0
-    },
-    {
-      "symbol": "GLENMARK",
-      "name": "Glenmark Pharmaceuticals Limited",
-      "price": 3292.800048828125,
-      "ret_60": 38.4,
-      "r2": 0.87,
-      "score": 58.8
+      "symbol": "ACUTAAS",
+      "name": "Acutaas Chemicals Limited",
+      "price": 4540.0,
+      "ret_60": 38.7,
+      "r2": 0.863,
+      "score": 58.6
     },
     {
       "symbol": "DIVISLAB",
@@ -60,12 +76,36 @@
       "score": 58.0
     },
     {
+      "symbol": "ANGELONE",
+      "name": "Angel One Limited",
+      "price": 375.6499938964844,
+      "ret_60": 31.1,
+      "r2": 0.878,
+      "score": 56.3
+    },
+    {
+      "symbol": "ARYAMAN",
+      "name": "Aryaman Financial Services Limited",
+      "price": 832.5499877929688,
+      "ret_60": 36.5,
+      "r2": 0.834,
+      "score": 56.3
+    },
+    {
       "symbol": "BANKBARODA",
       "name": "Bank of Baroda",
       "price": 294.5,
       "ret_60": 25.2,
       "r2": 0.893,
       "score": 54.7
+    },
+    {
+      "symbol": "AERONEU",
+      "name": "Aeroflex Neu Limited",
+      "price": 101.36000061035156,
+      "ret_60": 26.4,
+      "r2": 0.859,
+      "score": 53.5
     },
     {
       "symbol": "COFORGE",
@@ -82,46 +122,6 @@
       "ret_60": 36.2,
       "r2": 0.769,
       "score": 52.9
-    },
-    {
-      "symbol": "ICICIBANK",
-      "name": "ICICI Bank Limited",
-      "price": 1630.0,
-      "ret_60": 22.9,
-      "r2": 0.875,
-      "score": 52.9
-    },
-    {
-      "symbol": "BEARDSELL",
-      "name": "Beardsell Limited",
-      "price": 30.40999984741211,
-      "ret_60": 24.3,
-      "r2": 0.804,
-      "score": 49.9
-    },
-    {
-      "symbol": "EICHERMOT",
-      "name": "Eicher Motors Limited",
-      "price": 8335.0,
-      "ret_60": 13.2,
-      "r2": 0.89,
-      "score": 49.8
-    },
-    {
-      "symbol": "INDHOTEL",
-      "name": "The Indian Hotels Company Limited",
-      "price": 880.0,
-      "ret_60": 21.1,
-      "r2": 0.825,
-      "score": 49.7
-    },
-    {
-      "symbol": "AARTIDRUGS",
-      "name": "Aarti Drugs Limited",
-      "price": 539.5,
-      "ret_60": 26.2,
-      "r2": 0.774,
-      "score": 49.2
     }
   ]
 }
