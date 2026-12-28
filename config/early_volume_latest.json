@@ -1,127 +1,127 @@
 {
-  "saved_at": "25 Dec 2026 | 5:20 PM IST",
+  "saved_at": "28 Dec 2026 | 7:15 PM IST",
   "universe": 800,
-  "candidates": 31,
+  "candidates": 22,
   "items": [
     {
-      "symbol": "GMDCLTD",
-      "name": "Gujarat Mineral Development Corporation Limited",
-      "price": 461.8500061035156,
-      "ret_1d": 7.456961196095957,
-      "vol_ratio": 70.47,
-      "score": 715.9
+      "symbol": "INDOWIND",
+      "name": "Indowind Energy Limited",
+      "price": 8.279999732971191,
+      "ret_1d": 6.017923093919775,
+      "vol_ratio": 38.21,
+      "score": 391.1
     },
     {
-      "symbol": "CLEDUCATE",
-      "name": "CL Educate Limited",
-      "price": 46.970001220703125,
-      "ret_1d": 3.4809470198297054,
-      "vol_ratio": 16.8,
-      "score": 173.2
+      "symbol": "GREENPLY",
+      "name": "Greenply Industries Limited",
+      "price": 253.4499969482422,
+      "ret_1d": 0.27695230395339276,
+      "vol_ratio": 31.37,
+      "score": 314.2
     },
     {
-      "symbol": "BFUTILITIE",
-      "name": "BF Utilities Limited",
-      "price": 430.04998779296875,
-      "ret_1d": 2.30759641931928,
-      "vol_ratio": 14.61,
-      "score": 149.6
+      "symbol": "IMAGICAA",
+      "name": "Imagicaaworld Entertainment Limited",
+      "price": 40.220001220703125,
+      "ret_1d": 5.9815557631831995,
+      "vol_ratio": 27.18,
+      "score": 280.8
     },
     {
-      "symbol": "EMAMIPAP",
-      "name": "Emami Paper Mills Limited",
-      "price": 112.45999908447266,
-      "ret_1d": 5.092979010788157,
-      "vol_ratio": 12.42,
-      "score": 131.8
+      "symbol": "BASF",
+      "name": "BASF India Limited",
+      "price": 2841.699951171875,
+      "ret_1d": -1.8207556989343843,
+      "vol_ratio": 11.61,
+      "score": 116.1
     },
     {
-      "symbol": "JKPAPER",
-      "name": "JK Paper Limited",
-      "price": 362.04998779296875,
-      "ret_1d": 3.694685413716181,
-      "vol_ratio": 8.59,
-      "score": 91.4
+      "symbol": "FMGOETZE",
+      "name": "Federal-Mogul Goetze (India) Limited.",
+      "price": 423.6000061035156,
+      "ret_1d": 4.877448008102769,
+      "vol_ratio": 9.16,
+      "score": 98.9
     },
     {
-      "symbol": "ATGL",
-      "name": "Adani Total Gas Limited",
-      "price": 490.8500061035156,
-      "ret_1d": -0.33502414141814985,
-      "vol_ratio": 8.41,
-      "score": 84.1
+      "symbol": "GABRIEL",
+      "name": "Gabriel India Limited",
+      "price": 1457.9000244140625,
+      "ret_1d": 3.170338235236958,
+      "vol_ratio": 7.72,
+      "score": 82.0
     },
     {
-      "symbol": "BLUEDART",
-      "name": "Blue Dart Express Limited",
-      "price": 4545.10009765625,
-      "ret_1d": 2.9467745788505084,
-      "vol_ratio": 6.12,
-      "score": 65.6
+      "symbol": "CORDSCABLE",
+      "name": "Cords Cable Industries Limited",
+      "price": 300.29998779296875,
+      "ret_1d": 5.758047150220413,
+      "vol_ratio": 7.02,
+      "score": 78.8
     },
     {
-      "symbol": "INDOTECH",
-      "name": "Indo Tech Transformers Limited",
-      "price": 2338.199951171875,
-      "ret_1d": 7.134018381300122,
-      "vol_ratio": 5.29,
-      "score": 63.6
+      "symbol": "INDBANK",
+      "name": "Indbank Merchant Banking Services Limited",
+      "price": 26.770000457763672,
+      "ret_1d": 3.5589944399128104,
+      "vol_ratio": 5.49,
+      "score": 60.2
     },
     {
-      "symbol": "GRPLTD",
-      "name": "GRP Limited",
-      "price": 1808.800048828125,
-      "ret_1d": 1.1463400682359515,
-      "vol_ratio": 5.88,
-      "score": 60.5
-    },
-    {
-      "symbol": "JBMA",
-      "name": "JBM Auto Limited",
-      "price": 480.45001220703125,
-      "ret_1d": -2.436795553363713,
+      "symbol": "EDUCOMP",
+      "name": "Educomp Solutions Limited",
+      "price": 0.9200000166893005,
+      "ret_1d": 2.222226784553172,
       "vol_ratio": 5.44,
-      "score": 54.4
-    },
-    {
-      "symbol": "AUSOMENT",
-      "name": "Ausom Enterprise Limited",
-      "price": 131.50999450683594,
-      "ret_1d": 3.4290152800899865,
-      "vol_ratio": 4.52,
-      "score": 50.4
-    },
-    {
-      "symbol": "CINELINE",
-      "name": "Cineline India Limited",
-      "price": 86.04000091552734,
-      "ret_1d": 0.6551211237737053,
-      "vol_ratio": 4.79,
-      "score": 48.9
-    },
-    {
-      "symbol": "AYMSYNTEX",
-      "name": "AYM Syntex Limited",
-      "price": 235.5500030517578,
-      "ret_1d": 0.40494327516045203,
-      "vol_ratio": 4.39,
-      "score": 44.5
+      "score": 57.8
     },
     {
       "symbol": "GMBREW",
       "name": "GM Breweries Limited",
-      "price": 858.2000122070312,
-      "ret_1d": -1.0321180828056664,
-      "vol_ratio": 4.38,
-      "score": 43.8
+      "price": 885.2000122070312,
+      "ret_1d": 3.146119740847375,
+      "vol_ratio": 4.74,
+      "score": 52.2
     },
     {
-      "symbol": "ENGINERSIN",
-      "name": "Engineers India Limited",
-      "price": 333.6499938964844,
-      "ret_1d": 2.7563847714753287,
-      "vol_ratio": 3.8,
-      "score": 42.1
+      "symbol": "FINEORG",
+      "name": "Fine Organic Industries Limited",
+      "price": 7624.5,
+      "ret_1d": 4.854569208553938,
+      "vol_ratio": 4.45,
+      "score": 51.7
+    },
+    {
+      "symbol": "INOXWIND",
+      "name": "Inox Wind Limited",
+      "price": 53.900001525878906,
+      "ret_1d": 2.0253637284472825,
+      "vol_ratio": 4.82,
+      "score": 51.2
+    },
+    {
+      "symbol": "FOSECOIND",
+      "name": "Foseco India Limited",
+      "price": 6051.0,
+      "ret_1d": -0.34584980237154506,
+      "vol_ratio": 4.9,
+      "score": 49.0
+    },
+    {
+      "symbol": "DAMODARIND",
+      "name": "Damodar Industries Limited",
+      "price": 24.649999618530273,
+      "ret_1d": 2.836880787046714,
+      "vol_ratio": 4.22,
+      "score": 46.5
+    },
+    {
+      "symbol": "ALKALI",
+      "name": "Alkali Metals Limited",
+      "price": 69.88999938964844,
+      "ret_1d": -2.9575081264920144,
+      "vol_ratio": 3.94,
+      "score": 39.4
     }
   ]
 }
