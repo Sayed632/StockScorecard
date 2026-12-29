@@ -1,18 +1,8 @@
 {
-  "saved_at": "29 Dec 2026 | 7:18 PM IST",
+  "saved_at": "29 Dec 2026 | 11:18 PM IST",
   "captured_day": "2026-12-29",
   "count": 15,
   "items": [
-    {
-      "symbol": "TIJARIA",
-      "name": "Tijaria Polypipes Limited",
-      "capture_price": 6.239999771118164,
-      "capture_ret_1d": 19.999999999999996,
-      "capture_ret_5d": 33.90557887214296,
-      "capture_vol_ratio": 28.01736599615521,
-      "capture_score": 55.866952605250034,
-      "captured_at": "2026-12-29"
-    },
     {
       "symbol": "MASKINVEST",
       "name": "Mask Investments Limited",
@@ -74,16 +64,6 @@
       "captured_at": "2026-12-29"
     },
     {
-      "symbol": "VADILALIND",
-      "name": "Vadilal Industries Limited",
-      "capture_price": 8182.5,
-      "capture_ret_1d": 4.182582123758594,
-      "capture_ret_5d": 13.150798589504253,
-      "capture_vol_ratio": 4.237442979441354,
-      "capture_score": 25.7351335478505,
-      "captured_at": "2026-12-29"
-    },
-    {
       "symbol": "DCMFINSERV",
       "name": "DCM Financial Services Limited",
       "capture_price": 4.289999961853027,
@@ -114,16 +94,6 @@
       "captured_at": "2026-12-29"
     },
     {
-      "symbol": "VINDHYATEL",
-      "name": "Vindhya Telelinks Limited",
-      "capture_price": 2256.300048828125,
-      "capture_ret_1d": 4.744438351916558,
-      "capture_ret_5d": 1.2156871635495836,
-      "capture_vol_ratio": 5.183499367818487,
-      "capture_score": 24.744438351916557,
-      "captured_at": "2026-12-29"
-    },
-    {
       "symbol": "ALMONDZ",
       "name": "Almondz Global Securities Limited",
       "capture_price": 13.289999961853027,
@@ -134,16 +104,6 @@
       "captured_at": "2026-12-29"
     },
     {
-      "symbol": "SEDEMAC",
-      "name": "Sedemac Mechatronics",
-      "capture_price": 3817.60009765625,
-      "capture_ret_1d": 6.980526766323392,
-      "capture_ret_5d": 2.9141420044817457,
-      "capture_vol_ratio": 3.9112739020531935,
-      "capture_score": 24.021727727800844,
-      "captured_at": "2026-12-29"
-    },
-    {
       "symbol": "BALAJITELE",
       "name": "Balaji Telefilms Limited",
       "capture_price": 89.87000274658203,
@@ -151,6 +111,46 @@
       "capture_ret_5d": 1.98592821771999,
       "capture_vol_ratio": 15.417256991832934,
       "capture_score": 23.64433594219151,
+      "captured_at": "2026-12-29"
+    },
+    {
+      "symbol": "LAOPALA",
+      "name": "La Opala RG Limited",
+      "capture_price": 150.5,
+      "capture_ret_1d": 3.422206969025976,
+      "capture_ret_5d": 2.353105870410488,
+      "capture_vol_ratio": 16.063018109189528,
+      "capture_score": 23.422206969025975,
+      "captured_at": "2026-12-29"
+    },
+    {
+      "symbol": "REPRO",
+      "name": "Repro India Limited",
+      "capture_price": 289.75,
+      "capture_ret_1d": 3.5376071754747107,
+      "capture_ret_5d": 2.5663716814159354,
+      "capture_vol_ratio": 4.198619046732799,
+      "capture_score": 20.332083362405907,
+      "captured_at": "2026-12-29"
+    },
+    {
+      "symbol": "ALANKIT",
+      "name": "Alankit Limited",
+      "capture_price": 7.300000190734863,
+      "capture_ret_1d": 5.0359768500013,
+      "capture_ret_5d": 4.136946539005826,
+      "capture_vol_ratio": 3.501806658777208,
+      "capture_score": 20.050398855110394,
+      "captured_at": "2026-12-29"
+    },
+    {
+      "symbol": "EIMCOELECO",
+      "name": "Eimco Elecon (India) Limited",
+      "capture_price": 2976.199951171875,
+      "capture_ret_1d": 3.08613662505004,
+      "capture_ret_5d": 9.198310444757851,
+      "capture_vol_ratio": 3.334067818578821,
+      "capture_score": 19.641816555030573,
       "captured_at": "2026-12-29"
     }
   ]
