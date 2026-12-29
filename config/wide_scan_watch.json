@@ -1,8 +1,78 @@
 {
-  "saved_at": "29 Dec 2026 | 5:20 PM IST",
+  "saved_at": "29 Dec 2026 | 7:18 PM IST",
   "captured_day": "2026-12-29",
-  "count": 1,
+  "count": 15,
   "items": [
+    {
+      "symbol": "TIJARIA",
+      "name": "Tijaria Polypipes Limited",
+      "capture_price": 6.239999771118164,
+      "capture_ret_1d": 19.999999999999996,
+      "capture_ret_5d": 33.90557887214296,
+      "capture_vol_ratio": 28.01736599615521,
+      "capture_score": 55.866952605250034,
+      "captured_at": "2026-12-29"
+    },
+    {
+      "symbol": "MASKINVEST",
+      "name": "Mask Investments Limited",
+      "capture_price": 167.07000732421875,
+      "capture_ret_1d": 19.99569952667395,
+      "capture_ret_5d": 28.91203661732442,
+      "capture_vol_ratio": 101.0697247706422,
+      "capture_score": 54.114052248072284,
+      "captured_at": "2026-12-29"
+    },
+    {
+      "symbol": "NRAIL",
+      "name": "N R Agarwal Industries Limited",
+      "capture_price": 764.5,
+      "capture_ret_1d": 8.516678495386799,
+      "capture_ret_5d": 13.70566338367989,
+      "capture_vol_ratio": 8.383394496628291,
+      "capture_score": 35.01699637875212,
+      "captured_at": "2026-12-29"
+    },
+    {
+      "symbol": "ASIANHOTNR",
+      "name": "Asian Hotels (North) Limited",
+      "capture_price": 321.75,
+      "capture_ret_1d": 9.215883684314829,
+      "capture_ret_5d": 9.662578968395575,
+      "capture_vol_ratio": 3.5359556240025087,
+      "capture_score": 28.584785556126278,
+      "captured_at": "2026-12-29"
+    },
+    {
+      "symbol": "PREMEXPLN",
+      "name": "Premier Explosives Limited",
+      "capture_price": 574.5499877929688,
+      "capture_ret_1d": 6.724252595652369,
+      "capture_ret_5d": 4.406687359245076,
+      "capture_vol_ratio": 245.29860432349892,
+      "capture_score": 28.06910311478284,
+      "captured_at": "2026-12-29"
+    },
+    {
+      "symbol": "EMAMILTD",
+      "name": "Emami Limited",
+      "capture_price": 432.79998779296875,
+      "capture_ret_1d": 6.286830751105632,
+      "capture_ret_5d": 5.922658181097096,
+      "capture_vol_ratio": 41.85496691454409,
+      "capture_score": 27.544196901326757,
+      "captured_at": "2026-12-29"
+    },
+    {
+      "symbol": "HUDCO",
+      "name": "Housing & Urban Development Corporation Limited",
+      "capture_price": 153.9600067138672,
+      "capture_ret_1d": 5.632937711058106,
+      "capture_ret_5d": 2.1090383076770136,
+      "capture_vol_ratio": 12.112598141166135,
+      "capture_score": 26.75952525326973,
+      "captured_at": "2026-12-29"
+    },
     {
       "symbol": "VADILALIND",
       "name": "Vadilal Industries Limited",
@@ -11,6 +81,76 @@
       "capture_ret_5d": 13.150798589504253,
       "capture_vol_ratio": 4.237442979441354,
       "capture_score": 25.7351335478505,
+      "captured_at": "2026-12-29"
+    },
+    {
+      "symbol": "DCMFINSERV",
+      "name": "DCM Financial Services Limited",
+      "capture_price": 4.289999961853027,
+      "capture_ret_1d": 6.716417467849967,
+      "capture_ret_5d": 5.6650251801734,
+      "capture_vol_ratio": 4.338159568667837,
+      "capture_score": 25.41233923609131,
+      "captured_at": "2026-12-29"
+    },
+    {
+      "symbol": "RAJTV",
+      "name": "Raj Television Network Limited",
+      "capture_price": 8.609999656677246,
+      "capture_ret_1d": 4.99999825547377,
+      "capture_ret_5d": 2.9904307448185286,
+      "capture_vol_ratio": 5.64673756405434,
+      "capture_score": 24.99999825547377,
+      "captured_at": "2026-12-29"
+    },
+    {
+      "symbol": "BHAGYANGR",
+      "name": "Bhagyanagar India Limited",
+      "capture_price": 53.20000076293945,
+      "capture_ret_1d": 4.993097859523377,
+      "capture_ret_5d": -6.09002766109975,
+      "capture_vol_ratio": 9.983525362451156,
+      "capture_score": 24.993097859523377,
+      "captured_at": "2026-12-29"
+    },
+    {
+      "symbol": "VINDHYATEL",
+      "name": "Vindhya Telelinks Limited",
+      "capture_price": 2256.300048828125,
+      "capture_ret_1d": 4.744438351916558,
+      "capture_ret_5d": 1.2156871635495836,
+      "capture_vol_ratio": 5.183499367818487,
+      "capture_score": 24.744438351916557,
+      "captured_at": "2026-12-29"
+    },
+    {
+      "symbol": "ALMONDZ",
+      "name": "Almondz Global Securities Limited",
+      "capture_price": 13.289999961853027,
+      "capture_ret_1d": 7.437349109177971,
+      "capture_ret_5d": -17.402114134128933,
+      "capture_vol_ratio": 3.816041150882076,
+      "capture_score": 24.18898353454187,
+      "captured_at": "2026-12-29"
+    },
+    {
+      "symbol": "SEDEMAC",
+      "name": "Sedemac Mechatronics",
+      "capture_price": 3817.60009765625,
+      "capture_ret_1d": 6.980526766323392,
+      "capture_ret_5d": 2.9141420044817457,
+      "capture_vol_ratio": 3.9112739020531935,
+      "capture_score": 24.021727727800844,
+      "captured_at": "2026-12-29"
+    },
+    {
+      "symbol": "BALAJITELE",
+      "name": "Balaji Telefilms Limited",
+      "capture_price": 89.87000274658203,
+      "capture_ret_1d": 3.6443359421915122,
+      "capture_ret_5d": 1.98592821771999,
+      "capture_vol_ratio": 15.417256991832934,
+      "capture_score": 23.64433594219151,
       "captured_at": "2026-12-29"
     }
   ]
