@@ -1,71 +1,95 @@
 {
-  "saved_at": "28 Dec 2026 | 7:15 PM IST",
+  "saved_at": "29 Dec 2026 | 6:38 PM IST",
   "universe": 800,
-  "candidates": 22,
+  "candidates": 37,
   "items": [
     {
-      "symbol": "INDOWIND",
-      "name": "Indowind Energy Limited",
-      "price": 8.279999732971191,
-      "ret_1d": 6.017923093919775,
-      "vol_ratio": 38.21,
-      "score": 391.1
+      "symbol": "EMAMILTD",
+      "name": "Emami Limited",
+      "price": 432.79998779296875,
+      "ret_1d": 6.286830751105632,
+      "vol_ratio": 46.02,
+      "score": 469.6
     },
     {
-      "symbol": "GREENPLY",
-      "name": "Greenply Industries Limited",
-      "price": 253.4499969482422,
-      "ret_1d": 0.27695230395339276,
-      "vol_ratio": 31.37,
-      "score": 314.2
+      "symbol": "DAMODARIND",
+      "name": "Damodar Industries Limited",
+      "price": 24.209999084472656,
+      "ret_1d": -1.7849920521980533,
+      "vol_ratio": 16.56,
+      "score": 165.6
     },
     {
-      "symbol": "IMAGICAA",
-      "name": "Imagicaaworld Entertainment Limited",
-      "price": 40.220001220703125,
-      "ret_1d": 5.9815557631831995,
-      "vol_ratio": 27.18,
-      "score": 280.8
+      "symbol": "HUDCO",
+      "name": "Housing & Urban Development Corporation Limited",
+      "price": 153.9600067138672,
+      "ret_1d": 5.632937711058106,
+      "vol_ratio": 15.34,
+      "score": 161.9
     },
     {
-      "symbol": "BASF",
-      "name": "BASF India Limited",
-      "price": 2841.699951171875,
-      "ret_1d": -1.8207556989343843,
-      "vol_ratio": 11.61,
-      "score": 116.1
+      "symbol": "BALAJITELE",
+      "name": "Balaji Telefilms Limited",
+      "price": 89.87000274658203,
+      "ret_1d": 3.6443359421915122,
+      "vol_ratio": 15.12,
+      "score": 156.6
     },
     {
-      "symbol": "FMGOETZE",
-      "name": "Federal-Mogul Goetze (India) Limited.",
-      "price": 423.6000061035156,
-      "ret_1d": 4.877448008102769,
-      "vol_ratio": 9.16,
-      "score": 98.9
+      "symbol": "HSCL",
+      "name": "Himadri Speciality Chemical Limited",
+      "price": 556.0,
+      "ret_1d": 1.5432403242471082,
+      "vol_ratio": 13.12,
+      "score": 133.5
     },
     {
-      "symbol": "GABRIEL",
-      "name": "Gabriel India Limited",
-      "price": 1457.9000244140625,
-      "ret_1d": 3.170338235236958,
-      "vol_ratio": 7.72,
-      "score": 82.0
+      "symbol": "JYOTHYLAB",
+      "name": "Jyothy Labs Limited",
+      "price": 198.5,
+      "ret_1d": -0.48628927395948374,
+      "vol_ratio": 10.22,
+      "score": 102.2
     },
     {
-      "symbol": "CORDSCABLE",
-      "name": "Cords Cable Industries Limited",
-      "price": 300.29998779296875,
-      "ret_1d": 5.758047150220413,
-      "vol_ratio": 7.02,
-      "score": 78.8
+      "symbol": "GKWLIMITED",
+      "name": "GKW Limited",
+      "price": 1650.0,
+      "ret_1d": -0.2840364604196899,
+      "vol_ratio": 9.46,
+      "score": 94.6
     },
     {
-      "symbol": "INDBANK",
-      "name": "Indbank Merchant Banking Services Limited",
-      "price": 26.770000457763672,
-      "ret_1d": 3.5589944399128104,
-      "vol_ratio": 5.49,
-      "score": 60.2
+      "symbol": "GLAXO",
+      "name": "GlaxoSmithKline Pharmaceuticals Limited",
+      "price": 2895.300048828125,
+      "ret_1d": 2.9769507847736687,
+      "vol_ratio": 8.52,
+      "score": 89.6
+    },
+    {
+      "symbol": "BHAGYANGR",
+      "name": "Bhagyanagar India Limited",
+      "price": 53.20000076293945,
+      "ret_1d": 4.993097859523377,
+      "vol_ratio": 7.96,
+      "score": 87.1
+    },
+    {
+      "symbol": "DICIND",
+      "name": "DIC India Limited",
+      "price": 454.95001220703125,
+      "ret_1d": -1.2802416878256784,
+      "vol_ratio": 6.19,
+      "score": 61.9
+    },
+    {
+      "symbol": "FOSECOIND",
+      "name": "Foseco India Limited",
+      "price": 6008.0,
+      "ret_1d": -0.7106263427532622,
+      "vol_ratio": 5.88,
+      "score": 58.8
     },
     {
       "symbol": "EDUCOMP",
@@ -76,52 +100,28 @@
       "score": 57.8
     },
     {
-      "symbol": "GMBREW",
-      "name": "GM Breweries Limited",
-      "price": 885.2000122070312,
-      "ret_1d": 3.146119740847375,
-      "vol_ratio": 4.74,
-      "score": 52.2
+      "symbol": "HUBTOWN",
+      "name": "Hubtown Limited",
+      "price": 141.89999389648438,
+      "ret_1d": -1.1356544950013703,
+      "vol_ratio": 5.07,
+      "score": 50.7
     },
     {
-      "symbol": "FINEORG",
-      "name": "Fine Organic Industries Limited",
-      "price": 7624.5,
-      "ret_1d": 4.854569208553938,
-      "vol_ratio": 4.45,
-      "score": 51.7
+      "symbol": "ALANKIT",
+      "name": "Alankit Limited",
+      "price": 7.300000190734863,
+      "ret_1d": 5.0359768500013,
+      "vol_ratio": 3.96,
+      "score": 47.2
     },
     {
-      "symbol": "INOXWIND",
-      "name": "Inox Wind Limited",
-      "price": 53.900001525878906,
-      "ret_1d": 2.0253637284472825,
-      "vol_ratio": 4.82,
-      "score": 51.2
-    },
-    {
-      "symbol": "FOSECOIND",
-      "name": "Foseco India Limited",
-      "price": 6051.0,
-      "ret_1d": -0.34584980237154506,
-      "vol_ratio": 4.9,
-      "score": 49.0
-    },
-    {
-      "symbol": "DAMODARIND",
-      "name": "Damodar Industries Limited",
-      "price": 24.649999618530273,
-      "ret_1d": 2.836880787046714,
-      "vol_ratio": 4.22,
-      "score": 46.5
-    },
-    {
-      "symbol": "ALKALI",
-      "name": "Alkali Metals Limited",
-      "price": 69.88999938964844,
-      "ret_1d": -2.9575081264920144,
-      "vol_ratio": 3.94,
-      "score": 39.4
+      "symbol": "DCMFINSERV",
+      "name": "DCM Financial Services Limited",
+      "price": 4.289999961853027,
+      "ret_1d": 6.716417467849967,
+      "vol_ratio": 3.67,
+      "score": 46.8
     }
   ]
 }
