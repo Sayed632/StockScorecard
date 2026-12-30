@@ -1,5 +1,5 @@
 {
-  "saved_at": "30 Dec 2026 | 5:31 PM IST",
+  "saved_at": "30 Dec 2026 | 11:18 PM IST",
   "universe_size": 1200,
   "candidates": 25,
   "thresholds": {
@@ -19,7 +19,7 @@
       "ret_10d": 933.7078603526104,
       "score": 1033.006594088232,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "SKIP",
       "filter_note": "Below min price filter"
     },
@@ -71,7 +71,7 @@
       "ret_10d": 11.720932361691494,
       "score": 39.15918691836509,
       "extended": true,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "WAIT",
       "filter_note": "EXTENDED \u2013 spike chase risk"
     },
@@ -162,7 +162,7 @@
       "ret_10d": 7.354984551147492,
       "score": 28.93630180188529,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -175,7 +175,7 @@
       "ret_10d": 9.22330400476097,
       "score": 28.56429130771883,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "SKIP",
       "filter_note": "Below min price filter"
     },
@@ -188,7 +188,7 @@
       "ret_10d": 16.243404636075766,
       "score": 27.821579059069666,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "10D strength + not extreme 1D"
     },
@@ -201,7 +201,7 @@
       "ret_10d": 5.376344159530921,
       "score": 26.25906856005755,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "SKIP",
       "filter_note": "Below min price filter"
     },
@@ -227,7 +227,7 @@
       "ret_10d": 12.791913586538017,
       "score": 24.951671969369503,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "10D strength + not extreme 1D"
     },
@@ -266,7 +266,7 @@
       "ret_10d": 5.058970510588678,
       "score": 18.805782648733825,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -279,7 +279,7 @@
       "ret_10d": 12.36029617780443,
       "score": 17.761709643749835,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "10D strength + not extreme 1D"
     },
