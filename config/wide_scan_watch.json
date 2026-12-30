@@ -1,5 +1,5 @@
 {
-  "saved_at": "30 Dec 2026 | 4:56 PM IST",
+  "saved_at": "30 Dec 2026 | 6:30 PM IST",
   "captured_day": "2026-12-30",
   "count": 15,
   "items": [
@@ -16,21 +16,11 @@
     {
       "symbol": "HBSL",
       "name": "HB Stockholdings Limited",
-      "capture_price": 49.939998626708984,
-      "capture_ret_1d": 19.990389015724674,
-      "capture_ret_5d": 19.103263208286837,
-      "capture_vol_ratio": 50.54993625159371,
-      "capture_score": 50.67460894177,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "PEARLPOLY",
-      "name": "Pearl Polymers Limited",
-      "capture_price": 14.779999732971191,
-      "capture_ret_1d": 15.64945259615451,
-      "capture_ret_5d": 13.517659088545209,
-      "capture_vol_ratio": 4.5,
-      "capture_score": 41.51052379637623,
+      "capture_price": 48.040000915527344,
+      "capture_ret_1d": 19.980019523170476,
+      "capture_ret_5d": 15.010774213669631,
+      "capture_vol_ratio": 8.448863124380502,
+      "capture_score": 49.22979440258894,
       "captured_at": "2026-12-30"
     },
     {
@@ -41,6 +31,16 @@
       "capture_ret_5d": 3.67069346617821,
       "capture_vol_ratio": 3.4192761544748675,
       "capture_score": 37.67340642857704,
+      "captured_at": "2026-12-30"
+    },
+    {
+      "symbol": "TIJARIA",
+      "name": "Tijaria Polypipes Limited",
+      "capture_price": 6.860000133514404,
+      "capture_ret_1d": 9.935903607976272,
+      "capture_ret_5d": 51.76991509872164,
+      "capture_vol_ratio": 2.553165951222843,
+      "capture_score": 36.135748134462894,
       "captured_at": "2026-12-30"
     },
     {
@@ -64,6 +64,46 @@
       "captured_at": "2026-12-30"
     },
     {
+      "symbol": "RAJTV",
+      "name": "Raj Television Network Limited",
+      "capture_price": 9.0,
+      "capture_ret_1d": 4.52962089284521,
+      "capture_ret_5d": 11.524167786180307,
+      "capture_vol_ratio": 7.8049664125594385,
+      "capture_score": 28.563079618008317,
+      "captured_at": "2026-12-30"
+    },
+    {
+      "symbol": "FLUOROCHEM",
+      "name": "Gujarat Fluorochemicals Limited",
+      "capture_price": 5605.5,
+      "capture_ret_1d": 6.688108254741909,
+      "capture_ret_5d": 2.555896672115443,
+      "capture_vol_ratio": 11.713445396191581,
+      "capture_score": 28.02572990569029,
+      "captured_at": "2026-12-30"
+    },
+    {
+      "symbol": "SUMICHEM",
+      "name": "Sumitomo Chemical India Limited",
+      "capture_price": 354.70001220703125,
+      "capture_ret_1d": 6.2453214684233815,
+      "capture_ret_5d": -0.6164140451319855,
+      "capture_vol_ratio": 37.04865066557608,
+      "capture_score": 27.49438576210806,
+      "captured_at": "2026-12-30"
+    },
+    {
+      "symbol": "AYMSYNTEX",
+      "name": "AYM Syntex Limited",
+      "capture_price": 250.75,
+      "capture_ret_1d": 6.160035241213868,
+      "capture_ret_5d": 7.295679621054463,
+      "capture_vol_ratio": 6.409170294007146,
+      "capture_score": 27.39204228945664,
+      "captured_at": "2026-12-30"
+    },
+    {
       "symbol": "KANORICHEM",
       "name": "Kanoria Chemicals & Industries Limited",
       "capture_price": 159.67999267578125,
@@ -71,6 +111,16 @@
       "capture_ret_5d": 28.020515015006463,
       "capture_vol_ratio": 2.910808427815156,
       "capture_score": 26.378788497308616,
+      "captured_at": "2026-12-30"
+    },
+    {
+      "symbol": "TARMAT",
+      "name": "Tarmat Limited",
+      "capture_price": 52.45000076293945,
+      "capture_ret_1d": 4.711520469479646,
+      "capture_ret_5d": -1.3170286789147556,
+      "capture_vol_ratio": 6.133580148088853,
+      "capture_score": 24.711520469479645,
       "captured_at": "2026-12-30"
     },
     {
@@ -84,6 +134,16 @@
       "captured_at": "2026-12-30"
     },
     {
+      "symbol": "INSECTICID",
+      "name": "Insecticides (India) Limited",
+      "capture_price": 540.9500122070312,
+      "capture_ret_1d": 4.299621467898684,
+      "capture_ret_5d": 2.0949395361996137,
+      "capture_vol_ratio": 5.800299800133245,
+      "capture_score": 24.299621467898685,
+      "captured_at": "2026-12-30"
+    },
+    {
       "symbol": "ASHOKA",
       "name": "Ashoka Buildcon Limited",
       "capture_price": 105.30999755859375,
@@ -91,66 +151,6 @@
       "capture_ret_5d": 3.5598338384083883,
       "capture_vol_ratio": 43.00602745664067,
       "capture_score": 23.488596057231554,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "KIRLOSBROS",
-      "name": "Kirloskar Brothers Limited",
-      "capture_price": 1660.0999755859375,
-      "capture_ret_1d": 3.2015417618815434,
-      "capture_ret_5d": 2.097169470229865,
-      "capture_vol_ratio": 14.012593174134599,
-      "capture_score": 23.201541761881543,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "AEQUS",
-      "name": "Aequs Ltd",
-      "capture_price": 239.94000244140625,
-      "capture_ret_1d": 4.240164252404166,
-      "capture_ret_5d": -1.6195813514811253,
-      "capture_vol_ratio": 3.059871969580763,
-      "capture_score": 16.479652130727217,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "KAKATCEM",
-      "name": "Kakatiya Cement Sugar & Industries Limited",
-      "capture_price": 92.41000366210938,
-      "capture_ret_1d": 4.880266737000372,
-      "capture_ret_5d": 2.438759117574807,
-      "capture_vol_ratio": 2.5592837273991655,
-      "capture_score": 15.117401646597035,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "RUBICON",
-      "name": "Rubicon Research",
-      "capture_price": 2145.800048828125,
-      "capture_ret_1d": 3.094078481115403,
-      "capture_ret_5d": 2.5276004086547177,
-      "capture_vol_ratio": 2.866087425992692,
-      "capture_score": 14.558428185086171,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "SHADOWFAX",
-      "name": "Shadowfax Technologies",
-      "capture_price": 335.1000061035156,
-      "capture_ret_1d": 3.9875891709901135,
-      "capture_ret_5d": 5.8935039270224365,
-      "capture_vol_ratio": 1.6005408945989645,
-      "capture_score": 10.389752749385972,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "ECLERX",
-      "name": "eClerx Services Limited",
-      "capture_price": 1649.800048828125,
-      "capture_ret_1d": 3.3644554892292344,
-      "capture_ret_5d": 2.752869576125727,
-      "capture_vol_ratio": 1.7423325997264176,
-      "capture_score": 10.333785888134905,
       "captured_at": "2026-12-30"
     }
   ]
