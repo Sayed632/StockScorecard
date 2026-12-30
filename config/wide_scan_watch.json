@@ -1,5 +1,5 @@
 {
-  "saved_at": "30 Dec 2026 | 6:30 PM IST",
+  "saved_at": "30 Dec 2026 | 11:02 PM IST",
   "captured_day": "2026-12-30",
   "count": 15,
   "items": [
@@ -144,13 +144,13 @@
       "captured_at": "2026-12-30"
     },
     {
-      "symbol": "ASHOKA",
-      "name": "Ashoka Buildcon Limited",
-      "capture_price": 105.30999755859375,
-      "capture_ret_1d": 3.488596057231552,
-      "capture_ret_5d": 3.5598338384083883,
-      "capture_vol_ratio": 43.00602745664067,
-      "capture_score": 23.488596057231554,
+      "symbol": "CLEANMAX",
+      "name": "Clean Max Enviro Energy",
+      "capture_price": 1315.9000244140625,
+      "capture_ret_1d": 3.859512582009672,
+      "capture_ret_5d": -1.783850092778172,
+      "capture_vol_ratio": 6.1035109998336585,
+      "capture_score": 23.85951258200967,
       "captured_at": "2026-12-30"
     }
   ]
