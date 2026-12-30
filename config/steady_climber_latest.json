@@ -1,127 +1,127 @@
 {
-  "saved_at": "30 Dec 2026 | 12:28 AM IST",
+  "saved_at": "31 Dec 2026 | 12:07 AM IST",
   "universe": 700,
-  "candidates": 26,
+  "candidates": 34,
   "items": [
     {
       "symbol": "BAFNAPH",
       "name": "Bafna Pharmaceuticals Limited",
-      "price": 621.75,
+      "price": 634.0,
       "ret_60": 74.1,
-      "r2": 0.874,
-      "score": 73.4
+      "r2": 0.866,
+      "score": 72.9
+    },
+    {
+      "symbol": "EASTSILK",
+      "name": "Eastern Silk Industries Limited",
+      "price": 129.0,
+      "ret_60": 83.5,
+      "r2": 0.756,
+      "score": 69.8
     },
     {
       "symbol": "FORCEMOT",
       "name": "FORCE MOTORS LTD",
-      "price": 26625.0,
-      "ret_60": 55.7,
-      "r2": 0.909,
-      "score": 67.8
+      "price": 26920.0,
+      "ret_60": 59.2,
+      "r2": 0.92,
+      "score": 69.7
     },
     {
       "symbol": "ICIL",
       "name": "Indo Count Industries Limited",
-      "price": 683.4500122070312,
-      "ret_60": 55.3,
-      "r2": 0.852,
-      "score": 64.7
-    },
-    {
-      "symbol": "HMVL",
-      "name": "Hindustan Media Ventures Limited",
-      "price": 102.66000366210938,
-      "ret_60": 48.9,
-      "r2": 0.842,
-      "score": 61.6
-    },
-    {
-      "symbol": "GLENMARK",
-      "name": "Glenmark Pharmaceuticals Limited",
-      "price": 3271.300048828125,
-      "ret_60": 40.7,
-      "r2": 0.889,
-      "score": 60.7
-    },
-    {
-      "symbol": "BSE",
-      "name": "BSE Limited",
-      "price": 4222.5,
-      "ret_60": 36.3,
-      "r2": 0.918,
-      "score": 60.4
+      "price": 679.75,
+      "ret_60": 56.3,
+      "r2": 0.855,
+      "score": 65.2
     },
     {
       "symbol": "DIVISLAB",
       "name": "Divi's Laboratories Limited",
-      "price": 12954.0,
-      "ret_60": 35.6,
-      "r2": 0.895,
-      "score": 59.0
+      "price": 13253.0,
+      "ret_60": 40.5,
+      "r2": 0.905,
+      "score": 61.4
     },
     {
-      "symbol": "BANKBARODA",
-      "name": "Bank of Baroda",
-      "price": 295.0,
-      "ret_60": 29.7,
-      "r2": 0.898,
-      "score": 56.8
+      "symbol": "GLENMARK",
+      "name": "Glenmark Pharmaceuticals Limited",
+      "price": 3312.89990234375,
+      "ret_60": 35.7,
+      "r2": 0.901,
+      "score": 59.4
     },
     {
-      "symbol": "APLLTD",
-      "name": "Alembic Pharmaceuticals Limited",
-      "price": 1176.0,
-      "ret_60": 37.6,
-      "r2": 0.792,
-      "score": 54.6
+      "symbol": "BSE",
+      "name": "BSE Limited",
+      "price": 4232.7001953125,
+      "ret_60": 32.3,
+      "r2": 0.915,
+      "score": 58.6
+    },
+    {
+      "symbol": "GREAVESCOT",
+      "name": "Greaves Cotton Limited",
+      "price": 354.45001220703125,
+      "ret_60": 50.8,
+      "r2": 0.759,
+      "score": 58.3
+    },
+    {
+      "symbol": "HMVL",
+      "name": "Hindustan Media Ventures Limited",
+      "price": 101.83000183105469,
+      "ret_60": 40.6,
+      "r2": 0.835,
+      "score": 58.0
     },
     {
       "symbol": "COFORGE",
       "name": "Coforge Limited",
-      "price": 2222.0,
-      "ret_60": 25.3,
-      "r2": 0.884,
-      "score": 54.3
+      "price": 2248.0,
+      "ret_60": 30.5,
+      "r2": 0.879,
+      "score": 56.2
+    },
+    {
+      "symbol": "BANKBARODA",
+      "name": "Bank of Baroda",
+      "price": 290.5,
+      "ret_60": 27.6,
+      "r2": 0.892,
+      "score": 55.6
+    },
+    {
+      "symbol": "APLLTD",
+      "name": "Alembic Pharmaceuticals Limited",
+      "price": 1170.0999755859375,
+      "ret_60": 35.8,
+      "r2": 0.81,
+      "score": 54.8
     },
     {
       "symbol": "ICICIBANK",
       "name": "ICICI Bank Limited",
-      "price": 1646.0,
-      "ret_60": 26.4,
-      "r2": 0.867,
-      "score": 53.9
+      "price": 1642.0999755859375,
+      "ret_60": 27.1,
+      "r2": 0.855,
+      "score": 53.6
     },
     {
       "symbol": "GOKEX",
       "name": "Gokaldas Exports Limited",
-      "price": 921.75,
-      "ret_60": 37.2,
-      "r2": 0.765,
-      "score": 53.1
+      "price": 925.25,
+      "ret_60": 36.4,
+      "r2": 0.78,
+      "score": 53.5
     },
     {
       "symbol": "EICHERMOT",
       "name": "Eicher Motors Limited",
-      "price": 8439.5,
+      "price": 8400.0,
       "ret_60": 17.0,
-      "r2": 0.909,
-      "score": 52.3
-    },
-    {
-      "symbol": "INDHOTEL",
-      "name": "The Indian Hotels Company Limited",
-      "price": 900.25,
-      "ret_60": 26.6,
-      "r2": 0.811,
-      "score": 51.2
-    },
-    {
-      "symbol": "BEARDSELL",
-      "name": "Beardsell Limited",
-      "price": 29.6200008392334,
-      "ret_60": 20.5,
-      "r2": 0.83,
-      "score": 49.7
+      "r2": 0.917,
+      "score": 52.7
     }
   ]
 }
