@@ -1,26 +1,156 @@
 {
-  "saved_at": "31 Dec 2026 | 5:15 PM IST",
+  "saved_at": "31 Dec 2026 | 6:49 PM IST",
   "captured_day": "2026-12-31",
-  "count": 2,
+  "count": 15,
   "items": [
     {
-      "symbol": "BAYERCROP",
-      "name": "Bayer Cropscience Limited",
-      "capture_price": 3557.5,
-      "capture_ret_1d": 4.573917579087161,
-      "capture_ret_5d": 2.6517745773928514,
-      "capture_vol_ratio": 2.8066521480894875,
-      "capture_score": 15.80052617144511,
+      "symbol": "DNAMEDIA",
+      "name": "Diligent Media Corporation Limited",
+      "capture_price": 2.059999942779541,
+      "capture_ret_1d": 19.76743654150015,
+      "capture_ret_5d": 11.351346823314113,
+      "capture_vol_ratio": 7.962653491681887,
+      "capture_score": 47.69389523796012,
       "captured_at": "2026-12-31"
     },
     {
-      "symbol": "BEARDSELL",
-      "name": "Beardsell Limited",
-      "capture_price": 28.920000076293945,
-      "capture_ret_1d": 5.9728805646143135,
-      "capture_ret_5d": -2.9855733163137166,
-      "capture_vol_ratio": 0.20809827636968636,
-      "capture_score": 7.167456677537176,
+      "symbol": "NELCAST",
+      "name": "Nelcast Limited",
+      "capture_price": 214.36000061035156,
+      "capture_ret_1d": 18.805081922017198,
+      "capture_ret_5d": 2.5008346987175356,
+      "capture_vol_ratio": 5.648738426598759,
+      "capture_score": 42.56609830642064,
+      "captured_at": "2026-12-31"
+    },
+    {
+      "symbol": "DBL",
+      "name": "Dilip Buildcon Limited",
+      "capture_price": 392.5,
+      "capture_ret_1d": 15.543122135889021,
+      "capture_ret_5d": 10.828746792164301,
+      "capture_vol_ratio": 203.1015237347006,
+      "capture_score": 42.44180794032433,
+      "captured_at": "2026-12-31"
+    },
+    {
+      "symbol": "NORBTEAEXP",
+      "name": "Norben Tea & Exports Limited",
+      "capture_price": 55.29999923706055,
+      "capture_ret_1d": 16.765199586955926,
+      "capture_ret_5d": 10.093569064361763,
+      "capture_vol_ratio": 4.633060340770027,
+      "capture_score": 42.18323003995384,
+      "captured_at": "2026-12-31"
+    },
+    {
+      "symbol": "KANORICHEM",
+      "name": "Kanoria Chemicals & Industries Limited",
+      "capture_price": 172.33999633789062,
+      "capture_ret_1d": 7.928359370490834,
+      "capture_ret_5d": 35.5833494692436,
+      "capture_vol_ratio": 4.69690640189897,
+      "capture_score": 40.75582916642014,
+      "captured_at": "2026-12-31"
+    },
+    {
+      "symbol": "BHARATWIRE",
+      "name": "Bharat Wire Ropes Limited",
+      "capture_price": 138.6300048828125,
+      "capture_ret_1d": 16.076366514758057,
+      "capture_ret_5d": 5.261965144383263,
+      "capture_vol_ratio": 59.82425594150283,
+      "capture_score": 39.291639817709665,
+      "captured_at": "2026-12-31"
+    },
+    {
+      "symbol": "5PAISA",
+      "name": "5Paisa Capital Limited",
+      "capture_price": 322.95001220703125,
+      "capture_ret_1d": 12.21335160005217,
+      "capture_ret_5d": 8.028098016393237,
+      "capture_vol_ratio": 5.404713650022046,
+      "capture_score": 37.46585622580024,
+      "captured_at": "2026-12-31"
+    },
+    {
+      "symbol": "SHEMAROO",
+      "name": "Shemaroo Entertainment Limited",
+      "capture_price": 81.8499984741211,
+      "capture_ret_1d": 5.00320933747882,
+      "capture_ret_5d": 11.786393211610346,
+      "capture_vol_ratio": 10.08046735077251,
+      "capture_score": 30.129088829038203,
+      "captured_at": "2026-12-31"
+    },
+    {
+      "symbol": "DIAMONDYD",
+      "name": "Prataap Snacks Limited",
+      "capture_price": 1166.0999755859375,
+      "capture_ret_1d": 5.338751182108181,
+      "capture_ret_5d": 10.248655518416271,
+      "capture_vol_ratio": 11.589784715038956,
+      "capture_score": 29.993530849975514,
+      "captured_at": "2026-12-31"
+    },
+    {
+      "symbol": "MCL",
+      "name": "Madhav Copper Limited",
+      "capture_price": 49.25,
+      "capture_ret_1d": 8.21797806284954,
+      "capture_ret_5d": 3.4881274261181927,
+      "capture_vol_ratio": 11.06186282669613,
+      "capture_score": 29.861573675419447,
+      "captured_at": "2026-12-31"
+    },
+    {
+      "symbol": "POLYCAB",
+      "name": "Polycab India Limited",
+      "capture_price": 7300.0,
+      "capture_ret_1d": 8.156159715534494,
+      "capture_ret_5d": 2.1693491952414323,
+      "capture_vol_ratio": 9.484487227798523,
+      "capture_score": 29.787391658641393,
+      "captured_at": "2026-12-31"
+    },
+    {
+      "symbol": "KEI",
+      "name": "KEI Industries Limited",
+      "capture_price": 3718.0,
+      "capture_ret_1d": 7.633961944369472,
+      "capture_ret_5d": 4.204035874439471,
+      "capture_vol_ratio": 5.22930188164955,
+      "capture_score": 29.160754333243368,
+      "captured_at": "2026-12-31"
+    },
+    {
+      "symbol": "ASALCBR",
+      "name": "Associated Alcohols & Breweries Ltd.",
+      "capture_price": 460.70001220703125,
+      "capture_ret_1d": 7.389280234739215,
+      "capture_ret_5d": 1.8346636654566373,
+      "capture_vol_ratio": 110.74427860298515,
+      "capture_score": 28.86713628168706,
+      "captured_at": "2026-12-31"
+    },
+    {
+      "symbol": "MOLDTECH",
+      "name": "Mold-Tek Technologies Limited",
+      "capture_price": 77.30000305175781,
+      "capture_ret_1d": 9.366161174304999,
+      "capture_ret_5d": 3.4390466738628556,
+      "capture_vol_ratio": 4.398425186526803,
+      "capture_score": 28.833094155273212,
+      "captured_at": "2026-12-31"
+    },
+    {
+      "symbol": "HINDCOPPER",
+      "name": "Hindustan Copper Limited",
+      "capture_price": 372.1000061035156,
+      "capture_ret_1d": 6.909932237909633,
+      "capture_ret_5d": -1.6129047875800717,
+      "capture_vol_ratio": 18.680110998265814,
+      "capture_score": 28.29191868549156,
       "captured_at": "2026-12-31"
     }
   ]
