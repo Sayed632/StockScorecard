@@ -1,157 +1,27 @@
 {
-  "saved_at": "30 Dec 2026 | 11:02 PM IST",
-  "captured_day": "2026-12-30",
-  "count": 15,
+  "saved_at": "31 Dec 2026 | 5:15 PM IST",
+  "captured_day": "2026-12-31",
+  "count": 2,
   "items": [
     {
-      "symbol": "MASKINVEST",
-      "name": "Mask Investments Limited",
-      "capture_price": 195.02999877929688,
-      "capture_ret_1d": 16.735494241535843,
-      "capture_ret_5d": 39.96699002801862,
-      "capture_vol_ratio": 96.5634879872168,
-      "capture_score": 54.07103959964953,
-      "captured_at": "2026-12-30"
+      "symbol": "BAYERCROP",
+      "name": "Bayer Cropscience Limited",
+      "capture_price": 3557.5,
+      "capture_ret_1d": 4.573917579087161,
+      "capture_ret_5d": 2.6517745773928514,
+      "capture_vol_ratio": 2.8066521480894875,
+      "capture_score": 15.80052617144511,
+      "captured_at": "2026-12-31"
     },
     {
-      "symbol": "HBSL",
-      "name": "HB Stockholdings Limited",
-      "capture_price": 48.040000915527344,
-      "capture_ret_1d": 19.980019523170476,
-      "capture_ret_5d": 15.010774213669631,
-      "capture_vol_ratio": 8.448863124380502,
-      "capture_score": 49.22979440258894,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "SHEMAROO",
-      "name": "Shemaroo Entertainment Limited",
-      "capture_price": 77.94999694824219,
-      "capture_ret_1d": 19.996918175564637,
-      "capture_ret_5d": 3.67069346617821,
-      "capture_vol_ratio": 3.4192761544748675,
-      "capture_score": 37.67340642857704,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "TIJARIA",
-      "name": "Tijaria Polypipes Limited",
-      "capture_price": 6.860000133514404,
-      "capture_ret_1d": 9.935903607976272,
-      "capture_ret_5d": 51.76991509872164,
-      "capture_vol_ratio": 2.553165951222843,
-      "capture_score": 36.135748134462894,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "AXISCADES",
-      "name": "AXISCADES Technologies Limited",
-      "capture_price": 1862.699951171875,
-      "capture_ret_1d": 9.441830268617801,
-      "capture_ret_5d": 4.646064672577244,
-      "capture_vol_ratio": 19.119799260600097,
-      "capture_score": 31.33019632234136,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "GENESYS",
-      "name": "Genesys International Corporation Limited",
-      "capture_price": 159.05999755859375,
-      "capture_ret_1d": 6.938275974384034,
-      "capture_ret_5d": 8.410575405685972,
-      "capture_vol_ratio": 95.70283577143398,
-      "capture_score": 31.26963256125093,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "RAJTV",
-      "name": "Raj Television Network Limited",
-      "capture_price": 9.0,
-      "capture_ret_1d": 4.52962089284521,
-      "capture_ret_5d": 11.524167786180307,
-      "capture_vol_ratio": 7.8049664125594385,
-      "capture_score": 28.563079618008317,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "FLUOROCHEM",
-      "name": "Gujarat Fluorochemicals Limited",
-      "capture_price": 5605.5,
-      "capture_ret_1d": 6.688108254741909,
-      "capture_ret_5d": 2.555896672115443,
-      "capture_vol_ratio": 11.713445396191581,
-      "capture_score": 28.02572990569029,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "SUMICHEM",
-      "name": "Sumitomo Chemical India Limited",
-      "capture_price": 354.70001220703125,
-      "capture_ret_1d": 6.2453214684233815,
-      "capture_ret_5d": -0.6164140451319855,
-      "capture_vol_ratio": 37.04865066557608,
-      "capture_score": 27.49438576210806,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "AYMSYNTEX",
-      "name": "AYM Syntex Limited",
-      "capture_price": 250.75,
-      "capture_ret_1d": 6.160035241213868,
-      "capture_ret_5d": 7.295679621054463,
-      "capture_vol_ratio": 6.409170294007146,
-      "capture_score": 27.39204228945664,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "KANORICHEM",
-      "name": "Kanoria Chemicals & Industries Limited",
-      "capture_price": 159.67999267578125,
-      "capture_ret_1d": 4.928374530795732,
-      "capture_ret_5d": 28.020515015006463,
-      "capture_vol_ratio": 2.910808427815156,
-      "capture_score": 26.378788497308616,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "TARMAT",
-      "name": "Tarmat Limited",
-      "capture_price": 52.45000076293945,
-      "capture_ret_1d": 4.711520469479646,
-      "capture_ret_5d": -1.3170286789147556,
-      "capture_vol_ratio": 6.133580148088853,
-      "capture_score": 24.711520469479645,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "CAPLIPOINT",
-      "name": "Caplin Point Laboratories Limited",
-      "capture_price": 2037.9000244140625,
-      "capture_ret_1d": 4.513051894875675,
-      "capture_ret_5d": 2.8100128450340156,
-      "capture_vol_ratio": 5.023539196693789,
-      "capture_score": 24.513051894875673,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "INSECTICID",
-      "name": "Insecticides (India) Limited",
-      "capture_price": 540.9500122070312,
-      "capture_ret_1d": 4.299621467898684,
-      "capture_ret_5d": 2.0949395361996137,
-      "capture_vol_ratio": 5.800299800133245,
-      "capture_score": 24.299621467898685,
-      "captured_at": "2026-12-30"
-    },
-    {
-      "symbol": "CLEANMAX",
-      "name": "Clean Max Enviro Energy",
-      "capture_price": 1315.9000244140625,
-      "capture_ret_1d": 3.859512582009672,
-      "capture_ret_5d": -1.783850092778172,
-      "capture_vol_ratio": 6.1035109998336585,
-      "capture_score": 23.85951258200967,
-      "captured_at": "2026-12-30"
+      "symbol": "BEARDSELL",
+      "name": "Beardsell Limited",
+      "capture_price": 28.920000076293945,
+      "capture_ret_1d": 5.9728805646143135,
+      "capture_ret_5d": -2.9855733163137166,
+      "capture_vol_ratio": 0.20809827636968636,
+      "capture_score": 7.167456677537176,
+      "captured_at": "2026-12-31"
     }
   ]
 }
