@@ -1,5 +1,5 @@
 {
-  "saved_at": "31 Dec 2026 | 6:00 PM IST",
+  "saved_at": "31 Dec 2026 | 11:29 PM IST",
   "universe_size": 1200,
   "candidates": 30,
   "thresholds": {
@@ -136,7 +136,7 @@
       "ret_10d": 13.147681274003787,
       "score": 31.170120474555617,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -149,7 +149,7 @@
       "ret_10d": 9.28024263592655,
       "score": 30.449485707518843,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -162,7 +162,7 @@
       "ret_10d": 8.052305574673092,
       "score": 28.850656320386854,
       "extended": true,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "WAIT",
       "filter_note": "EXTENDED \u2013 spike chase risk"
     },
@@ -188,7 +188,7 @@
       "ret_10d": 8.0078094004421,
       "score": 27.698943937028957,
       "extended": true,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "WAIT",
       "filter_note": "EXTENDED \u2013 spike chase risk"
     },
@@ -201,7 +201,7 @@
       "ret_10d": 13.410426186701475,
       "score": 25.911134923436496,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "10D strength + not extreme 1D"
     },
@@ -227,7 +227,7 @@
       "ret_10d": 3.5175845682077878,
       "score": 24.646363259999735,
       "extended": true,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "SKIP",
       "filter_note": "Below min price filter"
     },
@@ -240,7 +240,7 @@
       "ret_10d": 8.49769135224654,
       "score": 23.78198816602566,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -266,7 +266,7 @@
       "ret_10d": 5.406714222078524,
       "score": 23.12831548931559,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -279,7 +279,7 @@
       "ret_10d": 9.155206664324078,
       "score": 22.69955196618817,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -305,7 +305,7 @@
       "ret_10d": 4.469434847185849,
       "score": 20.159020783789966,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -318,7 +318,7 @@
       "ret_10d": 6.017044384946302,
       "score": 19.36249419139027,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -344,7 +344,7 @@
       "ret_10d": 1.4290258786958887,
       "score": 16.667413391168374,
       "extended": true,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "WAIT",
       "filter_note": "EXTENDED \u2013 spike chase risk"
     },

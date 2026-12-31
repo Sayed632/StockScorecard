@@ -1,5 +1,5 @@
 {
-  "saved_at": "31 Dec 2026 | 6:00 PM IST",
+  "saved_at": "31 Dec 2026 | 11:29 PM IST",
   "items": [
     {
       "symbol": "MASKINVEST",
@@ -88,7 +88,7 @@
       "ret_10d": 13.147681274003787,
       "score": 31.170120474555617,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -101,7 +101,7 @@
       "ret_10d": 9.28024263592655,
       "score": 30.449485707518843,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -127,7 +127,7 @@
       "ret_10d": 13.410426186701475,
       "score": 25.911134923436496,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "10D strength + not extreme 1D"
     },
@@ -140,7 +140,7 @@
       "ret_10d": 8.49769135224654,
       "score": 23.78198816602566,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -166,7 +166,7 @@
       "ret_10d": 5.406714222078524,
       "score": 23.12831548931559,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -179,7 +179,7 @@
       "ret_10d": 9.155206664324078,
       "score": 22.69955196618817,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -205,7 +205,7 @@
       "ret_10d": 4.469434847185849,
       "score": 20.159020783789966,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -218,7 +218,7 @@
       "ret_10d": 6.017044384946302,
       "score": 19.36249419139027,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
