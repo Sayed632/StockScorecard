@@ -1,127 +1,127 @@
 {
-  "saved_at": "31 Dec 2026 | 12:07 AM IST",
+  "saved_at": "01 Jan 2027 | 12:25 AM IST",
   "universe": 700,
-  "candidates": 34,
+  "candidates": 33,
   "items": [
     {
       "symbol": "BAFNAPH",
       "name": "Bafna Pharmaceuticals Limited",
-      "price": 634.0,
+      "price": 646.6500244140625,
       "ret_60": 74.1,
-      "r2": 0.866,
-      "score": 72.9
+      "r2": 0.859,
+      "score": 72.6
     },
     {
       "symbol": "EASTSILK",
       "name": "Eastern Silk Industries Limited",
-      "price": 129.0,
-      "ret_60": 83.5,
-      "r2": 0.756,
-      "score": 69.8
+      "price": 131.22000122070312,
+      "ret_60": 77.8,
+      "r2": 0.777,
+      "score": 70.0
     },
     {
       "symbol": "FORCEMOT",
       "name": "FORCE MOTORS LTD",
-      "price": 26920.0,
-      "ret_60": 59.2,
-      "r2": 0.92,
-      "score": 69.7
-    },
-    {
-      "symbol": "ICIL",
-      "name": "Indo Count Industries Limited",
-      "price": 679.75,
-      "ret_60": 56.3,
-      "r2": 0.855,
-      "score": 65.2
-    },
-    {
-      "symbol": "DIVISLAB",
-      "name": "Divi's Laboratories Limited",
-      "price": 13253.0,
-      "ret_60": 40.5,
-      "r2": 0.905,
-      "score": 61.4
+      "price": 26570.0,
+      "ret_60": 55.8,
+      "r2": 0.928,
+      "score": 68.7
     },
     {
       "symbol": "GLENMARK",
       "name": "Glenmark Pharmaceuticals Limited",
-      "price": 3312.89990234375,
-      "ret_60": 35.7,
-      "r2": 0.901,
-      "score": 59.4
+      "price": 3412.5,
+      "ret_60": 46.2,
+      "r2": 0.925,
+      "score": 64.7
     },
     {
-      "symbol": "BSE",
-      "name": "BSE Limited",
-      "price": 4232.7001953125,
-      "ret_60": 32.3,
-      "r2": 0.915,
-      "score": 58.6
+      "symbol": "DIVISLAB",
+      "name": "Divi's Laboratories Limited",
+      "price": 13290.0,
+      "ret_60": 43.0,
+      "r2": 0.911,
+      "score": 62.7
     },
     {
       "symbol": "GREAVESCOT",
       "name": "Greaves Cotton Limited",
-      "price": 354.45001220703125,
-      "ret_60": 50.8,
-      "r2": 0.759,
-      "score": 58.3
+      "price": 354.0,
+      "ret_60": 53.7,
+      "r2": 0.783,
+      "score": 60.6
     },
     {
-      "symbol": "HMVL",
-      "name": "Hindustan Media Ventures Limited",
-      "price": 101.83000183105469,
-      "ret_60": 40.6,
-      "r2": 0.835,
-      "score": 58.0
-    },
-    {
-      "symbol": "COFORGE",
-      "name": "Coforge Limited",
-      "price": 2248.0,
-      "ret_60": 30.5,
-      "r2": 0.879,
-      "score": 56.2
-    },
-    {
-      "symbol": "BANKBARODA",
-      "name": "Bank of Baroda",
-      "price": 290.5,
-      "ret_60": 27.6,
-      "r2": 0.892,
-      "score": 55.6
+      "symbol": "ICIL",
+      "name": "Indo Count Industries Limited",
+      "price": 666.4500122070312,
+      "ret_60": 44.8,
+      "r2": 0.852,
+      "score": 60.5
     },
     {
       "symbol": "APLLTD",
       "name": "Alembic Pharmaceuticals Limited",
-      "price": 1170.0999755859375,
-      "ret_60": 35.8,
-      "r2": 0.81,
-      "score": 54.8
+      "price": 1140.4000244140625,
+      "ret_60": 38.2,
+      "r2": 0.825,
+      "score": 56.5
     },
     {
-      "symbol": "ICICIBANK",
-      "name": "ICICI Bank Limited",
-      "price": 1642.0999755859375,
-      "ret_60": 27.1,
-      "r2": 0.855,
-      "score": 53.6
+      "symbol": "COFORGE",
+      "name": "Coforge Limited",
+      "price": 2291.0,
+      "ret_60": 31.0,
+      "r2": 0.881,
+      "score": 56.4
+    },
+    {
+      "symbol": "BSE",
+      "name": "BSE Limited",
+      "price": 3966.0,
+      "ret_60": 28.3,
+      "r2": 0.895,
+      "score": 56.0
+    },
+    {
+      "symbol": "BANKBARODA",
+      "name": "Bank of Baroda",
+      "price": 293.8500061035156,
+      "ret_60": 27.5,
+      "r2": 0.887,
+      "score": 55.3
+    },
+    {
+      "symbol": "HMVL",
+      "name": "Hindustan Media Ventures Limited",
+      "price": 100.30999755859375,
+      "ret_60": 32.1,
+      "r2": 0.828,
+      "score": 54.2
     },
     {
       "symbol": "GOKEX",
       "name": "Gokaldas Exports Limited",
-      "price": 925.25,
-      "ret_60": 36.4,
-      "r2": 0.78,
-      "score": 53.5
+      "price": 916.7999877929688,
+      "ret_60": 33.3,
+      "r2": 0.794,
+      "score": 53.0
     },
     {
       "symbol": "EICHERMOT",
       "name": "Eicher Motors Limited",
-      "price": 8400.0,
+      "price": 8362.5,
       "ret_60": 17.0,
-      "r2": 0.917,
-      "score": 52.7
+      "r2": 0.921,
+      "score": 52.8
+    },
+    {
+      "symbol": "ASTERDM",
+      "name": "Aster DM Healthcare Limited",
+      "price": 868.2000122070312,
+      "ret_60": 24.5,
+      "r2": 0.83,
+      "score": 51.3
     }
   ]
 }
