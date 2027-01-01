@@ -1,157 +1,157 @@
 {
-  "saved_at": "31 Dec 2026 | 11:16 PM IST",
-  "captured_day": "2026-12-31",
+  "saved_at": "01 Jan 2027 | 5:52 PM IST",
+  "captured_day": "2027-01-01",
   "count": 15,
   "items": [
     {
-      "symbol": "DNAMEDIA",
-      "name": "Diligent Media Corporation Limited",
-      "capture_price": 2.059999942779541,
-      "capture_ret_1d": 19.76743654150015,
-      "capture_ret_5d": 11.351346823314113,
-      "capture_vol_ratio": 7.962653491681887,
-      "capture_score": 47.69389523796012,
-      "captured_at": "2026-12-31"
+      "symbol": "SHYAMCENT",
+      "name": "Shyam Century Ferrous Limited",
+      "capture_price": 5.349999904632568,
+      "capture_ret_1d": 19.95515378639705,
+      "capture_ret_5d": 21.31519477879513,
+      "capture_vol_ratio": 3.0997810336259115,
+      "capture_score": 43.8056268507584,
+      "captured_at": "2027-01-01"
     },
     {
-      "symbol": "NELCAST",
-      "name": "Nelcast Limited",
-      "capture_price": 214.36000061035156,
-      "capture_ret_1d": 18.805081922017198,
-      "capture_ret_5d": 2.5008346987175356,
-      "capture_vol_ratio": 5.648738426598759,
-      "capture_score": 42.56609830642064,
-      "captured_at": "2026-12-31"
+      "symbol": "HIRECT",
+      "name": "Hind Rectifiers Limited",
+      "capture_price": 656.6500244140625,
+      "capture_ret_1d": 19.35835595271087,
+      "capture_ret_5d": 1.7667608545621771,
+      "capture_vol_ratio": 47.203188880305845,
+      "capture_score": 43.23002714325304,
+      "captured_at": "2027-01-01"
     },
     {
-      "symbol": "DBL",
-      "name": "Dilip Buildcon Limited",
-      "capture_price": 392.5,
-      "capture_ret_1d": 15.543122135889021,
-      "capture_ret_5d": 10.828746792164301,
-      "capture_vol_ratio": 203.1015237347006,
-      "capture_score": 42.44180794032433,
-      "captured_at": "2026-12-31"
+      "symbol": "JPOLYINVST",
+      "name": "Jindal Poly Investment and Finance Company Limited",
+      "capture_price": 1202.0999755859375,
+      "capture_ret_1d": 14.365902721653544,
+      "capture_ret_5d": 14.474812259202906,
+      "capture_vol_ratio": 11.795762919421993,
+      "capture_score": 42.30526755670527,
+      "captured_at": "2027-01-01"
     },
     {
-      "symbol": "NORBTEAEXP",
-      "name": "Norben Tea & Exports Limited",
-      "capture_price": 55.29999923706055,
-      "capture_ret_1d": 16.765199586955926,
-      "capture_ret_5d": 10.093569064361763,
-      "capture_vol_ratio": 4.633060340770027,
-      "capture_score": 42.18323003995384,
-      "captured_at": "2026-12-31"
+      "symbol": "GNA",
+      "name": "GNA Axles Limited",
+      "capture_price": 539.8499755859375,
+      "capture_ret_1d": 11.944007379147227,
+      "capture_ret_5d": 8.294879756456863,
+      "capture_vol_ratio": 26.694536742545925,
+      "capture_score": 37.23601676973657,
+      "captured_at": "2027-01-01"
+    },
+    {
+      "symbol": "RKEC",
+      "name": "RKEC Projects Limited",
+      "capture_price": 20.510000228881836,
+      "capture_ret_1d": 9.914257216493482,
+      "capture_ret_5d": 9.56197105333434,
+      "capture_vol_ratio": 5.717404414342531,
+      "capture_score": 35.243798528459195,
+      "captured_at": "2027-01-01"
+    },
+    {
+      "symbol": "ASTEC",
+      "name": "Astec LifeSciences Limited",
+      "capture_price": 489.0,
+      "capture_ret_1d": 12.569062355126693,
+      "capture_ret_5d": 0.7105369774002002,
+      "capture_vol_ratio": 11.264932236927146,
+      "capture_score": 35.08287482615203,
+      "captured_at": "2027-01-01"
+    },
+    {
+      "symbol": "AFFLE",
+      "name": "Affle (India) Limited",
+      "capture_price": 1681.0999755859375,
+      "capture_ret_1d": 9.389635747854586,
+      "capture_ret_5d": 10.64963611912031,
+      "capture_vol_ratio": 5.595694824081728,
+      "capture_score": 34.99493553911761,
+      "captured_at": "2027-01-01"
+    },
+    {
+      "symbol": "BALAJITELE",
+      "name": "Balaji Telefilms Limited",
+      "capture_price": 96.94000244140625,
+      "capture_ret_1d": 8.762487858922018,
+      "capture_ret_5d": 10.96611923548856,
+      "capture_vol_ratio": 51.613038718047434,
+      "capture_score": 34.35312716312742,
+      "captured_at": "2027-01-01"
+    },
+    {
+      "symbol": "URJA",
+      "name": "Urja Global Limited",
+      "capture_price": 7.119999885559082,
+      "capture_ret_1d": 11.076443916509904,
+      "capture_ret_5d": 11.773940556894914,
+      "capture_vol_ratio": 3.652894043562018,
+      "capture_score": 32.024188068973174,
+      "captured_at": "2027-01-01"
+    },
+    {
+      "symbol": "STARCEMENT",
+      "name": "Star Cement Limited",
+      "capture_price": 160.88999938964844,
+      "capture_ret_1d": 9.770069830011874,
+      "capture_ret_5d": 7.661935734196468,
+      "capture_vol_ratio": 274.34748392194945,
+      "capture_score": 31.72408379601425,
+      "captured_at": "2027-01-01"
+    },
+    {
+      "symbol": "SSWL",
+      "name": "Steel Strips Wheels Limited",
+      "capture_price": 514.1500244140625,
+      "capture_ret_1d": 8.91855475262886,
+      "capture_ret_5d": 8.048758604452999,
+      "capture_vol_ratio": 4.464532935118759,
+      "capture_score": 31.377462955188214,
+      "captured_at": "2027-01-01"
+    },
+    {
+      "symbol": "ZODIACLOTH",
+      "name": "Zodiac Clothing Company Limited",
+      "capture_price": 67.79000091552734,
+      "capture_ret_1d": 7.262658381611087,
+      "capture_ret_5d": 6.755906953586366,
+      "capture_vol_ratio": 8.678135405105438,
+      "capture_score": 28.715190057933306,
+      "captured_at": "2027-01-01"
+    },
+    {
+      "symbol": "REPRO",
+      "name": "Repro India Limited",
+      "capture_price": 299.95001220703125,
+      "capture_ret_1d": 7.915092294945936,
+      "capture_ret_5d": 7.856888034508902,
+      "capture_vol_ratio": 4.471090765486226,
+      "capture_score": 27.382473815880026,
+      "captured_at": "2027-01-01"
+    },
+    {
+      "symbol": "CUPID",
+      "name": "Cupid Limited",
+      "capture_price": 210.2100067138672,
+      "capture_ret_1d": 6.086304914893459,
+      "capture_ret_5d": -48.14111174327079,
+      "capture_vol_ratio": 9.12856968168321,
+      "capture_score": 27.30356589787215,
+      "captured_at": "2027-01-01"
     },
     {
       "symbol": "KANORICHEM",
       "name": "Kanoria Chemicals & Industries Limited",
-      "capture_price": 172.33999633789062,
-      "capture_ret_1d": 7.928359370490834,
-      "capture_ret_5d": 35.5833494692436,
-      "capture_vol_ratio": 4.69690640189897,
-      "capture_score": 40.75582916642014,
-      "captured_at": "2026-12-31"
-    },
-    {
-      "symbol": "BHARATWIRE",
-      "name": "Bharat Wire Ropes Limited",
-      "capture_price": 138.6300048828125,
-      "capture_ret_1d": 16.076366514758057,
-      "capture_ret_5d": 5.261965144383263,
-      "capture_vol_ratio": 59.82425594150283,
-      "capture_score": 39.291639817709665,
-      "captured_at": "2026-12-31"
-    },
-    {
-      "symbol": "5PAISA",
-      "name": "5Paisa Capital Limited",
-      "capture_price": 322.95001220703125,
-      "capture_ret_1d": 12.21335160005217,
-      "capture_ret_5d": 8.028098016393237,
-      "capture_vol_ratio": 5.404713650022046,
-      "capture_score": 37.46585622580024,
-      "captured_at": "2026-12-31"
-    },
-    {
-      "symbol": "SHEMAROO",
-      "name": "Shemaroo Entertainment Limited",
-      "capture_price": 81.8499984741211,
-      "capture_ret_1d": 5.00320933747882,
-      "capture_ret_5d": 11.786393211610346,
-      "capture_vol_ratio": 10.08046735077251,
-      "capture_score": 30.129088829038203,
-      "captured_at": "2026-12-31"
-    },
-    {
-      "symbol": "DIAMONDYD",
-      "name": "Prataap Snacks Limited",
-      "capture_price": 1166.0999755859375,
-      "capture_ret_1d": 5.338751182108181,
-      "capture_ret_5d": 10.248655518416271,
-      "capture_vol_ratio": 11.589784715038956,
-      "capture_score": 29.993530849975514,
-      "captured_at": "2026-12-31"
-    },
-    {
-      "symbol": "MCL",
-      "name": "Madhav Copper Limited",
-      "capture_price": 49.25,
-      "capture_ret_1d": 8.21797806284954,
-      "capture_ret_5d": 3.4881274261181927,
-      "capture_vol_ratio": 11.06186282669613,
-      "capture_score": 29.861573675419447,
-      "captured_at": "2026-12-31"
-    },
-    {
-      "symbol": "POLYCAB",
-      "name": "Polycab India Limited",
-      "capture_price": 7300.0,
-      "capture_ret_1d": 8.156159715534494,
-      "capture_ret_5d": 2.1693491952414323,
-      "capture_vol_ratio": 9.484487227798523,
-      "capture_score": 29.787391658641393,
-      "captured_at": "2026-12-31"
-    },
-    {
-      "symbol": "KEI",
-      "name": "KEI Industries Limited",
-      "capture_price": 3718.0,
-      "capture_ret_1d": 7.633961944369472,
-      "capture_ret_5d": 4.204035874439471,
-      "capture_vol_ratio": 5.22930188164955,
-      "capture_score": 29.160754333243368,
-      "captured_at": "2026-12-31"
-    },
-    {
-      "symbol": "ASALCBR",
-      "name": "Associated Alcohols & Breweries Ltd.",
-      "capture_price": 460.70001220703125,
-      "capture_ret_1d": 7.389280234739215,
-      "capture_ret_5d": 1.8346636654566373,
-      "capture_vol_ratio": 110.74427860298515,
-      "capture_score": 28.86713628168706,
-      "captured_at": "2026-12-31"
-    },
-    {
-      "symbol": "MOLDTECH",
-      "name": "Mold-Tek Technologies Limited",
-      "capture_price": 77.30000305175781,
-      "capture_ret_1d": 9.366161174304999,
-      "capture_ret_5d": 3.4390466738628556,
-      "capture_vol_ratio": 4.398425186526803,
-      "capture_score": 28.833094155273212,
-      "captured_at": "2026-12-31"
-    },
-    {
-      "symbol": "HINDCOPPER",
-      "name": "Hindustan Copper Limited",
-      "capture_price": 372.1000061035156,
-      "capture_ret_1d": 6.909932237909633,
-      "capture_ret_5d": -1.6129047875800717,
-      "capture_vol_ratio": 18.680110998265814,
-      "capture_score": 28.29191868549156,
-      "captured_at": "2026-12-31"
+      "capture_price": 183.11000061035156,
+      "capture_ret_1d": 6.249277301448486,
+      "capture_ret_5d": 28.678845174550148,
+      "capture_vol_ratio": 2.1861259802081894,
+      "capture_score": 26.281232493663488,
+      "captured_at": "2027-01-01"
     }
   ]
 }
