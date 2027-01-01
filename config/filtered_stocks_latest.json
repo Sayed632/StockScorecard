@@ -1,5 +1,5 @@
 {
-  "saved_at": "01 Jan 2027 | 6:28 PM IST",
+  "saved_at": "01 Jan 2027 | 11:50 PM IST",
   "items": [
     {
       "symbol": "EASTSILK",
@@ -36,7 +36,7 @@
       "ret_10d": 15.587180099450704,
       "score": 35.46776122503989,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -49,7 +49,7 @@
       "ret_10d": 11.128957428128006,
       "score": 32.93588104697574,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -88,7 +88,7 @@
       "ret_10d": 10.197366666760788,
       "score": 27.756786819925118,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -140,7 +140,7 @@
       "ret_10d": 5.656678410252036,
       "score": 24.86214706924058,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -153,7 +153,7 @@
       "ret_10d": 8.54528379629218,
       "score": 24.8281336553935,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -205,7 +205,7 @@
       "ret_10d": 8.317356558132127,
       "score": 22.735779359957565,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
@@ -218,7 +218,7 @@
       "ret_10d": 6.835439100355667,
       "score": 22.507169465090364,
       "extended": false,
-      "still_raising": false,
+      "still_raising": true,
       "filter_label": "CONTINUE",
       "filter_note": "Raising + not extreme 1D"
     },
